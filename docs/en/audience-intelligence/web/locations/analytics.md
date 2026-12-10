@@ -1,56 +1,83 @@
 ---
 label: Locations Analytics
 description: >-
-  Learn how to analyze aggregate Google Review data across all your company's
-  physical locations.
+  Learn how to compare your branches' Google Reviews: ratings, negative reviews,
+  top complaints and how each branch changed.
 order: 15
 readingTime: 2
 ---
 
 # Locations Analytics
 
-<video controls=""><source src="https://dubble.so/media/video/c16b82b1-5b06-475a-a31f-41d207d4d7fc" type="video/mp4"></video>
-
-The Locations module includes a dedicated **Analytics** page that gathers customer reviews from all your connected company branches and visualizes them into easy-to-read charts and metrics.
+The **Analytics** tab turns your branches' Google reviews into numbers and charts: how the rating moved, which branches get the most negative reviews, and what customers complain about. Every number compares the period you picked with the one just before it.
 
 ---
 
-## 1. Accessing the Dashboard & Top-Level Stats
+## 1. Opening Analytics
 
-![Screenshot of the Locations Analytics page highlighting the top-level statistics like total locations and total reviews](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/locations-analytics.png)
+![The Locations Analytics page with AI insights at the top, four number cards, the Negative reviews by branch chart, Top complaints, and the Branches table](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/analytics-page.png)
 
-To view detailed review analysis, click on the **Analytics** tab located at the top of the Locations module (next to the Monitor tab).
+Open **Locations** from the main sidebar, then click **Analytics**.
 
-At the very top of this page, you will see a quick summary of your overall performance, including:
-
-- **Total Locations:** The number of physical branches currently tracked for this company.
-- **Total Reviews:** The overall volume of reviews collected across all branches.
-- **Average Reviews:** The average number of reviews received per location.
+Everything on the page follows the search, dates and **Filters** at the top, the same ones as in [Monitor](/en/guides/locations/monitoring). Change the dates to look at another period.
 
 ---
 
-## 2. Breakdown by Location
+## 2. AI Insights
 
-These bar charts help you compare the volume and quality of reviews between your different physical branches side by side.
+![The AI insights card summarising what stands out in the period, with buttons for the branches and topics that moved the numbers](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/analytics-insights.png)
 
-- **Reviews per Location:** A straightforward bar chart showing the total volume of reviews for each branch. The X-axis represents your individual locations, and the Y-axis represents the total review count.
-- **Rating Distribution per Location:** This chart uses the same layout, but each bar is split into color-coded segments representing specific star ratings (Green = 5 stars, Light Green = 4 stars, Yellow = 3 stars, Orange = 2 stars, Red = 1 star). This allows you to quickly spot which branches are excelling and which are receiving poor feedback.
+**AI insights** sum up what stands out in this period's reviews, for example a drop in the average rating and why. Click **more insights** to see the rest.
 
----
-
-## 3. Average Rating Over Time
-
-![Screenshot of the Average Rating over time area chart with the time range dropdown highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/locations-analytics-time.png)
-
-This area chart tracks how your average star rating fluctuates day by day across your tracked locations.
-
-- **Reading the Chart:** The left axis measures the average rating (from **0.0** to **5.0**), and the bottom axis displays the dates. The shaded blue area represents your daily average, making it easy to identify peaks (good days) and dips (bad days).
-- **Time Range Filter:** Use the dropdown menu located at the top right of this specific section to adjust the chart's timeframe. You can toggle between viewing data for the **Last 24 hours**, **Last 7 days**, or **Last 30 days**.
+Under **What moved it**, each button is a branch or topic behind the change. Click one to read those reviews in Monitor.
 
 ---
 
-## 4. Aggregate Topics Word Cloud
+## 3. The Number Cards
 
-The **Aggregate Topics** section features a word cloud that extracts the most common themes and keywords mentioned by your reviewers.
+![Four number cards: Average rating, Reviews, Negative share and Lowest rated, each with its change against the previous period](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/analytics-kpis-v2.png)
 
-The visual size of a word reflects its frequency; the larger and bolder the text appears, the more often customers brought that specific topic up in their written feedback.
+- **Average rating:** the average stars of the reviews posted in the period. Every review counts once, so busier branches weigh more.
+- **Reviews:** how many reviews were posted, stars-only ones included.
+- **Negative share:** the share of reviews that gave 1 or 2 stars. Its arrow is in percentage points, so going from 12% to 15% shows ↑3%.
+- **Lowest rated:** the branch with the lowest average in the period. Only branches with enough reviews count, so one bad review can't decide it.
+
+The arrow under each number compares it with the period of the same length just before. If there were no reviews then, there's no arrow.
+
+---
+
+## 4. Negative Reviews by Branch
+
+![The Negative reviews by branch chart, with red bars for branches above the average share of 1–2★ reviews and grey bars for branches at or below it](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/analytics-negative-by-branch.png)
+
+This chart shows each branch's share of 1–2★ reviews, worst first. For example, 6 negative reviews out of 40 shows as 15%.
+
+- **Red bars:** branches **above average**.
+- **Grey bars:** branches **at or below average**.
+
+Branches with very few reviews, or with no negative ones, are left off the chart. The caption says how many.
+
+---
+
+## 5. Top Complaints
+
+![The Top complaints card listing the most common complaints from 1–2★ reviews, each with how many reviews mention it, an example quote and the branches it comes from most](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/analytics-top-complaints.png)
+
+**Top complaints** reads the period's 1–2★ reviews and groups them into the most common complaints. For each one you get:
+
+- how many reviews mention it,
+- an example quote from a real review,
+- the branches it comes from most.
+
+It's written by AI when you open the page, which can take up to 2 minutes.
+
+---
+
+## 6. The Branches Table
+
+![The Branches table listing every branch with its city, rating, negative share and number of reviews, with the change since the previous period](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/analytics/analytics-branches-table.png)
+
+The **Branches** table puts every branch's numbers side by side: **City**, **Rating**, **Negative** and **Reviews**, each with its change since the previous period.
+
+- **Click a column** to sort by it.
+- **Click a branch** to read its reviews in Monitor.

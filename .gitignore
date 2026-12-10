@@ -4,3 +4,8 @@ node_modules/
 _gcs-upload/
 _diagram-src/
 _media-originals/
+
+# Screenshot runner (capture/)
+.env
+.auth/
+_captures/

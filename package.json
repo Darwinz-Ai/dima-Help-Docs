@@ -9,12 +9,17 @@
   },
   "devDependencies": {
     "@types/node": "^26.1.2",
+    "@types/pngjs": "^6.0.5",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.65.2",
+    "pngjs": "^7.0.0",
     "tsx": "^4.23.5",
     "typescript": "^7.0.2"
   },
   "scripts": {
     "build:manifests": "tsx scripts/inject-reading-time.ts && tsx scripts/sync-docs.ts",
     "precommit": "npm run build:manifests && git add manifests/ docs/",
-    "upload:images": "tsx scripts/upload-images.ts"
+    "upload:images": "tsx scripts/upload-images.ts",
+    "capture": "tsx capture/run.ts"
   }
 }

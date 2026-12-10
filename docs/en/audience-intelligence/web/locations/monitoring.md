@@ -1,42 +1,89 @@
 ---
 label: Monitoring Locations
 description: >-
-  Learn how to track and filter Google Reviews for your company's physical
-  locations.
+  Learn how to read, search and filter the Google Reviews of every branch in
+  Monitor.
 order: 14
-readingTime: 2
+readingTime: 3
 ---
 
 # Monitoring Locations
 
-<video controls=""><source src="https://dubble.so/media/video/a1713625-aeea-4c1e-9f5d-b7e4a6f63822" type="video/mp4"></video>
-
-dima automatically extracts and tracks Google Reviews for all the physical company locations you have connected to your account. This allows you to monitor customer feedback and location performance directly from the platform.
+dima collects the Google Maps reviews of every branch you add. The **Monitor** tab is where you read them: all branches together or one at a time, searched and filtered down to the reviews you care about.
 
 ---
 
-## 1. Navigating the Monitor Page
+## 1. The Monitor Page
 
-![Screenshot of the Locations Monitor page showing the search bar, Monitor and Analysis tabs, and a list of locations with star ratings](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/monitor-page.png)
+![The Locations Monitor page with the search bar, date range, Filters and Add branch at the top, AI insights below them, the branch list on the left and the review feed on the right](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/monitor-page-v2.png)
 
-The Locations module is split into two main sections: **Monitor** and **Analysis**, which can be accessed via the tabs under the top search bar.
+Open **Locations** from the main sidebar, then click **Monitor**. The page has four parts:
 
-- **Search for a Location:** Use the search bar at the top of the page (under the dima logo) to look up a specific company location.
-- **View All Locations:** The Monitor page displays all of your company's connected locations alongside their overall star ratings.
-- **Read Recent Reviews:** Click on any specific location card to open its detailed view. This section displays the "Recent Reviews" from different users.
-- **Review Details:** Each individual review includes the user's name, the date it was posted, the text of the review, and the star rating given.
-- **Quick Filter:** You can click directly on the star icons in the summary to quickly filter and see only the users who left that specific rating.
+- **The bar at the top:** search, dates, **Filters** and **Add branch**.
+- **AI insights:** which branches to look at first, and why.
+- **The branch list** on the left.
+- **The review feed** on the right.
 
 ---
 
-## 2. Using Advanced Filters
+## 2. Searching and Picking Dates
 
-![Screenshot of the Locations filter menu showing sliders for Filtering Range and Number of Reviews, along with a list of locations](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/filters-menu.png)
+![The search box and date range at the top of the Monitor page, highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/monitor-search-and-dates.png)
 
-For more granular control over what you are viewing, you can use the dedicated Filters menu.
+- **Search review text:** type a word or phrase to see only the reviews that contain it.
+- **Date range:** click the dates to choose the period you want to read.
 
-1.  Click the **Filters** button located at the top right corner of the page.
-2.  **Filtering Range (Stars):** Use the drag handles on the left and right of this slider to set the minimum and maximum star ratings you want to see.
-3.  **Number of Reviews:** Use this slider to narrow down your search to locations that have a specific volume of reviews.
-4.  **Locations List:** Scroll to the bottom of the filter page to see a list of all locations associated with the company. You can select one or multiple specific locations to focus on.
-5.  Click the **Apply Filters** button at the bottom right of the page to execute your search and update your feed.
+Your search and dates also apply to the [Analytics](/en/guides/locations/analytics) tab, so you can switch between the two without setting them again.
+
+---
+
+## 3. AI Insights
+
+![The AI insights box at the top of Monitor, highlighted, with the insight, the Copy and Ask a follow-up actions, and buttons for the branches and topics it's about](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/monitor-ai-insights.png)
+
+**AI insights** sit above the reviews and tell you which branches to look at first, and why, based on the reviews in your period. Click **more insights** to expand the list. The buttons under them jump straight to the branch or topic they're about.
+
+- **Copy:** copy the insights to share them.
+- **Ask a follow-up:** ask dima a question about them.
+
+---
+
+## 4. Choosing a Branch
+
+![The branch list on the left of Monitor, highlighted, with a Find a branch box, an All branches row, and every branch with its rating](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/monitor-branch-list.png)
+
+The list on the left shows every branch with its Google rating.
+
+- **All branches** shows the reviews of every branch together.
+- **Click a branch** to read only its reviews. The feed's title changes to the branch's name, with a link to view it on Google Maps.
+- **Find a branch:** type a name to find it quickly when you have many branches.
+
+---
+
+## 5. Reading Reviews and Quick Filters
+
+![The quick filter buttons above the review feed, highlighted: Negative (1–2★), Positive (4–5★) and Reviews with text](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/monitor-quick-filters.png)
+
+Each review shows the reviewer's name, the stars, the branch, the date, the text and any photos. Click a photo to see it larger. Reviews with stars only show as "Rated without a comment". Click **Google Maps** on a review to open it on Google.
+
+Use the buttons above the feed to narrow it in one click:
+
+- **Negative (1–2★)**
+- **Positive (4–5★)**
+- **Reviews with text**
+
+The sort button at the start of the row orders the reviews by date or by stars. The arrows at the end move between pages.
+
+---
+
+## 6. Using Filters
+
+![The Filters window with the Reviews, Branches and Topics tabs on the side, star checkboxes, an Only reviews with written text option, and Reset and Apply buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/locations/monitoring/monitor-filters.png)
+
+Click **Filters** at the top of the page for more control. The window has three tabs:
+
+- **Reviews:** pick the **Stars** to include, and tick **Only reviews with written text** to hide stars-only reviews.
+- **Branches:** pick the branches or cities to include. This tab needs at least two branches.
+- **Topics:** pick the Google topics to include. These are the topics Google shows above a place's reviews; only some reviews have one.
+
+Click **Apply** to update the feed, or **Reset** to clear the filters. Filters apply to Analytics too.

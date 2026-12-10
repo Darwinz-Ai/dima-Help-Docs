@@ -146,6 +146,16 @@ Requires the Google Cloud CLI, signed in with access to the bucket (`gcloud auth
 - Skips files already in the bucket. If a file **changed**, it's skipped too, because the bucket has one URL for every branch and replacing it changes production immediately. Give the new version a new name (e.g. `-v2`) and update the link, or pass `--overwrite` if you really mean to replace it.
 - Warns about image links in the affected docs that point to files missing from the bucket.
 
+### Taking screenshots automatically
+
+Screenshots are taken from the app by `npm run capture`, not by hand. Each guide has a spec in `capture/guides/` that says which page to open, what to click and which card to capture; button and card names come from the app's own `messages/en.json` and `messages/ar.json`, so every shot is taken in both languages.
+
+1. Copy `.env.example` to `.env` and fill in the app URL and a demo account (never a customer's).
+2. `npx playwright install chromium` once.
+3. `npm run capture` (or `-- --only=locations`, `-- --locale=ar`, `-- --headed` to watch).
+
+Every shot is saved in `_captures/` to look at, and compared with the newest version already in the bucket. New and changed shots go to `_gcs-upload/`, changed ones as `-v2`, `-v3`... since the bucket never replaces a file. `_captures/report.md` lists the link each doc should use. A shot that fails means its button or card is gone, so that guide is out of date. Then upload with `npm run upload:images` and update the image links in the docs.
+
 ---
 
 ## How to Contribute

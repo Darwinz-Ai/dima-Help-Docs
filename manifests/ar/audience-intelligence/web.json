@@ -263,17 +263,24 @@
       "label": "المواقع",
       "items": [
         {
+          "label": "نظرة عامة على المواقع",
+          "slug": "locations/overview",
+          "path": "ar/audience-intelligence/web/locations/overview.md",
+          "description": "تعرّف على أداء فروعك بنظرة واحدة: الأدنى والأعلى تقييمًا، وأحدث التقييمات، وما يتحدث عنه العملاء، وموقع كل فرع على الخريطة.",
+          "order": 13
+        },
+        {
           "label": "مراقبة المواقع",
           "slug": "locations/monitoring",
           "path": "ar/audience-intelligence/web/locations/monitoring.md",
-          "description": "تعرف على كيفية تتبع وتصفية مراجعات جوجل للمواقع الفعلية لشركتك.",
+          "description": "تعرّف على كيفية قراءة تقييمات Google لكل فروعك والبحث فيها وتصفيتها في الرصد.",
           "order": 14
         },
         {
           "label": "تحليلات المواقع",
           "slug": "locations/analytics",
           "path": "ar/audience-intelligence/web/locations/analytics.md",
-          "description": "تعرف على كيفية تحليل بيانات التقييمات جوجل المجمعة عبر جميع المواقع الفعلية لشركتك.",
+          "description": "تعرّف على كيفية مقارنة تقييمات Google لفروعك: التقييم، والتقييمات السلبية، وأبرز الشكاوى، وتغيّر كل فرع.",
           "order": 15
         }
       ]

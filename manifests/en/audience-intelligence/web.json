@@ -263,17 +263,24 @@
       "label": "Locations",
       "items": [
         {
+          "label": "Locations Overview",
+          "slug": "locations/overview",
+          "path": "en/audience-intelligence/web/locations/overview.md",
+          "description": "See how your branches are doing at a glance: the lowest and top rated, the latest reviews, what people talk about and where every branch is.",
+          "order": 13
+        },
+        {
           "label": "Monitoring Locations",
           "slug": "locations/monitoring",
           "path": "en/audience-intelligence/web/locations/monitoring.md",
-          "description": "Learn how to track and filter Google Reviews for your company's physical locations.",
+          "description": "Learn how to read, search and filter the Google Reviews of every branch in Monitor.",
           "order": 14
         },
         {
           "label": "Locations Analytics",
           "slug": "locations/analytics",
           "path": "en/audience-intelligence/web/locations/analytics.md",
-          "description": "Learn how to analyze aggregate Google Review data across all your company's physical locations.",
+          "description": "Learn how to compare your branches' Google Reviews: ratings, negative reviews, top complaints and how each branch changed.",
           "order": 15
         }
       ]
