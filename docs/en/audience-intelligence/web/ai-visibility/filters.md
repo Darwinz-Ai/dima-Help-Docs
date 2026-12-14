@@ -15,16 +15,15 @@ By default, AI Visibility counts the answers to the unbranded prompts in your ma
 
 ## 1. Opening the Filters
 
-1. Open **AI Visibility** from the main sidebar.
-2. Click **Filters** in the top corner of the page.
+![The AI Visibility Overview with the Filters button in the top corner highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/filters-button.png)
 
-The filters panel has three tabs: **Prompts**, **Prompt topics** and **Personas**.
+Click **Filters** in the top corner of any AI Visibility tab. The window has three tabs on the side: **Prompts**, **Prompt topics** and **Personas**.
 
 ---
 
 ## 2. The Prompts Tab
 
-![Screenshot of the Prompts tab with the Prompt language and Prompt type options](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/prompts-tab.png)
+![The Prompts tab of the Filters window, with English and Arabic under Prompt language, and Branded and Unbranded under Prompt type, Unbranded picked](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/filters-prompts-tab.png)
 
 ### Prompt language
 
@@ -32,18 +31,24 @@ Pick **English**, **Arabic** or both. When neither is picked, prompts in all lan
 
 ### Prompt type
 
+Each card shows an example of the prompt it stands for:
+
+- **Branded:** prompts that name your brand, e.g., _What is Dima known for?_ These show what AI says about you when someone asks about you directly.
 - **Unbranded:** prompts that don't name your brand, e.g., _Which brand is the best choice?_ These show whether AI brings you up on its own.
-- **Branded:** prompts that name your brand, e.g., _What is your brand known for?_ These show what AI says about you when someone asks about you directly.
 
 ![Diagram comparing branded prompts, which name your brand, with unbranded prompts, which don't](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/filters-branded-vs-unbranded.png)
 
 > **Note:** AI Visibility starts on **Unbranded** prompts only. In branded prompts, AI almost always mentions you because the question already does, which would make your mention rate look higher than it really is.
 
+![The Prompts tab with neither Branded nor Unbranded picked, and the hint None selected means both branded and unbranded prompts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/filters-prompt-type-none.png)
+
+Click a picked card again to unpick it. When no prompt type is picked, both branded and unbranded prompts are counted.
+
 ---
 
 ## 3. The Prompt Topics Tab
 
-![Screenshot of the Prompt topics tab with a few topics picked](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/topics-tab.png)
+![The Prompt topics tab of the Filters window, with one card per prompt topic and the hint None selected means all prompt topics](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/filters-topics-tab.png)
 
 Pick one or more **prompt topics** to only count the answers to prompts about them. When none is picked, all prompt topics are counted.
 
@@ -51,7 +56,7 @@ Pick one or more **prompt topics** to only count the answers to prompts about th
 
 ## 4. The Personas Tab
 
-![Screenshot of the Personas tab with a persona picked](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/personas-tab.png)
+![The Personas tab of the Filters window, with one card per persona and the hint None selected means all personas](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/filters-personas-tab.png)
 
 Pick one or more **personas**, the types of customers the prompts are written for, to only count the answers to their prompts. When none is picked, all personas are counted.
 
@@ -59,7 +64,9 @@ Pick one or more **personas**, the types of customers the prompts are written fo
 
 ## 5. Applying Your Filters
 
-Click **Apply** to update the page. Click **Reset** to go back to the default filters, or close the panel without applying them.
+![The Filters window with the Reset and Apply buttons at the bottom](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/ai-visibility/filters/filters-prompts-tab.png)
+
+Click **Apply** at the bottom of the window to update the page. Click **Reset** to go back to the default filters, or close the window without applying them.
 
 Your filters apply to the **Overview**, **AI Perception** and **Trends**, except for the **Recommendations**, which always cover all your answers for the month.
 

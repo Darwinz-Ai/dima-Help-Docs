@@ -38,10 +38,10 @@
       "label": "شائع",
       "items": [
         {
-          "label": "استخدام الفلاتر",
-          "slug": "common/filters",
-          "path": "ar/audience-intelligence/web/common/filters.md",
-          "description": "تعرف على كيفية تصفية بياناتك على وسائل التواصل الاجتماعي ووسائل الإعلام حسب الانطباع والتركيبة السكانية والمواضيع والمنصات.",
+          "label": "لوحات معلومات التحليلات",
+          "slug": "common/analytics",
+          "path": "ar/audience-intelligence/web/common/analytics.md",
+          "description": "افهم المخططات والمقاييس المتوفرة في علامة التبويب 'التحليلات' عبر الوحدات المختلفة لتتبع الأداء والمشاعر والتوزيع.",
           "order": 999
         },
         {
@@ -52,35 +52,31 @@
           "order": 999
         },
         {
-          "label": "لوحات معلومات التحليلات",
-          "slug": "common/analytics",
-          "path": "ar/audience-intelligence/web/common/analytics.md",
-          "description": "افهم المخططات والمقاييس المتوفرة في علامة التبويب 'التحليلات' عبر الوحدات المختلفة لتتبع الأداء والمشاعر والتوزيع.",
+          "label": "استخدام الفلاتر",
+          "slug": "common/filters",
+          "path": "ar/audience-intelligence/web/common/filters.md",
+          "description": "تعرف على كيفية تصفية بياناتك على وسائل التواصل الاجتماعي ووسائل الإعلام حسب الانطباع والتركيبة السكانية والمواضيع والمنصات.",
           "order": 999
         },
         {
           "label": "الرصد",
           "slug": "common/monitor",
+          "path": "ar/audience-intelligence/web/common/monitor.md",
+          "description": "تعرّف على صفحة الرصد في رؤى الجمهور والمجموعات والصفحة الشخصية: الشريط العلوي، والأرقام الإجمالية، والموضوعات الرئيسية، وقائمة المنشورات.",
+          "order": 999,
           "children": [
             {
               "label": "تثبيت المنشورات",
               "slug": "common/monitor/pinning-posts",
               "path": "ar/audience-intelligence/web/common/monitor/pinning-posts.md",
-              "description": "تعرف على كيفية تثبيت منشورات معينة في أعلى موجز المراقبة الخاص بك لسهولة التتبع وإدارة الأزمات.",
+              "description": "تعرف على كيفية تثبيت منشورات معينة في موجز المراقبة الخاص بك لسهولة التتبع وإدارة الأزمات.",
               "order": 10
             },
             {
-              "label": "فرز المنشورات",
-              "slug": "common/monitor/sorting-posts",
-              "path": "ar/audience-intelligence/web/common/monitor/sorting-posts.md",
-              "description": "تعرف على كيفية ترتيب المنشورات في موجز المراقبة الخاص بك بناءً على مقاييس مثل الإعجابات أو التعليقات أو المشاهدات أو عدد المتابعين.",
-              "order": 999
-            },
-            {
-              "label": "إنشاء وتنزيل التقارير",
-              "slug": "common/monitor/download-report",
-              "path": "ar/audience-intelligence/web/common/monitor/download-report.md",
-              "description": "تعرف على كيفية تحديد المنشورات، وإضافتها إلى مجموعة، وتصديرها كعروض تقديمية أو جداول أو رسائل بريد إلكتروني.",
+              "label": "الإجراءات المجمعة",
+              "slug": "common/monitor/bulk-actions",
+              "path": "ar/audience-intelligence/web/common/monitor/bulk-actions.md",
+              "description": "تعرف على كيفية تنفيذ إجراءات جماعية على منشورات متعددة، مثل تحديث الانطباع أو تغيير المواضيع أو تعيين تصنيفات في وقت واحد.",
               "order": 999
             },
             {
@@ -91,10 +87,17 @@
               "order": 999
             },
             {
-              "label": "الإجراءات المجمعة",
-              "slug": "common/monitor/bulk-actions",
-              "path": "ar/audience-intelligence/web/common/monitor/bulk-actions.md",
-              "description": "تعرف على كيفية تنفيذ إجراءات جماعية على منشورات متعددة، مثل تحديث الانطباع أو تغيير المواضيع أو تعيين تصنيفات في وقت واحد.",
+              "label": "إنشاء وتنزيل التقارير",
+              "slug": "common/monitor/download-report",
+              "path": "ar/audience-intelligence/web/common/monitor/download-report.md",
+              "description": "تعرف على كيفية تحديد المنشورات، وإضافتها إلى مجموعة، وتصديرها كعروض تقديمية أو جداول أو رسائل بريد إلكتروني.",
+              "order": 999
+            },
+            {
+              "label": "فرز المنشورات",
+              "slug": "common/monitor/sorting-posts",
+              "path": "ar/audience-intelligence/web/common/monitor/sorting-posts.md",
+              "description": "تعرف على كيفية فرز المنشورات في موجز المراقبة حسب التاريخ أو التفاعل، والجمع بين أكثر من ترتيب حسب الأولوية.",
               "order": 999
             }
           ]
@@ -105,17 +108,17 @@
       "label": "مصنوع لك",
       "items": [
         {
-          "label": "كيف تُحتسب الأرقام",
-          "slug": "made-for-you/how-numbers-created",
-          "path": "ar/audience-intelligence/web/made-for-you/how-numbers-created.md",
-          "description": "افهم بدقة كيف تحسب مخططات مصنوع لك أرقامها: ما الذي يدخل في كل إجمالي، وما الذي يُستبعد منه، ولماذا قد يعرض مخططان نتائج مختلفة.",
-          "order": 1
-        },
-        {
           "label": "إنشاء لوحات التحكم",
           "slug": "made-for-you/creating-dashboards",
           "path": "ar/audience-intelligence/web/made-for-you/creating-dashboards.md",
           "description": "تعرّف على كيفية بناء، وتعديل، وتخصيص، وتصفية، ومشاركة، وإدارة لوحات التحكم المخصصة في وحدة \"مُصمم لك\" (Made For You).",
+          "order": 1
+        },
+        {
+          "label": "كيف تُحتسب الأرقام",
+          "slug": "made-for-you/how-numbers-created",
+          "path": "ar/audience-intelligence/web/made-for-you/how-numbers-created.md",
+          "description": "افهم بدقة كيف تحسب مخططات مصنوع لك أرقامها: ما الذي يدخل في كل إجمالي، وما الذي يُستبعد منه، ولماذا قد يعرض مخططان نتائج مختلفة.",
           "order": 1
         },
         {
@@ -187,74 +190,62 @@
       ]
     },
     {
-      "label": "تحليل المحادثات",
-      "items": [
-        {
-          "label": "مراقبة التعليقات",
-          "slug": "conversation-analysis/monitoring",
-          "path": "ar/audience-intelligence/web/conversation-analysis/monitoring.md",
-          "description": "تعرف على كيفية تتبع التعليقات والردود وتحليلها لفهم انطباع المجتمع بما يتجاوز المنشور الأصلي.",
-          "order": 1
-        },
-        {
-          "label": "استخدام الفلاتر",
-          "slug": "conversation-analysis/filters",
-          "path": "ar/audience-intelligence/web/conversation-analysis/filters.md",
-          "description": "تعرف على كيفية تصفية سلاسل التعليقات بناءً على كل من سمات المنشور الأصلي والسمات المحددة للردود.",
-          "order": 2
-        },
-        {
-          "label": "لوحة معلومات التحليلات",
-          "slug": "conversation-analysis/analytics",
-          "path": "ar/audience-intelligence/web/conversation-analysis/analytics.md",
-          "description": "تعرف على كيفية تحليل الانطباع والمشاعر ومواضيع التعليقات والردود على صفحاتك الرسمية.",
-          "order": 13
-        }
-      ]
-    },
-    {
       "label": "المؤثرين",
       "items": [
         {
-          "label": "مجموعة المؤثرين",
+          "label": "نظرة عامة على المؤثرين",
+          "slug": "influencers/overview",
+          "path": "ar/audience-intelligence/web/influencers/overview.md",
+          "description": "اعرف أسبوع مؤثريك بنظرة واحدة: قصصهم، وماذا يقول الجمهور، وأبرز المنشورات، وأبطال علامتك، ومن يكتسب الزخم.",
+          "order": 0.5
+        },
+        {
+          "label": "اكتشاف المؤثرين",
           "slug": "influencers/influencers-pool",
           "path": "ar/audience-intelligence/web/influencers/influencers-pool.md",
-          "description": "تعرف على كيفية مراجعة أداء المؤثر وتقييم المخاطر وتحديد المؤثّرين المتوافقين مع علامتك التجارية.",
+          "description": "تعرّف على كيفية العثور على المؤثرين في مجموعتك، والاطلاع على أدائهم وملاءمتهم لعلامتك ومخاطرهم، ومطابقتهم مع علامتك من تبويب اكتشف.",
           "order": 1
         },
         {
           "label": "المؤثّرون المتوافقون",
           "slug": "influencers/matched-influencers",
           "path": "ar/audience-intelligence/web/influencers/matched-influencers.md",
-          "description": "تعرف على كيفية مراجعة المؤثّرين المتوافقين معك، وتتبع محتواهم، وتحليل تقييمات المخاطر، وعرض منشوراتهم وقصصهم حول علامتك التجارية.",
+          "description": "تعرّف على كيفية مراجعة المؤثرين المتوافقين مع علامتك، وإضافة مؤثر عبر رابط حسابه، ومتابعة منشوراتهم وقصصهم عن علامتك.",
           "order": 2
         },
         {
           "label": "تصفية المؤثرين",
           "slug": "influencers/filters",
           "path": "ar/audience-intelligence/web/influencers/filters.md",
-          "description": "تعرف على كيفية تضييق نطاق مجموعة المؤثرين الخاصة بك حسب الحجم والمنطقة والفئة والمنصة للعثور على التطابق المثالي.",
+          "description": "تعرّف على كيفية تصفية المؤثرين في اكتشف حسب الحجم والفئة والمنطقة والمنصة، وتضييق محتواهم في الرصد والتحليلات.",
           "order": 3
+        },
+        {
+          "label": "رصد محتوى المؤثرين",
+          "slug": "influencers/monitor",
+          "path": "ar/audience-intelligence/web/influencers/monitor.md",
+          "description": "تعرّف على كيفية قراءة منشورات وقصص مؤثريك المتوافقين عن علامتك في الرصد، مع ملخص الذكاء الاصطناعي وتفاصيل كل منشور.",
+          "order": 3.5
         },
         {
           "label": "تحليلات ردود المؤثرين",
           "slug": "influencers/comment-analytics",
           "path": "ar/audience-intelligence/web/influencers/comment-analytics.md",
-          "description": "تعرف على كيفية معرفة تفاعل الجمهور مع منشورات المؤثر عن علامتك التجارية، من خلال تحليل انطباع التعليقات ومشاعرها ومواضيعها وكلماتها.",
+          "description": "تعرّف على كيفية معرفة تفاعل الناس مع منشورات مؤثريك المتوافقين عن علامتك، من الانطباع والمشاعر في ردودهم إلى الردود التي تستحق المتابعة.",
           "order": 4
         },
         {
-          "label": "رصد قصص المؤثرين",
+          "label": "قصص المؤثرين",
           "slug": "influencers/story-monitor",
           "path": "ar/audience-intelligence/web/influencers/story-monitor.md",
-          "description": "تعرف على كيفية مشاهدة قصص المؤثرين المتوافقين معك عن علامتك التجارية، وتصفحها وترتيبها في رصد القصص، وحفظ القصة كفيديو أو صورة.",
+          "description": "تعرّف على كيفية العثور على قصص مؤثريك المتوافقين عن علامتك ومشاهدتها في الرصد، وقراءة تفاصيلها، ومعرفة عدد من وصلت إليهم.",
           "order": 5
         },
         {
           "label": "تحليلات تأثير المؤثرين",
           "slug": "influencers/impact-analysis",
           "path": "ar/audience-intelligence/web/influencers/impact-analysis.md",
-          "description": "تعرف على كيفية قياس تأثير منشورات وقصص المؤثرين المتوافقين معك، ومقارنتهم جنبًا إلى جنب، ومعرفة المنصات وأحجام المؤثرين التي تجلب أكبر قدر من المحتوى.",
+          "description": "تعرّف على كيفية قياس منشورات وقصص مؤثريك المتوافقين، ومقارنتهم جنبًا إلى جنب، ومعرفة المنصات وأحجام المؤثرين التي تجلب أكبر قدر من المحتوى.",
           "order": 19
         }
       ]
@@ -289,31 +280,38 @@
       "label": "تقييمات التجارة الإلكترونية",
       "items": [
         {
-          "label": "مراقبة تقييمات المنتجات",
+          "label": "نظرة عامة على المنتجات",
+          "slug": "e-commerce-reviews/overview",
+          "path": "ar/audience-intelligence/web/e-commerce-reviews/overview.md",
+          "description": "اعرف حال منتجاتك بنظرة واحدة: الأقل والأعلى تقييمًا، وكل منتجاتك، وأحدث التقييمات، وما يتحدث عنه المشترون.",
+          "order": 0.5
+        },
+        {
+          "label": "رصد تقييمات المنتجات",
           "slug": "e-commerce-reviews/reviews",
           "path": "ar/audience-intelligence/web/e-commerce-reviews/reviews.md",
-          "description": "تعرف على كيفية تتبع وتحليل ملاحظات العملاء لمنتجاتك عبر منصات التجارة الإلكترونية الكبرى.",
+          "description": "تعرّف على كيفية قراءة تقييمات منتجاتك من كل المتاجر الإلكترونية في الرصد، لمنتج واحد أو لكل المنتجات معًا.",
           "order": 1
         },
         {
-          "label": "لوحة معلومات التحليلات",
+          "label": "تحليلات المنتجات",
           "slug": "e-commerce-reviews/analytics",
           "path": "ar/audience-intelligence/web/e-commerce-reviews/analytics.md",
-          "description": "تعرف على كيفية تفسير لوحة معلومات التحليلات لتتبع انطباع المنتج والتقييمات وحجم التقييمات بمرور الوقت.",
+          "description": "تعرّف على كيفية قراءة تقييمات منتجاتك أرقامًا ورسومًا بيانية: التقييم، والتقييمات السلبية، وأبرز الشكاوى، والمتاجر، ومنتجاتك الأكثر تقييمًا.",
           "order": 2
         },
         {
-          "label": "إنشاء رؤى التقييمات",
+          "label": "رؤى الذكاء الاصطناعي للتقييمات",
           "slug": "e-commerce-reviews/insights",
           "path": "ar/audience-intelligence/web/e-commerce-reviews/insights.md",
-          "description": "تعرف على كيفية استخدام الرؤى المدعومة بالذكاء الاصطناعي لطرح أسئلة وتلخيص الملاحظات من تقييمات منتجات التجارة الإلكترونية الخاصة بك.",
+          "description": "تعرّف على كيفية قراءة ذكاء ديما الاصطناعي لتقييمات منتجاتك نيابةً عنك: أي المنتجات تستحق نظرك أولًا، وما الذي تغيّر في الفترة، ومما يشتكي المشترون.",
           "order": 3
         },
         {
           "label": "استخدام الفلاتر",
           "slug": "e-commerce-reviews/filters",
           "path": "ar/audience-intelligence/web/e-commerce-reviews/filters.md",
-          "description": "تعرف على كيفية تضييق نطاق بيانات تقييمات التجارة الإلكترونية الخاصة بك حسب المنصة وتقييم المراجعة وتقييم المنتج.",
+          "description": "تعرّف على كيفية تضييق تقييمات منتجاتك حسب النص والتواريخ والنجوم والمحتوى والمتجر والمنتج.",
           "order": 4
         }
       ]
@@ -343,17 +341,17 @@
           "order": 3
         },
         {
-          "label": "التسميات",
-          "slug": "manage/labels",
-          "path": "ar/audience-intelligence/web/manage/labels.md",
-          "description": "تعرّف على كيفية إنشاء التسميات وتعديلها وحذفها لوسم بياناتك وتنظيمها،  مما يسهّل تصفية الإشارات ومتابعة حملات معينة.",
-          "order": 4
-        },
-        {
           "label": "المجموعات",
           "slug": "manage/groups",
           "path": "ar/audience-intelligence/web/manage/groups.md",
           "description": "تعرف على كيفية إضافة وتعديل وحذف مجموعات فيسبوك لمراقبة نقاشات واتجاهات المجتمع.",
+          "order": 4
+        },
+        {
+          "label": "التسميات",
+          "slug": "manage/labels",
+          "path": "ar/audience-intelligence/web/manage/labels.md",
+          "description": "تعرّف على كيفية إنشاء التسميات وتعديلها وحذفها لوسم بياناتك وتنظيمها،  مما يسهّل تصفية الإشارات ومتابعة حملات معينة.",
           "order": 4
         },
         {

@@ -21,7 +21,8 @@ function generateManifests() {
 
                 const groupsMap = new Map<string, ManifestGroup>();
                 const searchItems: SearchItem[] = []; // Collect search index items
-                const files = globSync("**/*.md", { cwd: targetDir, posix: true });
+                // Sorted so every run builds the same manifest
+                const files = globSync("**/*.md", { cwd: targetDir, posix: true }).sort();
 
                 files.forEach((file) => {
                     const normalizedFile = file.replace(/\\/g, '/');
@@ -77,13 +78,20 @@ function generateManifests() {
                             order: docOrder
                         })
                     } else if (pathParts.length === 2) {
-                        group.items.push({
-                            label: docLabel,
-                            slug,
-                            path: cleanPath,
-                            description: data.description || "",
-                            order: docOrder
-                        });
+                        // A doc can share its name with a folder (common/monitor.md + common/monitor/):
+                        // it becomes that folder's entry, whichever of the two is read first
+                        const folderItem = group.items.find((item) => item.slug === slug && !item.path);
+                        if (folderItem) {
+                            Object.assign(folderItem, { label: docLabel, path: cleanPath, description: data.description || "", order: docOrder });
+                        } else {
+                            group.items.push({
+                                label: docLabel,
+                                slug,
+                                path: cleanPath,
+                                description: data.description || "",
+                                order: docOrder
+                            });
+                        }
                     } else if (pathParts.length === 3) {
                         const parentFolder = pathParts[1] ?? "";
                         const parentSlug = `${groupFolder}/${parentFolder}`;

@@ -1,55 +1,76 @@
 ---
 label: Generating & Downloading Reports
 description: >-
-  Learn how to select posts, add them to a collection, and export them as
-  presentations, tables, or emails.
+  Learn how to collect specific posts from your monitoring feed and export them
+  into professional reports in various formats.
 readingTime: 2
 ---
 
-# Generating & Downloading Reports
+# Making a Report
 
-<video controls=""><source src="https://dubble.so/media/video/327cdcee-0347-4525-9280-92742be74959" type="video/mp4"></video>
-
-dima allows you to handpick specific posts and compile them into a customized report for analytical purposes. You can export these reports in several formats including Table, Presentation, and Email which you can send them directly to your contacts.
-
-This reporting feature is available across the **Audience Intelligence**, **Groups**, and **Own Page** modules.
+A report is a set of posts you pick yourself, for example the most important mentions of the week, sent as a presentation, an email or a table. You build it up while you read: add posts to it from the feed, then send it when you're ready. It works the same way in **Audience Intelligence**, **Groups** and **Own Pages**. The pictures come from Audience Intelligence.
 
 ---
 
-## 1. Adding Posts to Your Report Collection
+## 1. Adding Posts to Your Report
 
-![Screenshot showing the posts feed with individual post checkboxes selected and the Add selection to Report icon highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-step-1.png)
+![The download icon in the bar above the posts open, with Add selected to Report and Remove selected from Report](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-add.png)
 
-Before you can download or send a report, you first need to select the posts you want to include.
+In [Monitor](/en/guides/common/monitor), tick the checkbox on the posts you want. [Learn more about selecting posts.](/en/guides/common/monitor/bulk-actions) Then click the download icon in the bar above the feed and choose **Add selected to Report**.
 
-1. **Select Individual Posts:** Hover over the post you want to include, then click the checkbox that appears at the top right corner.
-2. **Select All Posts (Optional):** To bulk-select, use the **Select All** icon (or its neighboring dropdown) located above the posts feed.
-3. **Add to Collection:** Once your posts are selected, click the **Add selected to Report** icon (the download arrow icon located between the posts' statistics and the posts themselves).
+To take posts back out, select them and choose **Remove selected from Report**.
 
----
+You can also add posts from:
 
-## 2. Reviewing and Formatting the Report
+- **The line that appears when a whole page is selected:** click **Add selection to Report**.
+- **Key Themes:** click a theme's **⋮** and choose **Add all to Report**.
 
-![Screenshot of the Download Report pop-up showing the list of collected posts, the trash icon for removal, and the report format options at the bottom right](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-step-2.png)
-
-Once you have added posts to your collection, you can review them and choose your export format.
-
-1. Click the **Download Report** button located at the top right corner of the page (just below the company logo).
-2. A pop-up will appear displaying all the posts currently in your report collection.
-3. **Refine your list:** If you need to remove a post from the report, hover over it and click the **Trash** icon next to the post's URL. You can also click **Clear All** at the bottom left to empty the entire collection.
-4. **Choose a Format:** At the bottom right corner of the pop-up, click on your desired report type (e.g., Table, Presentation, Email).
-
-> **Pro Tip (Quick Export):** If you don't need to review your posts, you can skip the review pop-up entirely by clicking the dropdown arrow directly _next_ to the "Download Report" button and selecting your template from there.
+> **Note:** Your report is kept in this browser until you send it or clear it.
 
 ---
 
-## 3. Sending and Downloading
+## 2. Opening Your Report
 
-![Screenshot of the Send confirmation pop-up showing the Contacts dropdown field and the Keep posts in collection checkbox](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-step-3.png)
+![The Download Report button at the top right, highlighted, with the number of posts in the report and an arrow beside it](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-button.png)
 
-After selecting your report format, a final **Send confirmation** pop-up will appear.
+The **Download Report** button at the top right shows how many posts are in your report. Click it to open the report.
 
-1. **Select Recipients:** Use the **Contacts** dropdown to choose who should receive the report. You can type an email address in the search box to quickly find someone.
-   > **Note:** If you don't see any contacts available to select, you'll need to create them first. [Learn how to add a contact here.](/en/guides/manage/contacts)
-2. **Manage Collection:** By default, posts are removed from your collection after the report is sent. If you want to reuse this batch of posts for another report, check the **"Keep posts in collection"** box.
-3. **Finish:** Click the **Send** button at the bottom right corner of the pop-up to generate and distribute the report.
+---
+
+## 3. Checking the Posts
+
+![The Download Report window: a Search by URL box, the list of posts with View Post and Remove on each, the number of items, Clear All, and Presentation, Email and Table buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-dialog.png)
+
+The window lists every post in your report:
+
+- **Search by URL...** finds a post in the list.
+- **View Post** opens the post on its platform. **Remove** takes it out of the report.
+- **Clear All** empties the report.
+
+When the list is right, choose the format at the bottom:
+
+- **Presentation:** a PowerPoint deck.
+- **Email:** the posts laid out in an email.
+- **Table:** an Excel sheet.
+
+---
+
+## 4. Sending the Report
+
+![The Send confirmation window with a Contacts menu, Keep posts in collection and Include comments, and Cancel and Send buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-send.png)
+
+The report is sent by email. In **Send confirmation**:
+
+- **Contacts:** pick who gets the report. Add contacts first if the list is empty.
+- **Keep posts in collection:** keep the posts in your report after sending, so you can send them again later.
+- **Include comments** (**Table** only): add the comments on each post to the sheet.
+
+Click **Send**. dima tells you once the report is on its way.
+
+---
+
+## 5. Sending Without Opening the Report
+
+![The menu under the arrow next to Download Report, highlighted: Presentation, Email and Table](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/download-report/download-report-quick-export.png)
+
+To skip the list, click the arrow next to **Download Report** and choose **Presentation**, **Email** or **Table** to go straight to **Send confirmation**. The menu is off until your report has posts in it.

@@ -1,112 +1,87 @@
 ---
 label: Influencer Impact Analytics
 description: >-
-  Learn how to measure the impact of your matched influencers' posts and
-  stories, compare them side by side, and see which platforms and influencer
-  sizes bring the most content.
+  Learn how to measure your matched influencers' posts and stories, compare
+  them side by side, and see which platforms and influencer sizes bring the
+  most content.
 order: 19
-readingTime: 4
+readingTime: 3
 ---
 
 # Influencer Impact Analytics
 
-<video controls=""><source src="https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/impact-analytics.mp4" type="video/mp4"></video>
-
-The **Influencer Impact Analytics** page shows how much content your matched influencers have published about your company, both **posts** and **stories**, and how far it reached. Use it to see who is delivering, compare influencers side by side, and spot which platforms and influencer sizes bring the most content.
+The **Analytics** tab shows how much content your matched influencers published about your brand, both **posts** and **stories**, and how far it reached. Use it to see who's delivering, compare influencers side by side, and spot which platforms and influencer sizes bring the most content.
 
 ---
 
-## 1. Opening Impact Analytics
+## 1. The Analytics Page
 
-![Screenshot of the Influencer Impact Analytics page with the scorecards, the Influencer Performance table and the two content distribution cards](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/impact-dashboard.png)
+![The Influencers Analytics page with the search, dates and Filter bar at the top, three scorecards, the Influencer Performance table, and the Content by Platform and Content by Influencer Size cards](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/analytics-page.png)
 
-1. Open the **Influencers** page from the main sidebar.
-2. Click **Influencer Impact Analytics**.
+Open **Influencers** from the main sidebar, then click **Analytics**. The page only covers the influencers matched to your company.
 
-The page only includes influencers matched to your company. If it's empty, [learn how to match influencers here.](/en/guides/influencers/influencers-pool)
+The bar at the top decides which content is counted: **Search content & media**, the date range and **Filter**. It's shared with **Monitor**, so your choices carry over. See [Filtering Influencers](/en/guides/influencers/filters).
 
 ---
 
-## 2. Reading the Scorecards
+## 2. The Scorecards
 
-![Screenshot of the three scorecards: Total Views, Influencers With Content and Total Content](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/scorecards.png)
+![The three scorecards: Total Views with On posts and Est. story views, Influencers With Content with 3 of 4 and 75%, and Total Content with Posts and Stories](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/analytics-scorecards.png)
 
 The scorecards at the top sum up everything on the page:
 
 - **Total Views:** how many times the content was seen, split into views **On posts** and **Est. story views**.
-- **Influencers With Content:** how many of your matched influencers published at least one post or story in the period.
-- **Total Content:** how many pieces of content were published, split into **Posts** and **Stories**.
+- **Influencers With Content:** how many of your matched influencers published at least one post or story, out of all of them (or out of the ones you filtered by), with the share.
+- **Total Content:** how many posts and stories were published, split into **Posts** and **Stories**.
 
-> **Note:** Story views are **estimated**. Platforms don't share the real view count of a story, so dima estimates how many people are likely to have seen it, based on the influencer's followers and how many views their reels have been getting.
+A post made by several influencers together counts once here. Hover over the **?** on a card to see how it's worked out.
+
+> **Note:** Story views are **estimated**. Platforms don't share how many people watched a story, so dima estimates it from each influencer's followers. Post views come from the platform itself.
 
 ---
 
 ## 3. Comparing Influencers
 
-![Screenshot of the Influencer Performance table with the Posts and Stories column groups](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/influencer-performance-table.png)
+![The Influencer Performance table, highlighted, with each influencer's Brand Relevance, their posts' Views, Engagement and Count, and their stories' Est. Views and Count](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/analytics-performance-table.png)
 
-The **Influencer Performance** table lists each influencer with their follower count and **Brand Relevance**, followed by two groups of columns:
+The **Influencer Performance** table lists every influencer with at least one post or story, most viewed first. Each row shows:
 
-- **Posts:** the posts' **Views**, **Engagement** (likes, comments and shares) and **Count**.
-- **Stories:** the stories' **Est. Views** and **Count**.
+- **Influencer:** their photo, name and handle, with a link to their profile.
+- **Brand Relevance:** how closely they match your brand.
+- **Posts:** their posts' **Views**, **Engagement** and **Count**. Under the count, you'll see how many posts they **authored** and how many were a **collab**, where they were tagged on someone else's post.
+- **Stories:** their stories' **Est. Views** and **Count**.
 
-Under the posts count, dima shows how many of the posts the influencer **authored** themselves and how many were a **collab**, where they were tagged as a collaborator on someone else's post.
-
-Click an influencer's row to open their content in a new tab, where you can browse it in the **Post Monitor** and **Story Monitor**.
-
----
-
-## 4. Seeing Where the Content Comes From
-
-![Screenshot of the Content by Platform and Content by Influencer Size cards, with posts and stories shown in each bar](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/content-distribution.png)
-
-Two cards at the bottom break the content down, with **posts** and **stories** shown in different colors in each bar:
-
-- **Content by Platform:** how much content went out on each platform, such as Instagram, TikTok or YouTube.
-- **Content by Influencer Size:** how much content came from **Nano**, **Micro**, **Mid**, **Macro** and **Mega** influencers. Influencers dima hasn't sized yet are listed as **Pending**.
-
-Each row shows how many influencers it covers and its share of all the content. Hover over a row to see its posts and stories counts and the influencers behind them. Click a row to open that content in a new tab.
+A collab post counts in full for every influencer on it, so the rows can add up to more than the scorecards. Click a row to see that influencer's content in [Monitor](/en/guides/influencers/monitor).
 
 ---
 
-## 5. Filtering the Page
+## 4. Content by Platform
 
-![Screenshot of the Impact Analytics filter panel on the Content tab, with the posts-only note above Label and Type](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/impact-filters.png)
+![The Content by Platform card, highlighted, with a row for TikTok and one for Instagram, each with its number of influencers, content and share](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/analytics-by-platform.png)
 
-The bar at the top of the page decides which content is counted:
+**Content by Platform** shows how much content went out on each platform, such as Instagram, TikTok or YouTube. Each row shows how many influencers published there, how much content they published and its share of all the content. Its bar splits **Posts** and **Stories** by colour.
 
-- **Search:** only include content whose text or media description contains your search.
-- **Date range:** only include content from a period. [Learn how to use the date filter here.](/en/guides/common/date-filter)
-- **Filter:** opens the filter panel, which has two tabs on its left edge.
+Hover over a row to see its posts and stories counts and the influencers behind them. Click a row to see that content in [Monitor](/en/guides/influencers/monitor).
 
-### The General Tab
+---
 
-- **Sentiment:** _Positive_, _Neutral_ or _Negative_.
-- **Emotion:** _Trust_, _Joy_, _Fear_, _Surprise_, _Sadness_, _Disgust_, _Anger_ or _Anticipation_.
-- **Platform:** one or more platforms, such as X, Facebook, Instagram, TikTok, YouTube, LinkedIn and Snapchat.
+## 5. Content by Influencer Size
 
-### The Content Tab
+![The Content by Influencer Size card, highlighted, with a row for Mega and one for Mid influencers, each with its number of influencers, content and share](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/impact-analysis/analytics-by-size.png)
 
-- **Influencers:** pick the influencers to include. Leave it empty to include all your matched influencers.
-- **Topic:** your company's topics.
-- **Label:** your custom labels.
-- **Type:** _Organic Mentions_, _Public Groups_, _Private Groups_ or _Own Page_. When you pick a group or own page type, a **Groups** or **Own Pages** picker appears so you can narrow it down further.
+**Content by Influencer Size** shows how much content came from **Mega**, **Macro**, **Mid**, **Micro** and **Nano** influencers, from the biggest following to the smallest. Influencers dima hasn't sized yet are listed as **Pending**.
 
-> **Note:** **Label**, **Type**, **Groups** and **Own Pages** only apply to **posts**, not stories. Stories are still counted when these filters are set.
-
-### Applying Your Filters
-
-Click **Apply** to update the page. Click **Reset** to clear your choices, or the **X** in the top-right corner to close the panel without applying them.
+The rows work like the platform card: hover for the breakdown, click to see the content in Monitor.
 
 ---
 
 ## Frequently Asked Questions
 
 **Why is a story's view count marked "Est."?**
-Platforms don't share how many people watched a story, so dima estimates it from the influencer's followers and how many views their reels have been getting. Post views come from the platform itself.
+Platforms don't share how many people watched a story, so dima estimates it from the influencer's followers. Post views come from the platform itself.
 
 **Why didn't the story numbers change when I filtered by Label or Type?**
-Those filters only apply to posts. Use **Influencers**, **Topic**, **Sentiment**, **Emotion**, **Platform**, the search or the date range to narrow down stories.
+Those filters only apply to posts. Use the search, dates, **Content type**, **Sentiment**, **Emotion**, **Platform**, **Influencers** or **Topic** to narrow down stories.
 
-**How do I watch an influencer's stories?**
-Click their row in the Influencer Performance table, then open **Story Monitor**. [Learn how to use the Story Monitor here.](/en/guides/influencers/story-monitor)
+**Why do the table's rows add up to more than the scorecards?**
+A post made by several influencers together counts once in the scorecards, but in full for each influencer in the table.

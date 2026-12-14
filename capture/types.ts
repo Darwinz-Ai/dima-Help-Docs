@@ -31,6 +31,8 @@ export interface Shot {
 export interface GuideSpec {
     /** The doc's path under docs/<locale>/, without .md, e.g. "audience-intelligence/web/locations/monitoring". */
     doc: string;
+    /** Sign in with another account for this guide, e.g. "geo" uses GUIDES_EMAIL_GEO / GUIDES_PASSWORD_GEO. Left out, the demo account. */
+    account?: string;
     shots: Shot[];
 }
 

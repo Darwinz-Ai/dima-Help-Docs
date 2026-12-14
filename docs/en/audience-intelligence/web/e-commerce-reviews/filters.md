@@ -1,35 +1,56 @@
 ---
 label: Using Filters
 description: >-
-  Learn how to narrow down your e-commerce reviews data by platform, review
-  rating, and product rating.
+  Learn how to narrow your product reviews by text, dates, stars, content,
+  marketplace and product.
 order: 4
-readingTime: 1
+readingTime: 2
 ---
 
-# Filtering E-Commerce Reviews
+# Filtering Product Reviews
 
-<video controls=""><source src="https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/using-filters/access-filters.mp4" type="video/mp4"></video>
+The bar at the top of **Monitor** and **Analytics** decides which reviews you see. Your search, dates and filters stay the same when you switch between the two tabs, so you only set them once.
 
-To help you zero in on specific feedback, the E-Commerce Reviews page includes a dedicated **Filters** menu. These filters are persistent, meaning any criteria you select will apply seamlessly across all three tabs: **Reviews**, **Analytics**, and **Insights**.
-
----
-
-## 1. Filter Categories
-
-![Screenshot of the E-Commerce Reviews filter menu showing options for Platform, Review Rating, and Product Rating](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/using-filters/using-filters.png)
-
-When you open the Filters menu, you can narrow down your data using the following criteria:
-
-- **Platform:** Select one or multiple specific e-commerce storefronts to view data exclusively from those sources. Available platforms include Amazon, Noon, Nahdi, Jarir, and Extra.
-- **Review Rating:** Filter the feed based on the specific star rating a customer left on their individual review (from 1 to 5 stars).
-- **Product Rating:** Filter the feed based on the overall, cumulative average star rating of the products being reviewed.
+The **Overview** tab doesn't use them: it always shows the last 30 days.
 
 ---
 
-## 2. Applying Your Filters
+## 1. Searching and Picking Dates
 
-- Check the boxes next to the criteria you want to use.
-- Click the blue **Apply** button at the bottom right of the menu to update your dashboard and feed.
-- If you want to clear your current selections and start over, click the **Reset** button
-  next to Apply.
+![The bar at the top of the Monitor page, highlighted, with the Search review text box, the date range and the Filters button](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/filters/filters-top-bar.png)
+
+- **Search review text:** type a word or phrase to see only the reviews that contain it.
+- **Date range:** click the dates to choose the period you want. You can pick up to a year.
+- **Filters:** opens the filters window, below.
+
+---
+
+## 2. Filtering by Stars and Content
+
+![The Filters window on its Reviews tab, with checkboxes for 5 to 1 stars, Only reviews with a title or text, Only verified purchases, and Reset and Apply buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/filters/filters-reviews-tab.png)
+
+Click **Filters**. The window opens on the **Reviews** tab:
+
+- **Stars:** tick the star ratings to include, from 5 down to 1.
+- **Content:**
+  - **Only reviews with a title or text** hides reviews with stars only.
+  - **Only verified purchases** keeps the reviews the marketplace marks as verified. Nahdi doesn't mark verified purchases, so this leaves its reviews out.
+
+---
+
+## 3. Filtering by Marketplace and Product
+
+![The Filters window on its Products tab, with the Amazon, Noon, Nahdi, Jarir and eXtra marketplaces and a Products menu set to All products](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/filters/filters-products-tab.png)
+
+Click **Products** on the side of the window:
+
+- **Marketplaces:** click Amazon, Noon, Nahdi, Jarir or eXtra to include only those.
+- **Products:** pick one or more products from the menu. It lists the products with reviews in your dates, on the marketplaces you picked above. Leave it on **All products** to include every one.
+
+Picking products here is the same as ticking them in the product list in [Monitor](/en/guides/e-commerce-reviews/reviews).
+
+### Applying your filters
+
+Click **Apply** to update the page, or **Reset** to clear every filter in the window. Your dates and search stay as they are.
+
+The quick filter buttons above the reviews in Monitor, such as **Negative (1–2★)**, are a one-click way to set the same stars and content filters.

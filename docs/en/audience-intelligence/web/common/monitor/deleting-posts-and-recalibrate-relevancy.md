@@ -3,64 +3,55 @@ label: Deleting Posts & Recalibrating Relevancy
 description: >-
   Learn how to remove irrelevant posts from your feed and train dima to improve
   future monitoring accuracy.
-readingTime: 3
+readingTime: 2
 ---
 
 # Deleting Posts & Recalibrating Relevancy
 
-<video controls=""><source src="https://dubble.so/media/video/196a5a7f-0d56-4679-80cb-0868f9a19f59" type="video/mp4"></video>
+Sometimes dima collects a post that uses your keywords but has nothing to do with your brand. You can delete these posts from your feed. In **Audience Intelligence**, you can also tell dima what counts as relevant, so fewer posts like them come in.
 
-Sometimes, dima might fetch a post that contains your tracked keywords but is completely unrelated to your actual brand or industry. You can easily delete these irrelevant posts from your feed.
-
-More importantly, dima allows you to **recalibrate its AI** based on your deletions, ensuring similar irrelevant posts stop showing up in the future.
+Deleting works the same way in **Audience Intelligence**, **Groups** and **Own Pages**. Recalibrating relevancy is only in **Audience Intelligence**. The pictures come from Audience Intelligence.
 
 ---
 
-## 1. Deleting Irrelevant Posts
+## 1. Deleting One Post
 
-![Screenshot of the Monitor feed showing selected post cards and the Delete trash icon highlighted in the toolbar](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy/delete-posts.png)
+![A post card in Monitor with the bin icon at the bottom highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy/delete-posts-card.png)
 
-You can delete posts and trigger the AI recalibration process directly from the Monitor page.
-
-1. Navigate to the **Audience Intelligence** module and open the **Monitor** tab.
-2. Browse your feed and select the posts you want to remove by clicking the **checkbox** at the top-right corner of each post card.
-3. Once your posts are selected, click the **Delete** icon (the trash can) located in the toolbar above the posts feed.
-
-> **Pro Tip for AI Training:** If you select **at least 5 posts** before deleting, dima will automatically prompt you to recalibrate its relevancy engine so it can learn from your cleanup.
+In [Monitor](/en/guides/common/monitor), click the bin icon at the bottom of the post.
 
 ---
 
-## 2. Recalibrating dima's AI
+## 2. Deleting Several Posts
 
-![Screenshot of the Recalibrate Relevancy dialog showing the Irrelevant Posts URL inputs and the Requested Relevancy Adjustment text box](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy/recalibrate-dialog.png)
+![The bar above the posts with the bin icon highlighted, shown once posts are selected](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy/delete-posts-toolbar.png)
 
-After removing posts, the **Recalibrate Relevancy** dialog will automatically open. This is where you tell dima exactly what it should ignore moving forward.
-
-_(Note: You can also manually open this dialog at any time by clicking the **Recalibrate relevancy** icon (the target/bullseye) in the main toolbar. This toolbar is located between the stats area and the posts feed.)_
-
-### Providing Examples via URLs
-
-You can give dima direct examples of what _not_ to track.
-
-- Under the **Irrelevant Posts** column on the right, click **Add Irrelevant Post**.
-- Paste the exact URL of the post you consider unrelated to your brand into the new link box.
-- You can add multiple links. If you make a mistake, simply click the **Trash** icon next to the link to remove it.
-
-### Providing Plain Text Instructions
-
-Instead of (or in addition to) providing links, you can give the AI direct, plain-language instructions.
-
-- Locate the **Requested Relevancy Adjustment** text box at the bottom of the dialog.
-- Describe exactly what you want dima to filter out (e.g., _"Ignore posts about Apple the fruit, I only want posts about Apple computers and laptops."_).
+Tick the checkbox on each post you want to remove, then click the bin icon in the bar above the feed. [Learn more about selecting posts.](/en/guides/common/monitor/bulk-actions)
 
 ---
 
-## 3. Submitting Your Request
+## 3. Confirming
 
-Once you have added your URLs or typed your instructions:
+![The confirmation window: Are you sure you want to delete these posts?, with Cancel and Delete](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy/delete-posts-confirm.png)
 
-1. Click the **Submit request** button at the bottom-right of the dialog. (If you do not want to train the AI right now, you can click **Not now**).
-2. A confirmation message will appear stating: _"Request received! dima is learning from your feedback."_
-3. Click the **X** in the top-right corner to close the window.
+dima asks you to confirm. Click **Delete** to remove the posts, or **Cancel** to keep them.
 
-> **Note:** Please allow **up to 24 hours** for dima to fully process your feedback and adjust your data feed accordingly.
+---
+
+## 4. Recalibrating Relevancy
+
+![The bar above the posts with the target icon highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy/recalibrate-button.png)
+
+In **Audience Intelligence**, click the target icon (**Recalibrate relevancy**) in the bar above the posts. The window also opens on its own once you've deleted 5 posts in a session, with the links of the posts you deleted already filled in.
+
+![The Recalibrate Relevancy window with Relevant Posts and Irrelevant Posts columns, a Requested Relevancy Adjustment box, and Not now and Submit request buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy/recalibrate-dialog-v2.png)
+
+Tell dima what it should and shouldn't collect:
+
+- **Relevant Posts** (optional): click **Add Relevant Post** and paste the link of a post that is about your brand.
+- **Irrelevant Posts** (optional): click **Add Irrelevant Post** and paste the link of a post that isn't.
+- **Requested Relevancy Adjustment:** describe in your own words what should count, for example "Ignore posts about sports unless they mention our brand." You need this to send the request.
+
+Click **Submit request** to send it, or **Not now** to close the window.
+
+> **Note:** Allow up to 24 hours for dima to learn from your request.

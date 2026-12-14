@@ -1,132 +1,72 @@
 ---
 label: Reply Analytics
 description: >-
-  Learn how to see how people react to an influencer's posts about your brand,
-  by analyzing the sentiment, emotion, topics and words in their comments.
+  Learn how to see how people react to your matched influencers' posts about
+  your brand, from the sentiment and emotions in their replies to the ones
+  worth answering.
 order: 4
-readingTime: 5
+readingTime: 3
 ---
 
 # Influencer Reply Analytics
 
-<video controls=""><source src="https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/comment-analysis.mp4" type="video/mp4"></video>
-
-When an influencer posts about your brand, the comments under the post show how their audience actually reacted. **Reply Analytics** gathers the comments on an influencer's posts about your company and breaks them down by **sentiment**, **emotion**, **topic** and the **words** people use most.
-
-You can look at the comments across many posts at once, or at a single post's comments from its details panel.
+When an influencer posts about your brand, the replies under the post show how their audience actually reacted. dima reads those replies and sums them up in the **Replies** panel of **Monitor**: how people felt day by day, the emotions behind their replies, and the replies your team should answer. You can also look at one post's comments on their own.
 
 ---
 
-## 1. Opening Reply Analytics
+## 1. The Replies Panel
 
-![Screenshot of a matched influencer card with the Content Performance button highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/content-performance-button.png)
+![The Influencers Monitor page with the Replies panel on the right highlighted, beside the feed of posts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/replies-card.png)
 
-1. Open the **Influencers** page from the main sidebar and go to **Matched Influencers**.
-2. On the influencer you want to analyze, click **Content Performance**. This opens the influencer's posts about your company from the last 12 months.
-3. In the **Content Performance** menu, click **Reply Analytics**. Click **Post Monitor** to go back to the posts themselves.
+Open **Influencers** from the main sidebar, click **Monitor**, and look at the **Replies** panel beside the feed. It covers the replies on the posts in your dates and filters. See [Filtering Influencers](/en/guides/influencers/filters).
 
-> **Note:** Reply Analytics only covers **posts**. Stories don't have public comments, so they aren't included. To watch an influencer's stories, use the **[Story Monitor](/en/guides/influencers/story-monitor)**.
+Once you scroll down past **What we're seeing**, the panel folds into a narrow strip on the side, so the feed has more room. The strip keeps a small bar of the positive, neutral and negative split. Click it to scroll back up and open the panel again.
 
-![Screenshot of the Reply Analytics page with the influencer list, the Content Performance menu, the page filters, the Comment filters bar and the charts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/comment-analytics-page-v2.png)
-
-### Switching influencers
-
-The list on the left shows all the influencers matched to your company. Click another influencer to see the comments on their posts instead, or use the search field at the top of the list to find one.
-
-> **Note:** If the list is empty, no influencers are matched to your company yet. [Learn how to match influencers here.](/en/guides/influencers/influencers-pool)
-
-> **Note:** If you switch to another company, dima keeps you on the same influencer when they are matched to the new company too. Otherwise, it switches to one of the new company's matched influencers and lets you know.
+> **Note:** Stories don't have public replies, so the panel only covers **posts**.
 
 ---
 
-## 2. Choosing Which Posts to Analyze
+## 2. Reading the Replies
 
-![Screenshot of the page filters with the search field, the date range and the Filter button](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/page-filters.png)
+![The Replies panel, with Sentiment by day bars and the Positive, Neutral and Negative shares, the Emotions bars for Joy, Anticipation, Surprise and Other, and the Worth acting on groups](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/replies-panel.png)
 
-The filters at the top of the page decide **which posts** are included. Reply Analytics then looks at the comments on those posts.
+The panel has three parts. Hover over the **?** beside each one to see how it's worked out.
 
-- **Search:** only include posts whose text contains your search.
-- **Date range:** only include posts from a period. It starts at the last 12 months. [Learn how to use the date filter here.](/en/guides/common/date-filter)
-- **Filter:** narrow the posts by their **Sentiment**, **Emotion** and **Platform** (General tab), and by **Topic**, **Label** and **Type** (Content tab). Click **Apply** to update the page.
+### Sentiment by day
 
-These filters are shared with the **Post Monitor** view, so you can switch between your posts and their comments without setting them up again.
+Each bar is one day's replies, split into **Positive**, **Neutral** and **Negative**. The percentages under the chart are each sentiment's share over the whole period. Use it to spot the days when the reaction changed, for example a jump in negative replies after a post.
 
----
+### Emotions
 
-## 3. Filtering the Comments
+The feelings behind the replies, beyond positive or negative, such as **Joy**, **Anticipation** or **Surprise**. Each reply counts once, under the emotion that reads strongest in it. The shares are out of all the replies dima read, and the smaller emotions are grouped as **Other**.
 
-![Screenshot of the Comment filters bar with the Sentiment, Emotion and Topic dropdowns and the Apply button](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/comment-filters.png)
+### Worth acting on
 
-The **Comment filters** bar above the charts filters the **comments themselves**, not the posts. Use it to focus on one kind of reaction, for example only the negative comments.
-
-1. Pick one or more options in any of the dropdowns:
-   - **Sentiment:** _Positive_, _Neutral_ or _Negative_.
-   - **Emotion:** _Joy_, _Trust_, _Fear_, _Surprise_, _Sadness_, _Disgust_, _Anger_ or _Anticipation_.
-   - **Topic:** your company's topics. This dropdown only appears when your company has topics.
-2. Click **Apply** to update the charts. To clear the comment filters, click **Reset**.
-
-Your comment filters stay in place when you switch to **Post Monitor** and back.
-
-![Diagram showing that the page filters choose the posts, the Comment filters choose comments on those posts, and the charts show the remaining comments](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/comment-analytics-filter-levels.png)
-
-> **Tip:** The two filters can look alike but do different jobs. Filtering **posts** by _Negative_ shows the comments on negative posts. Filtering **comments** by _Negative_ shows the negative comments, on any of the posts.
+The replies that likely need an answer from your team, grouped by what they ask or raise, such as product questions, buying help or complaints. Each group shows roughly how many replies fall in it, from **Most replies** to **A few replies**, and what they're about.
 
 ---
 
-## 4. Reading the Charts
+## 3. One Post's Comments
 
-### Comment sentiment and emotion per day
+![The Post Details panel beside the feed, with the Comment breakdown highlighted: the Sentiment and Emotion bars with their shares, and the Top words](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/replies-post-breakdown.png)
 
-![Screenshot of the Comment Sentiment per Day and Comment Emotion per Day charts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/per-day-charts.png)
+To see the comments on one post:
 
-- **Comment Sentiment per Day:** how many positive, neutral and negative comments came in each day.
-- **Comment Emotion per Day:** how many comments showed each emotion each day.
+1. Click a post in the feed to open its **Post Details**.
+2. Under the post, the **Comment breakdown** shows:
+   - **Sentiment:** how its comments split into positive, neutral and negative, with each share and count.
+   - **Emotion:** its most common emotions. When there are more than four, the rest are listed as **+N more**.
+   - **Top words:** up to eight words that come up most in its comments, with how often.
+3. Scroll down to read the comments themselves.
 
-Use them to spot the days when the reaction changed, for example a spike of negative comments after a specific post.
-
-### Comment sentiment and emotion distribution
-
-![Screenshot of the Comment Sentiment Distribution, Comment Emotion Distribution and the two by-topic distribution charts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/distribution-charts.png)
-
-- **Comment Sentiment Distribution** and **Comment Emotion Distribution:** the overall split of the comments across sentiments and emotions.
-- **Comment Sentiment Distribution by Topic** and **Comment Emotion Distribution by Topic:** the same split, for the comments about one topic. Pick the topic from the chart's dropdown. It starts on your first topic.
-
-### Comment Word Cloud
-
-![Screenshot of the Comment Word Cloud with its Words, Hashtags, Normal, Sentiment and Emotion switches](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/word-cloud.png)
-
-The **Comment Word Cloud** shows the words people use most in the comments. The bigger the word, the more often it appears.
-
-- Switch between **Words** and **Hashtags** to see either the most used words or the most used hashtags.
-- Switch between **Normal**, **Sentiment** and **Emotion** to color the words by the sentiment or emotion of the comments they appear in.
-
----
-
-## 5. Seeing a Single Post's Comment Breakdown
-
-![Screenshot of the Post Details panel showing the Comment breakdown with its Sentiment and Emotion bars and Top words](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/comment-analytics/comment-breakdown.png)
-
-You can also check the comments on one post at a time:
-
-1. In the **Content Performance** menu, click **Post Monitor**.
-2. Click a post to open its **Post Details** panel.
-3. Under the post, the **Comment breakdown** shows:
-   - **Sentiment:** how the post's comments split across positive, neutral and negative.
-   - **Emotion:** the post's most common emotions in its comments. When there are more than four, the rest are listed as _+N more_.
-   - **Top words:** up to eight words that come up most in the post's comments.
-4. Scroll down to read the comments themselves.
-
-> **Note:** The Comment breakdown only appears when the post has comments. If a part says _Nothing to show yet_, the post's comments haven't been analyzed yet.
+The Comment breakdown only shows when the post has comments.
 
 ---
 
 ## Frequently Asked Questions
 
-**Why are the charts empty?**
-There are no comments that match your filters. Try widening the date range, clearing the page filters, or clicking **Reset** on the Comment filters.
+**Why don't I see the Replies panel?**
+None of the posts in your dates and filters have replies. Try a wider date range or clear your filters. Without replies, the feed takes the full width.
 
-**Why don't I see the Topic dropdown in the Comment filters?**
-It only appears when your company has topics set up. [Learn how to manage topics here.](/en/guides/manage/topics)
-
-**Can I analyze the comments of several influencers at once?**
-No. Reply Analytics looks at one influencer at a time. Pick another influencer from the list on the left to switch. To compare several influencers' content, use **[Influencer Impact Analytics](/en/guides/influencers/impact-analysis)**.
+**Can I see the replies of one influencer only?**
+Yes. Click **Filter**, open the **Content** tab and pick the influencer under **Influencers**. The panel then covers only their posts.

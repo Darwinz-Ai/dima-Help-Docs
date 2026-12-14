@@ -38,10 +38,10 @@
       "label": "Common",
       "items": [
         {
-          "label": "Using Filters",
-          "slug": "common/filters",
-          "path": "en/audience-intelligence/web/common/filters.md",
-          "description": "Learn how to filter your social and media data by sentiment, demographics, topics, and platforms.",
+          "label": "Analytics Dashboards",
+          "slug": "common/analytics",
+          "path": "en/audience-intelligence/web/common/analytics.md",
+          "description": "Understand the charts and metrics available in the Analytics tab across different modules to track performance, sentiment, and distribution.",
           "order": 999
         },
         {
@@ -52,35 +52,31 @@
           "order": 999
         },
         {
-          "label": "Analytics Dashboards",
-          "slug": "common/analytics",
-          "path": "en/audience-intelligence/web/common/analytics.md",
-          "description": "Understand the charts and metrics available in the Analytics tab across different modules to track performance, sentiment, and distribution.",
+          "label": "Using Filters",
+          "slug": "common/filters",
+          "path": "en/audience-intelligence/web/common/filters.md",
+          "description": "Learn how to filter your social and media data by sentiment, demographics, topics, and platforms.",
           "order": 999
         },
         {
           "label": "Monitor",
           "slug": "common/monitor",
+          "path": "en/audience-intelligence/web/common/monitor.md",
+          "description": "Learn how to read the Monitor page of Audience Intelligence, Groups and Own Pages: the bar at the top, the totals, key themes and the post feed.",
+          "order": 999,
           "children": [
             {
               "label": "Pinning Posts",
               "slug": "common/monitor/pinning-posts",
               "path": "en/audience-intelligence/web/common/monitor/pinning-posts.md",
-              "description": "Learn how to pin specific posts to the top of your monitoring feed for easy tracking and crisis management.",
+              "description": "Learn how to pin specific posts in your monitoring feed for easy tracking and crisis management.",
               "order": 10
             },
             {
-              "label": "Sorting Posts",
-              "slug": "common/monitor/sorting-posts",
-              "path": "en/audience-intelligence/web/common/monitor/sorting-posts.md",
-              "description": "Learn how to arrange posts in your monitoring feed based on metrics such as likes, comments, views, or follower count.",
-              "order": 999
-            },
-            {
-              "label": "Generating & Downloading Reports",
-              "slug": "common/monitor/download-report",
-              "path": "en/audience-intelligence/web/common/monitor/download-report.md",
-              "description": "Learn how to select posts, add them to a collection, and export them as presentations, tables, or emails.",
+              "label": "Bulk Actions",
+              "slug": "common/monitor/bulk-actions",
+              "path": "en/audience-intelligence/web/common/monitor/bulk-actions.md",
+              "description": "Learn how to perform collective actions on multiple posts, such as updating sentiment, changing topics, or assigning labels simultaneously.",
               "order": 999
             },
             {
@@ -91,10 +87,17 @@
               "order": 999
             },
             {
-              "label": "Bulk Actions",
-              "slug": "common/monitor/bulk-actions",
-              "path": "en/audience-intelligence/web/common/monitor/bulk-actions.md",
-              "description": "Learn how to perform collective actions on multiple posts, such as updating sentiment, changing topics, or assigning labels simultaneously.",
+              "label": "Generating & Downloading Reports",
+              "slug": "common/monitor/download-report",
+              "path": "en/audience-intelligence/web/common/monitor/download-report.md",
+              "description": "Learn how to collect specific posts from your monitoring feed and export them into professional reports in various formats.",
+              "order": 999
+            },
+            {
+              "label": "Sorting Posts",
+              "slug": "common/monitor/sorting-posts",
+              "path": "en/audience-intelligence/web/common/monitor/sorting-posts.md",
+              "description": "Learn how to sort your monitoring feed by date or engagement, and combine several sorts in order of priority.",
               "order": 999
             }
           ]
@@ -105,17 +108,17 @@
       "label": "Made For You",
       "items": [
         {
-          "label": "How The Numbers Are Counted",
-          "slug": "made-for-you/how-numbers-created",
-          "path": "en/audience-intelligence/web/made-for-you/how-numbers-created.md",
-          "description": "Understand exactly how Made For You charts calculate their numbers: what each total includes, what it leaves out, and why two charts can show different results.",
-          "order": 1
-        },
-        {
           "label": "Creating Dashboards",
           "slug": "made-for-you/creating-dashboards",
           "path": "en/audience-intelligence/web/made-for-you/creating-dashboards.md",
           "description": "Learn how to build, edit, customize, filter, share, and manage custom dashboards in the Made For You module.",
+          "order": 1
+        },
+        {
+          "label": "How The Numbers Are Counted",
+          "slug": "made-for-you/how-numbers-created",
+          "path": "en/audience-intelligence/web/made-for-you/how-numbers-created.md",
+          "description": "Understand exactly how Made For You charts calculate their numbers: what each total includes, what it leaves out, and why two charts can show different results.",
           "order": 1
         },
         {
@@ -187,74 +190,62 @@
       ]
     },
     {
-      "label": "Conversation Analysis",
-      "items": [
-        {
-          "label": "Monitoring Comments",
-          "slug": "conversation-analysis/monitoring",
-          "path": "en/audience-intelligence/web/conversation-analysis/monitoring.md",
-          "description": "Learn how to track and analyze comments and replies to understand community sentiment beyond the top-level post.",
-          "order": 1
-        },
-        {
-          "label": "Using Filters",
-          "slug": "conversation-analysis/filters",
-          "path": "en/audience-intelligence/web/conversation-analysis/filters.md",
-          "description": "Learn how to filter comment threads based on both the original post's attributes and the specific attributes of the replies.",
-          "order": 2
-        },
-        {
-          "label": "Analytics Dashboard",
-          "slug": "conversation-analysis/analytics",
-          "path": "en/audience-intelligence/web/conversation-analysis/analytics.md",
-          "description": "Learn how to analyze the sentiment, emotion, and topics of comments and replies on your official pages.",
-          "order": 13
-        }
-      ]
-    },
-    {
       "label": "Influencers",
       "items": [
         {
-          "label": "Influencers Pool",
+          "label": "Influencers Overview",
+          "slug": "influencers/overview",
+          "path": "en/audience-intelligence/web/influencers/overview.md",
+          "description": "See your influencers' week at a glance: their stories, what audiences are saying, the top posts, your brand champions and who's gaining momentum.",
+          "order": 0.5
+        },
+        {
+          "label": "Discovering Influencers",
           "slug": "influencers/influencers-pool",
           "path": "en/audience-intelligence/web/influencers/influencers-pool.md",
-          "description": "Learn how to review an influencer's performance, assess risks, and match them with your brand.",
+          "description": "Learn how to find influencers in your pool, check their performance, brand fit and risk, and match them to your brand from the Discover tab.",
           "order": 1
         },
         {
           "label": "Matched Influencers",
           "slug": "influencers/matched-influencers",
           "path": "en/audience-intelligence/web/influencers/matched-influencers.md",
-          "description": "Learn how to review your matched influencers, track their content, analyze risk assessments, and view their posts and stories about your brand.",
+          "description": "Learn how to review the influencers matched to your brand, add an influencer by their profile link, and follow their posts and stories about your brand.",
           "order": 2
         },
         {
           "label": "Filtering Influencers",
           "slug": "influencers/filters",
           "path": "en/audience-intelligence/web/influencers/filters.md",
-          "description": "Learn how to narrow down your influencer pool by size, region, category, and platform to find the perfect match.",
+          "description": "Learn how to filter influencers in Discover by size, category, region and platform, and narrow their content in Monitor and Analytics.",
           "order": 3
+        },
+        {
+          "label": "Monitoring Influencer Content",
+          "slug": "influencers/monitor",
+          "path": "en/audience-intelligence/web/influencers/monitor.md",
+          "description": "Learn how to read your matched influencers' posts and stories about your brand in Monitor, with the AI's summary and the details of each post.",
+          "order": 3.5
         },
         {
           "label": "Reply Analytics",
           "slug": "influencers/comment-analytics",
           "path": "en/audience-intelligence/web/influencers/comment-analytics.md",
-          "description": "Learn how to see how people react to an influencer's posts about your brand, by analyzing the sentiment, emotion, topics and words in their comments.",
+          "description": "Learn how to see how people react to your matched influencers' posts about your brand, from the sentiment and emotions in their replies to the ones worth answering.",
           "order": 4
         },
         {
-          "label": "Story Monitor",
+          "label": "Influencer Stories",
           "slug": "influencers/story-monitor",
           "path": "en/audience-intelligence/web/influencers/story-monitor.md",
-          "description": "Learn how to watch your matched influencers' stories about your brand, browse and sort them in the Story Monitor, and save a story as a video or image.",
+          "description": "Learn how to find and watch your matched influencers' stories about your brand in Monitor, read their details, and see how many people they reached.",
           "order": 5
         },
         {
           "label": "Influencer Impact Analytics",
           "slug": "influencers/impact-analysis",
           "path": "en/audience-intelligence/web/influencers/impact-analysis.md",
-          "description": "Learn how to measure the impact of your matched influencers' posts and stories, compare them side by side, and see which platforms and influencer sizes bring the most content.",
+          "description": "Learn how to measure your matched influencers' posts and stories, compare them side by side, and see which platforms and influencer sizes bring the most content.",
           "order": 19
         }
       ]
@@ -289,31 +280,38 @@
       "label": "E Commerce Reviews",
       "items": [
         {
+          "label": "Products Overview",
+          "slug": "e-commerce-reviews/overview",
+          "path": "en/audience-intelligence/web/e-commerce-reviews/overview.md",
+          "description": "See how your products are doing at a glance: the lowest and top rated, every listing, the latest reviews and what buyers talk about.",
+          "order": 0.5
+        },
+        {
           "label": "Monitoring Product Reviews",
           "slug": "e-commerce-reviews/reviews",
           "path": "en/audience-intelligence/web/e-commerce-reviews/reviews.md",
-          "description": "Learn how to track and analyze customer feedback for your products across major e-commerce platforms.",
+          "description": "Learn how to read the reviews of your products from every marketplace in Monitor, one product or all of them together.",
           "order": 1
         },
         {
-          "label": "Analytics Dashboard",
+          "label": "Products Analytics",
           "slug": "e-commerce-reviews/analytics",
           "path": "en/audience-intelligence/web/e-commerce-reviews/analytics.md",
-          "description": "Learn how to interpret the analytics dashboard to track product sentiment, ratings, and review volume over time.",
+          "description": "Learn how to read your products' reviews as numbers and charts: ratings, negative reviews, top complaints, marketplaces and your most-reviewed products.",
           "order": 2
         },
         {
-          "label": "Generating Reviews Insights",
+          "label": "Product Reviews AI Insights",
           "slug": "e-commerce-reviews/insights",
           "path": "en/audience-intelligence/web/e-commerce-reviews/insights.md",
-          "description": "Learn how to use AI-driven insights to ask questions and summarize feedback from your e-commerce product reviews.",
+          "description": "Learn how dima's AI reads your product reviews for you: which products to look at first, what changed in the period and what buyers complain about.",
           "order": 3
         },
         {
           "label": "Using Filters",
           "slug": "e-commerce-reviews/filters",
           "path": "en/audience-intelligence/web/e-commerce-reviews/filters.md",
-          "description": "Learn how to narrow down your e-commerce reviews data by platform, review rating, and product rating.",
+          "description": "Learn how to narrow your product reviews by text, dates, stars, content, marketplace and product.",
           "order": 4
         }
       ]
@@ -343,17 +341,17 @@
           "order": 3
         },
         {
-          "label": "Labels",
-          "slug": "manage/labels",
-          "path": "en/audience-intelligence/web/manage/labels.md",
-          "description": "Learn how to create, edit, and delete labels to tag and organize your data,  making it easier to filter mentions and track specific campaigns.",
-          "order": 4
-        },
-        {
           "label": "Groups",
           "slug": "manage/groups",
           "path": "en/audience-intelligence/web/manage/groups.md",
           "description": "Learn how to add, edit, and delete Facebook Groups to monitor community discussions and trends.",
+          "order": 4
+        },
+        {
+          "label": "Labels",
+          "slug": "manage/labels",
+          "path": "en/audience-intelligence/web/manage/labels.md",
+          "description": "Learn how to create, edit, and delete labels to tag and organize your data,  making it easier to filter mentions and track specific campaigns.",
           "order": 4
         },
         {
@@ -364,17 +362,17 @@
           "order": 5
         },
         {
-          "label": "Users",
-          "slug": "manage/user",
-          "path": "en/audience-intelligence/web/manage/user.md",
-          "description": "Learn how to add, edit, and delete users to manage workspace access and permissions.",
-          "order": 7
-        },
-        {
           "label": "Restoring Posts",
           "slug": "manage/restoring-deleted-posts",
           "path": "en/audience-intelligence/web/manage/restoring-deleted-posts.md",
           "description": "Learn how to recover previously deleted posts and bring them back into your monitoring feeds.",
+          "order": 7
+        },
+        {
+          "label": "Users",
+          "slug": "manage/user",
+          "path": "en/audience-intelligence/web/manage/user.md",
+          "description": "Learn how to add, edit, and delete users to manage workspace access and permissions.",
           "order": 7
         }
       ]

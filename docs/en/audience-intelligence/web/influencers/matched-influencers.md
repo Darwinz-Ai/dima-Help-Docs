@@ -1,76 +1,65 @@
 ---
 label: Matched Influencers
 description: >-
-  Learn how to review your matched influencers, track their content, analyze
-  risk assessments, and view their posts and stories about your brand.
+  Learn how to review the influencers matched to your brand, add an influencer
+  by their profile link, and follow their posts and stories about your brand.
 order: 2
-readingTime: 3
+readingTime: 2
 ---
 
 # Matched Influencers
 
-<video controls=""><source src="https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/matched-influencers/matched-influencers.mp4" type="video/mp4"></video>
-
-The **Matched Influencers** tab displays all the creators from the general influencer pool that have been checked and matched against your company. Here, you can evaluate their brand fit, track their ongoing content, review detailed performance benchmarks, and see the posts and stories they have created about your brand.
+Once you match an influencer, dima follows their posts and stories about your brand. Your matched influencers are listed on the **Matched** side of the **Discover** tab, and everything they publish about you shows up in **Overview**, **Monitor** and **Analytics**.
 
 ---
 
-## 1. Accessing Your Matched List
+## 1. Your Matched Influencers
 
-![Screenshot of the Matched Influencers tab, with each influencer's Details and Content Performance buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/matched-influencers/matched-list-v2.png)
+![The Discover page with the Matched side highlighted, showing the number of matched influencers, the Add by profile link button and a card for each matched influencer with their brand fit](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/matched-influencers/matched-list-v3.png)
 
-1. Navigate to the **Influencers** page using the main sidebar.
+Open **Influencers** from the main sidebar, click **Discover**, and look at the **Matched** side on the right. The number beside **Matched** shows how many influencers you've matched.
 
-2. Click on the **Matched Influencers** tab
+The cards work like the ones in the pool: size, country, brand fit, name, platform, category, handle, risk score, followers, posts and engagement per post. Matched influencers don't have a **Match** button, since they're already matched. You can't unmatch an influencer.
 
-3. Each matched influencer card displays a high-level summary along with two primary actions:
-   - **Details:** Opens a dedicated, multi-tabbed analytics dashboard for that creator.
-   - **Content Performance:** Displays all tracked posts and stories created by that influencer that specifically mention or relate to your company, in the **Post Monitor** and **Story Monitor**, along with **Reply Analytics** for their posts.
+Use the bar at the bottom to sort, search and filter the matched influencers. See [Discovering Influencers](/en/guides/influencers/influencers-pool) and [Filtering Influencers](/en/guides/influencers/filters).
 
-4. When an influencer has recent stories about your company, a colorful ring appears around their picture. Click it to watch the stories right away. Once you've watched them, the ring turns grey. [Learn more about influencer stories here.](/en/guides/influencers/story-monitor)
-
-> **Note:** If your matched list is empty, you probably haven't checked or matched any influencers yet. [Learn how to match influencers here.](/en/guides/influencers/influencers-pool)
+> **Note:** If the Matched side is empty, you haven't matched anyone yet. Click **Pick from the pool** to open the pool and match your first influencers.
 
 ---
 
-## 2. Profile Overview & Quick Actions
+## 2. Reading a Matched Influencer's Details
 
-![Screenshot of an influencer's detailed profile overview showing social links, tracking toggle, bio, and brand relevance score](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/matched-influencers/matched-influencer-details.png)
+![The Influencer details panel open on the Matched side, highlighted, with the influencer's Performance numbers, a 93% Brand fit with the note explaining it, and the Risk score with its report](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/matched-influencers/matched-details.png)
 
-Clicking the **Details** button opens the creator's full profile page. The top header section includes several key controls:
+Click a card to open the **Influencer details**: their **Performance**, **Brand fit**, **Risk**, **Content topics** and **Best and weakest post**, as explained in [Discovering Influencers](/en/guides/influencers/influencers-pool).
 
-- **Social Profile Links:** Quick links to open the influencer's official social media profiles (e.g., TikTok).
-
-- **Start Tracking (Eye Icon):** Click the **Start Tracking** button to begin actively monitoring the creator. Once enabled, dima will automatically fetch and index their new posts moving forward.
-
-- **Full Bio:** Click **Show More** to expand and read the creator's complete channel biography.
-
-- **Brand Relevance Score:** A circular progress bar representing how closely the creator's content and audience align with your company parameters.
+Every matched influencer has a brand fit score, with a note under it that explains why they suit your brand or not. The bottom of the panel shows **Matched**. Click the **X** to go back to the cards.
 
 ---
 
-## 3. Deep-Dive Profile Tabs
+## 3. Adding an Influencer by Profile Link
 
-From the influencer details page, you can navigate through four main analysis tabs:
+![The Get an influencer's brand fit by profile link window, with the Profile link and Nicknames boxes, the Region choices, and the Cancel and Get brand fit buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/matched-influencers/matched-add-by-link.png)
 
-### Content
+To bring in an influencer who isn't in your pool, click **Add by profile link** at the top of the Matched side (or on the **Add influencers** card in the Overview):
 
-View the creator's major posts broken down by performance and topic. This includes their **highest-performing posts**, **lowest-performing posts**, and top content grouped by industry category (e.g., _Lifestyle_, _Entertainment & Pop Culture_).
+1. **Profile link:** paste the link to their profile, for example on Instagram, TikTok, X, YouTube, Facebook or Snapchat. Use the profile itself, not a post.
+2. **Nicknames:** type the names people call them, pressing Enter after each one, so dima can spot their mentions.
+3. **Region:** pick their country.
+4. Click **Get brand fit**.
 
-### Risk Assessment
+dima scores how well they suit your brand, without matching them, and lets you know when it's ready. To start following their posts, find them in **Discover** and click **Match**.
 
-The Risk Assessment tab flags public incidents, legal issues, or controversies associated with the influencer that could impact your brand reputation:
+---
 
-- **Plain Language Summaries:** Clear explanations detailing what happened and what role the influencer played in the event (e.g., whether they were the _responsible party_, the _affected party_, or _resolved the issue_).
+## 4. Following Their Content
 
-- **Source Citation Links:** Bracketed numbers (e.g., `[1]`) link directly to the news articles or official reports where the information originated.
+![The Influencers Overview with the Brand champions card highlighted, listing the matched influencer who posted the most about the brand this week](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/matched-influencers/matched-brand-champions.png)
 
-### Post Insights
+Once an influencer is matched, dima collects their posts and stories about your brand. You'll find them in:
 
-Review detailed charts analyzing creator engagement across various content categories:
+- **[Overview](/en/guides/influencers/overview):** this week's stories, top posts, brand champions and momentum.
+- **[Monitor](/en/guides/influencers/monitor):** every post and story, with the replies people left.
+- **[Analytics](/en/guides/influencers/impact-analysis):** each influencer's views, engagement and content side by side.
 
-- **Engagement Rate by Followers:** Measures audience interactions (likes, comments, shares) relative to their total follower count.
-
-- **Engagement Rate by Views:** Measures interactions against actual view counts to show true audience engagement per post.
-
-- **Average Engagement Per Category:** Bar charts displaying the average volume of interactions across different content subjects. Hover over any bar to view the exact interaction numbers.
+To see one influencer's content, click their row in **Brand champions** or **Momentum** on the Overview, or in the **Influencer Performance** table in Analytics. Monitor opens showing only their posts and stories.

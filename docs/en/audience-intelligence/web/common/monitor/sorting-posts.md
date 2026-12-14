@@ -1,26 +1,36 @@
 ---
 label: Sorting Posts
 description: >-
-  Learn how to arrange posts in your monitoring feed based on metrics such as
-  likes, comments, views, or follower count.
+  Learn how to sort your monitoring feed by date or engagement, and combine
+  several sorts in order of priority.
 readingTime: 1
 ---
 
 # Sorting Posts
 
-<video controls=""><source src="https://dubble.so/media/video/23f31a48-569d-43d6-9464-acc80cf2a29c" type="video/mp4"></video>
-
-When reviewing large amounts of data in your monitoring feeds, you may want to prioritize certain posts. dima allows you to dynamically sort your feed by key metrics including date, likes, comments, shares, and views.
+The Monitor feed shows the newest posts first. Sort it to bring up the most liked, commented, shared or viewed posts instead, or combine several sorts. Sorting works the same way in **Audience Intelligence**, **Groups** and **Own Pages**. The pictures come from Audience Intelligence.
 
 ---
 
-## How to Sort Your Feed
+## 1. Opening the Sort Menu
 
-![Screenshot of the Sort menu in dima, showing selected sorting factors, the ascending/descending toggle arrows, and the Apply Sort button](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/sorting-posts/sort-menu.png)
+![The bar above the posts with the sort icon highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/sorting-posts/sorting-button.png)
 
-1. **Open the Sort Menu:** While on any monitoring page (such as Audience Intelligence, Groups, or Own Page), locate and click the **Sort** icon above the posts feed.
-2. **Choose Sorting Factors:** A menu will appear listing the available metrics. Click on the factor(s) you want to use to sort your posts. You can select more than one factor if you want to establish primary and secondary sorting rules.
-3. **Set the Order (Ascending/Descending):** Once a factor is selected, an arrow icon will appear to its right. Click this icon to toggle the sorting direction:
-   - **Descending (Arrow Down):** Shows the highest numbers first (e.g., most likes to least likes).
-   - **Ascending (Arrow Up):** Shows the lowest numbers first (e.g., fewest views to most views).
-4. **Apply Your Sort:** After configuring your desired factors and order, click the **Apply Sort** button at the bottom of the pop-up menu. Your feed will immediately reload in the new arrangement.
+In [Monitor](/en/guides/common/monitor), click the sort icon in the bar above the feed.
+
+---
+
+## 2. Choosing How to Sort
+
+![The Sort Priority menu with Date as 1 and Likes as 2, each with an order icon and an X, then Comments, Shares and Views, and Reset Sort and Apply Sort at the bottom](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/sorting-posts/sorting-menu.png)
+
+The **Sort Priority** menu lists **Date**, **Likes**, **Comments**, **Shares** and **Views**. **Date** is on by default, newest first.
+
+- **Add a sort:** click an option. It gets a number showing its priority.
+- **Combine sorts:** add more than one. The feed sorts by number 1 first, then uses number 2 for posts that tie, and so on.
+- **Change the order:** click a chosen option again, or its order icon, to switch between **Descending** (highest or newest first) and **Ascending** (lowest or oldest first).
+- **Remove a sort:** click its **X**.
+
+### Applying the Sort
+
+Click **Apply Sort** to reorder the feed. Click **Reset Sort** to go back to the newest posts first.

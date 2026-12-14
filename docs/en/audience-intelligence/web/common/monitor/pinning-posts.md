@@ -1,31 +1,24 @@
 ---
 label: Pinning Posts
 description: >-
-  Learn how to pin specific posts to the top of your monitoring feed for easy
-  tracking and crisis management.
+  Learn how to pin specific posts in your monitoring feed for easy tracking and
+  crisis management.
 order: 10
 readingTime: 1
 ---
 
 # Pinning Posts
 
-<video controls=""><source src="https://dubble.so/media/video/59612485-f4fd-45bd-b861-d97802293d8a" type="video/mp4"></video>
-
-When you are tracking a viral trend, handling a PR crisis, or simply keeping a close eye on a specific conversation, you can **pin** posts to ensure they are always highly visible.
-
-Pinning a post anchors it to the very top of your monitoring page, completely overriding any sorting methods you have applied (such as sorting by views or engagement).
+When you're following a viral post, handling a PR crisis, or keeping an eye on one conversation, **pin** the posts that matter so they stand out in your feed. Pinning works the same way in **Audience Intelligence**, **Groups** and **Own Pages**. The pictures come from Audience Intelligence.
 
 ---
 
-## How to Pin a Post
+## 1. Pinning a Post
 
-![Screenshot of a post card in the Monitor feed, highlighting the Star icon in the bottom right corner used to pin the post](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/pinning-posts/pin-posts.png)
+![A post card in the Monitor feed with the star icon at the bottom right highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/monitor/pinning-posts/pinning-posts-star.png)
 
-1. Navigate to the **Audience Intelligence** module using the main sidebar.
-2. Open the **Monitor** tab to view your feed of tracked posts.
-3. Locate the specific post you want to track.
-4. Click the **Star** icon located in the bottom right corner of the post card.
+In [Monitor](/en/guides/common/monitor), click the star icon at the bottom right of the post (**Add to pinned**). The star fills in to show the post is pinned.
 
-The post is now pinned and will immediately move to the very top of your feed.
+### Unpinning a Post
 
-> **Important Note on Filters:** While pinned posts ignore _sorting_ rules, they still obey _filtering_ rules. If you apply a filter (such as a specific date range, sentiment, or platform) that the pinned post does not match, it will temporarily disappear from your feed until you clear the filter.
+Click the filled star again (**Remove from pinned**). The post goes back to a normal post.

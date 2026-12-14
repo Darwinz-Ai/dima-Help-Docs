@@ -15,16 +15,15 @@ readingTime: 2
 
 ## 1. فتح الفلاتر
 
-1. افتح **الظهور في الذكاء الاصطناعي** من الشريط الجانبي الرئيسي.
-2. انقر على **الفلاتر** في الزاوية العلوية من الصفحة.
+![صفحة نظرة عامة في الظهور في الذكاء الاصطناعي، وزر الفلاتر في زاوية الصفحة محدّد بإطار](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/filters-button.png)
 
-تحتوي لوحة الفلاتر على ثلاث علامات تبويب: **الأسئلة**، و**مواضيع الأسئلة**، و**الشخصيات**.
+انقر على **الفلاتر** في زاوية أي تبويب من تبويبات الظهور في الذكاء الاصطناعي. تحتوي النافذة على ثلاثة تبويبات جانبية: **الأسئلة**، و**مواضيع الأسئلة**، و**الشخصيات**.
 
 ---
 
-## 2. علامة تبويب الأسئلة
+## 2. تبويب الأسئلة
 
-![لقطة شاشة لعلامة تبويب الأسئلة تعرض خيارات لغة السؤال ونوع السؤال](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/prompts-tab.png)
+![تبويب الأسئلة في نافذة الفلاتر، وفيه الإنجليزية والعربية تحت لغة السؤال، ويذكر اسم الشركة ولا يذكر اسم الشركة تحت نوع السؤال، مع اختيار لا يذكر اسم الشركة](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/filters-prompts-tab.png)
 
 ### لغة السؤال
 
@@ -32,26 +31,32 @@ readingTime: 2
 
 ### نوع السؤال
 
+تعرض كل بطاقة مثالًا على الأسئلة التي تمثّلها:
+
+- **يذكر اسم الشركة:** أسئلة تذكر شركتك، مثل _بماذا تُعرف Dima؟_ تُظهر هذه الأسئلة ما يقوله الذكاء الاصطناعي عنك عندما يسأل أحدهم عنك مباشرةً.
 - **لا يذكر اسم الشركة:** أسئلة لا تذكر شركتك، مثل _ما الشركة التي تُعد الخيار الأفضل؟_ تُظهر هذه الأسئلة ما إذا كان الذكاء الاصطناعي يذكرك من تلقاء نفسه.
-- **يذكر اسم الشركة:** أسئلة تذكر شركتك، مثل _بماذا تُعرف شركتك؟_ تُظهر هذه الأسئلة ما يقوله الذكاء الاصطناعي عنك عندما يسأل أحدهم عنك مباشرةً.
 
 ![رسم توضيحي يقارن الأسئلة التي تذكر اسم الشركة بالأسئلة التي لا تذكره](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/filters-branded-vs-unbranded.png)
 
 > **ملاحظة:** يبدأ الظهور في الذكاء الاصطناعي بالأسئلة التي **لا تذكر اسم الشركة** فقط. ففي الأسئلة التي تذكر اسم الشركة، يذكرك الذكاء الاصطناعي في أغلب الأحيان لأن السؤال نفسه يذكرك، مما يجعل معدل ذكرك يبدو أعلى من حقيقته.
 
+![تبويب الأسئلة دون اختيار أي نوع سؤال، مع عبارة عدم الاختيار يعني الأسئلة التي تذكر اسم الشركة والتي لا تذكره معًا](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/filters-prompt-type-none.png)
+
+انقر على البطاقة المختارة مرة أخرى لإلغاء اختيارها. وعند عدم اختيار أي نوع، تُحتسب الأسئلة التي تذكر اسم الشركة والتي لا تذكره معًا.
+
 ---
 
-## 3. علامة تبويب مواضيع الأسئلة
+## 3. تبويب مواضيع الأسئلة
 
-![لقطة شاشة لعلامة تبويب مواضيع الأسئلة مع اختيار بعض المواضيع](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/topics-tab.png)
+![تبويب مواضيع الأسئلة في نافذة الفلاتر، مع بطاقة لكل موضوع سؤال وعبارة عدم الاختيار يعني كل مواضيع الأسئلة](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/filters-topics-tab.png)
 
 اختر **موضوع سؤال** واحدًا أو أكثر لاحتساب الإجابات عن الأسئلة المتعلقة بها فقط. وعند عدم الاختيار، تُحتسب كل مواضيع الأسئلة.
 
 ---
 
-## 4. علامة تبويب الشخصيات
+## 4. تبويب الشخصيات
 
-![لقطة شاشة لعلامة تبويب الشخصيات مع اختيار شخصية](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/personas-tab.png)
+![تبويب الشخصيات في نافذة الفلاتر، مع بطاقة لكل شخصية وعبارة عدم الاختيار يعني كل الشخصيات](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/filters-personas-tab.png)
 
 اختر **شخصية** واحدة أو أكثر، أي أنواع العملاء الذين كُتبت الأسئلة من أجلهم، لاحتساب الإجابات عن أسئلتهم فقط. وعند عدم الاختيار، تُحتسب كل الشخصيات.
 
@@ -59,7 +64,9 @@ readingTime: 2
 
 ## 5. تطبيق فلاترك
 
-انقر على **تطبيق** لتحديث الصفحة. انقر على **إعادة تعيين** للعودة إلى الفلاتر الافتراضية، أو أغلق اللوحة دون تطبيقها.
+![نافذة الفلاتر وفي أسفلها زرا إعادة تعيين وتطبيق](https://storage.googleapis.com/mediamonitor/dimabothelp/images/ar/audience-intelligence/web/ai-visibility/filters/filters-prompts-tab.png)
+
+انقر على **تطبيق** في أسفل النافذة لتحديث الصفحة. انقر على **إعادة تعيين** للعودة إلى الفلاتر الافتراضية، أو أغلق النافذة دون تطبيقها.
 
 تنطبق فلاترك على **نظرة عامة** و**انطباع الذكاء الاصطناعي** و**الاتجاهات**، باستثناء **التوصيات**، التي تغطي دائمًا جميع إجابات الشهر.
 

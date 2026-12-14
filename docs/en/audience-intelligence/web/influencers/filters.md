@@ -1,45 +1,79 @@
 ---
 label: Filtering Influencers
 description: >-
-  Learn how to narrow down your influencer pool by size, region, category, and
-  platform to find the perfect match.
+  Learn how to filter influencers in Discover by size, category, region and
+  platform, and narrow their content in Monitor and Analytics.
 order: 3
-readingTime: 2
+readingTime: 3
 ---
 
 # Filtering Influencers
 
-<video controls=""><source src="https://dubble.so/media/video/1e310746-2259-4118-a390-03d4e896267a" type="video/mp4"></video>
+The Influencers module has two kinds of filters:
 
-When searching for the right personalities to represent your brand, dima allows you to filter through the influencer pool using specific criteria. You can easily filter influencers by their audience size, geographic region, content categories, and the platforms they are active on.
+- **In Discover**, filters narrow the **influencers** in your pool and matched list, by size, category, region and platform.
+- **In Monitor and Analytics**, filters narrow the **content** your matched influencers published: which posts and stories you see and count.
 
----
-
-## 1. Accessing the Filter Menu
-
-![Screenshot of the Influencers page showing the Filter button highlighted in the top right corner](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/filters/access-filters.png)
-
-1. Navigate to the **Influencers** page using the main sidebar.
-2. Once in the Influencers module (whether you are looking at the general pool or your matched lists), click the **Filter** button located at the top right corner of the page.
+The **Overview** doesn't use filters: it always shows this week.
 
 ---
 
-## 2. Configuring Your Search Criteria
+## 1. Filtering Influencers in Discover
 
-![Screenshot of the Influencer Filter menu showing options for Influencer Size, Region, Categories, and Platforms](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/filters/filter-options.png)
+![The Filters window of Discover, with Influencer Size from Nano to Mega, the Categories menu, the Region choices, the Platform choices, and Reset and Apply buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/filters/filters-discover.png)
 
-The filter menu provides several categories to help you narrow down your search. You can select one or multiple options within each of the following sections:
+In **Discover**, click the filters button at the bottom of the **Pool** or **Matched** side. Each side has its own filters, so filtering the pool doesn't change your matched list.
 
-- **Influencer Size:** Choose the tier of influencer you are looking for based on their following (e.g., Nano, Micro, Macro, Mega). Click on your desired options to select them.
+- **Influencer Size:** **Nano**, **Micro**, **Mid**, **Macro** or **Mega**, from the smallest following to the biggest.
+- **Categories:** pick one or more of the topics influencers mainly post about.
+- **Region:** the influencers' country.
+- **Platform:** the platforms they're on.
 
-- **Region:** Use this dropdown menu to target influencers based in specific locations. You can type in the textbox to quickly search for a region, or click to select from the list.
-
-- **Categories:** Narrow down influencers by the topics they cover (e.g., Tech, Fashion, Food). Just like the Region field, you can type to search or click to select your desired categories from the dropdown.
-
-- **Platform:** Select the specific social media channels you want the influencer to be active on (e.g., Instagram, YouTube, TikTok) by clicking the corresponding platform icons.
+Click **Apply** to update the cards, or **Reset** to clear the filters. A number on the filters button shows how many filters are on. To find someone by name, use **Search influencers** next to it.
 
 ---
 
-## 3. Applying the Filter
+## 2. Searching and Picking Dates in Monitor and Analytics
 
-Once you have configured all your desired criteria across the different sections, click the **Apply** button located at the bottom right corner of the menu. Your influencer list will instantly update to show only the profiles that match your specific requirements.
+![The bar at the top of the Monitor page, highlighted, with the Search content & media box, the date range and the Filter button](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/filters/filters-content-bar.png)
+
+The bar at the top of **Monitor** and **Analytics** decides which content you see. Your search, dates and filters stay the same when you switch between the two tabs, so you only set them once.
+
+- **Search content & media:** type a word to see only the posts and stories whose text, or the description of their picture or video, contains it.
+- **Date range:** click the dates to choose the period. It starts on the last 30 days.
+- **Filter:** opens the filters window, below.
+
+---
+
+## 3. Filtering by Content Type, Sentiment, Emotion and Platform
+
+![The Filters window on its General tab, with Content type (Posts and Stories), Sentiment, Emotion, and the Reset and Apply buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/filters/filters-general-tab.png)
+
+Click **Filter**. The window opens on the **General** tab:
+
+- **Content type:** **Posts**, **Stories**, or neither for both.
+- **Sentiment:** **Positive**, **Neutral** or **Negative**.
+- **Emotion:** **Joy**, **Trust**, **Fear**, **Surprise**, **Sadness**, **Disgust**, **Anger** or **Anticipation**.
+- **Platform:** the platforms the content was published on.
+
+The **Posts** and **Stories** buttons above the feed in Monitor are a one-click way to set the same content type.
+
+---
+
+## 4. Filtering by Influencer, Topic, Label and Type
+
+![The Filters window on its Content tab, with the Influencers and Topic menus, a note that the filters below only apply to posts, the Label menu and the Type choices](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/influencers/filters/filters-content-tab.png)
+
+Click **Content** on the side of the window:
+
+- **Influencers:** pick the matched influencers to include. Leave it empty to include all of them.
+- **Topic:** your company's topics.
+
+The filters under the note **The filters below only apply to posts, not stories.** narrow posts only. Stories are still shown and counted when you set them.
+
+- **Label:** your custom labels.
+- **Type:** **Organic Mentions**, **Public Groups**, **Private Groups** or **Own Page**. Picking a group type adds a **Groups** menu, and picking **Own Page** adds an **Own Pages** menu, to narrow it down further.
+
+### Applying your filters
+
+Click **Apply** to update the page, or **Reset** to clear every filter in the window. Your dates and search stay as they are. A number on the **Filter** button shows how many filters are on.

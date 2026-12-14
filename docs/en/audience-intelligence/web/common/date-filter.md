@@ -8,66 +8,49 @@ readingTime: 2
 
 # Using The Date Filter
 
-<video controls=""><source src="https://dubble.so/media/video/843f17b7-6d60-4569-95c1-04664df10e12" type="video/mp4"></video>
-
-Whenever you open an analytics page in dima, it loads with a default date range applied. The Date Filter allows you to adjust this range to find specific posts, influencers, reviews, and chart data for a given timeframe.
-
-This filter is available across most modules, including:
-
-- **Audience Intelligence** (Monitor, Analysis, Users, Topic Insights)
-- **Groups**
-- **Own Page**
-- **Made For You** (When opening an already-created dashboard)
-- **Conversation Analysis**
-- **Influencers**
-- **Locations**
-- **E-Commerce Review**
-- **Manage** (Deleted Posts)
+Every page with posts, reviews or charts opens on a default period, usually the last month. The date filter changes that period, and everything on the page follows it. It works the same way across dima, including **Audience Intelligence**, **Groups**, **Own Pages**, **Influencers**, **Locations** and **Products**. The pictures come from Audience Intelligence.
 
 ---
 
-## 1. Opening The Date Picker
+## 1. Opening the Date Picker
 
-To change the timeframe of the data you are viewing, click the **date-range button** located at the top of the page. This button always displays the currently applied range (e.g., "Jul 09, 2026 - Aug 09, 2026").
+![The Audience Intelligence Monitor page with the date button at the top highlighted, showing Nov 1, 2026 - Nov 30, 2026](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-button.png)
 
-Clicking it will open the date picker menu, which offers several ways to select a new range.
-
-![Screenshot of the dima date picker open, showing the quick ranges column, the two-month calendar view, and manual date input boxes at the bottom](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-picker-menu.png)
+The date button at the top of the page always shows the period you're looking at, for example "Nov 1, 2026 - Nov 30, 2026". Click it to open the date picker.
 
 ---
 
-## 2. Selecting a Date Range
+## 2. The Date Picker
 
-You can choose your new date range using any of the following four methods:
+![The date picker: a quick range menu at the top, a calendar with the chosen period highlighted, the start and end dates as boxes, and Cancel and Set Date buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-menu.png)
+
+There are three ways to choose a period, and you can mix them:
+
+- **A quick range** from the menu at the top.
+- **The calendar:** click the first day, then the last day. Use the arrows to move between months.
+- **The date boxes** at the bottom: type the month, day and year of the start and the end.
+
+> **Note:** On a wide screen the quick ranges are listed on the left and the calendar shows two months side by side. It works the same way.
 
 ### Quick Ranges
 
-The left column of the date picker contains ready-made ranges for fast filtering:
+![The quick range menu open, highlighted: Today, Yesterday, Last 7 days, Last 14 days, This month, Last month and Week of year](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-quick-ranges.png)
 
-- **Today / Yesterday:** Snaps the data to a single specific day.
-- **Last 7 / 14 days:** Shows a rolling window of recent performance.
-- **This month / Last month:** Sets the range to the exact calendar month (e.g., from the 1st up to today).
+- **Today** and **Yesterday:** a single day.
+- **Last 7 days** and **Last 14 days:** up to today.
+- **This month:** from the 1st up to today.
+- **Last month:** the whole previous calendar month.
 
-### Week of the Year
+### Week of Year
 
-If you want to view a specific numbered week, click **Week of year** in the left column. Two dropdowns will appear below the column, allowing you to explicitly select the **Year** and the **Week Number** (e.g., Year: 2026, Week: 30).
+![The date picker with Week of year chosen, showing a year menu and a week menu above the calendar](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-week-of-year.png)
 
-### Calendar Selection
+Pick **Week of year** to look at one numbered week. Two menus appear: choose the year, then the week. The date boxes show the days that week covers.
 
-For a custom free-form range, interact directly with the two-month calendar in the center of the picker.
+### Applying the Dates
 
-1. Click your desired **start day**.
-2. Click your desired **end day**.
-3. The calendar will highlight the entire period between the two dates. (You can click a new date at any time to restart the selection).
+Click **Set Date** to apply the period. The page reloads with the new dates.
 
-### Manual Date Entry
+Click **Cancel**, or anywhere outside the picker, to close it without changing anything.
 
-If you prefer to type the exact dates, use the input boxes located at the bottom of the date picker. You can directly enter the Month, Day, and Year for both the start and end dates.
-
----
-
-## 3. Applying the Filter
-
-Once you are satisfied with your selected range, click the **Set Date** button at the bottom right of the picker. The page will immediately reload, and all charts and lists will filter to match your new timeframe.
-
-> **Note:** If you change your mind, you can click **Cancel** next to the Set Date button to close the picker without applying any changes.
+> **Note:** In Audience Intelligence, Groups and Own Pages, the dates you set on **Monitor** also apply to **Analytics**, and the other way round.

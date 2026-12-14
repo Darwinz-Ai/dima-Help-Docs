@@ -1,56 +1,88 @@
 ---
-label: Analytics Dashboard
+label: Products Analytics
 description: >-
-  Learn how to interpret the analytics dashboard to track product sentiment,
-  ratings, and review volume over time.
+  Learn how to read your products' reviews as numbers and charts: ratings,
+  negative reviews, top complaints, marketplaces and your most-reviewed
+  products.
 order: 2
-readingTime: 2
+readingTime: 3
 ---
 
-# Product Reviews Analytics
+# Products Analytics
 
-<video controls=""><source src="https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/review-analytics/access-analytics.mp4" type="video/mp4"></video>
-
-To help you identify broader trends in customer feedback, the E-Commerce Reviews page includes a dedicated analytics dashboard. This page visualizes your aggregate review data across all connected platforms, making it easy to spot performance spikes, drops in sentiment, or your most talked-about products.
-
-## 1. Sentiment & Volume (Over Time)
-
-![Screenshot of the E-Commerce Reviews analytics page showing various data charts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/review-analytics/review-analytics.png)
-
-These charts help you track how often customers are reviewing your products and how they feel, broken down by either days or weeks.
-
-- **Daily & Weekly Sentiment & Volume:** These are combination charts.
-
-  - The **stacked bar charts** display the sentiment distribution (Positive, Neutral, Negative) of the reviews received during that specific day or week.
-
-  - The **blue line graph** layered over the bars tracks the total volume of reviews published in that same timeframe.
+The **Analytics** tab turns your products' reviews into numbers and charts: how the rating moved, how many reviews came in, what buyers complain about, and how each marketplace and product compares. Most numbers compare the period you picked with the one just before it.
 
 ---
 
-## 2. Ratings & Platform Breakdown
+## 1. Opening Analytics
 
-Understand your overall product scores and find out where your customers are the most vocal.
+![The Products Analytics page with AI insights at the top, four number cards, the Reviews over time chart, Top complaints, Marketplaces compared and Most-reviewed products](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/analytics/analytics-page.png)
 
-- **Weekly Average Rating:** This chart tracks your overall average star rating on a week-by-week basis, allowing you to easily spot if product satisfaction is trending upwards or downwards over time.
+Open **Products** from the main sidebar, then click **Analytics**.
 
-- **Reviews by Platform:** A straightforward chart that counts the total number of reviews aggregated from each specific e-commerce website (e.g., Amazon, Noon, Jarir). This helps you determine which storefront generates the most customer engagement.
+Everything on the page follows the search, dates and **Filters** at the top, the same ones as in [Monitor](/en/guides/e-commerce-reviews/reviews). Change the dates to look at another period. See [Filtering Product Reviews](/en/guides/e-commerce-reviews/filters).
 
----
-
-## 3. Top Performing Products
-
-This bar chart highlights the products that are generating the most buzz and feedback.
-
-- **Review Volume & Star Breakdown:** The overall height of each bar represents the total number of reviews a specific product has received.
-
-- **Stacked Star Ratings:** Each bar is further divided into color-coded segments that represent the exact breakdown of 5, 4, 3, 2, and 1-star ratings making up that total volume. This makes it instantly clear whether a highly reviewed product is popular for good or bad reasons.
+At the top, **AI insights** sum up what stands out in the period and what moved it. Learn more in [Product Reviews AI Insights](/en/guides/e-commerce-reviews/insights).
 
 ---
 
-## 4. The Review Word Cloud
+## 2. The Number Cards
 
-The Word Cloud extracts the most frequently used terms from your customers' written reviews. The larger the word appears, the more often it was mentioned.
+![Four number cards: Average rating, Reviews, Negative share and Lowest rated, each with its change against the previous period](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/analytics/analytics-kpis.png)
 
-- **View Toggles:** You can switch the word cloud from a **Normal** view (neutral coloring) to a **Sentiment** view.
+- **Average rating:** the average stars of the reviews posted in the period. Every review counts once, so busier products weigh more.
+- **Reviews:** how many reviews were posted, stars-only ones included. A review shown on several listings counts once.
+- **Negative share:** the share of reviews that gave 1 or 2 stars. Its arrow is in percentage points, so going from 12% to 15% shows ↑3%.
+- **Lowest rated:** the product with the lowest average in the period, with its rating, number of reviews and marketplace. Only products with at least 5 reviews count, so one bad review can't decide it.
 
-- **Sentiment Coloring:** When the sentiment view is activated, every word in the cloud is automatically color-coded to reflect its context: **Green** (Positive), **Orange** (Neutral), or **Red** (Negative).
+The arrow under each number compares it with the period of the same length just before. If there were no reviews then, there's no arrow. Hover **?** next to a title for how it's worked out.
+
+---
+
+## 3. Reviews Over Time
+
+![The Reviews over time card, highlighted, with Count and Share buttons and stacked bars split into 1–2★, 3★ and 4–5★ reviews](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/analytics/analytics-reviews-over-time.png)
+
+**Reviews over time** shows how many reviews came in, bar by bar. Each bar is split by stars: **1–2★**, **3★** and **4–5★**. Hover a bar for the counts.
+
+- Each bar is a day for up to two months, a week for up to six months, and a month beyond that.
+- **Count** shows the number of reviews. **Share** shows each bar as 100%, so you can see whether the mix of stars is changing even when the number of reviews swings.
+- Click a coloured part of a bar to read those reviews in Monitor.
+
+---
+
+## 4. Top Complaints
+
+![The Top complaints card, highlighted, listing the most common complaints from 1–2★ reviews, each with how widespread it is, how many reviews mention it and an example quote](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/analytics/analytics-top-complaints.png)
+
+**Top complaints** reads the period's 1–2★ reviews and groups them into the most common complaints, such as product quality, delivery or "not as described". For each one you get:
+
+- how widespread it is: **Most reviews**, **Many reviews**, **Some reviews** or **A few reviews**,
+- how many reviews mention it,
+- an example quote from a real review,
+- the products it shows up on most.
+
+Click a complaint to read those reviews in Monitor. It's written by AI when you open the page, which can take up to 2 minutes. Only the dates apply here, not the other filters.
+
+---
+
+## 5. Marketplaces Compared
+
+![The Marketplaces compared table, highlighted, listing each marketplace with its rating, negative share, number of reviews and share of all reviews](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/analytics/analytics-marketplaces.png)
+
+**Marketplaces compared** puts your products' numbers on each marketplace side by side: **Rating**, **Negative** and **Reviews**, with each marketplace's share of all reviews. Only marketplaces with reviews in the period are listed, most reviews first.
+
+Click a marketplace to read its reviews in Monitor.
+
+---
+
+## 6. Most-Reviewed Products
+
+![The Most-reviewed products table listing your most-reviewed products with their marketplace, rating, negative share and number of reviews, with the change since the previous period](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/e-commerce-reviews/analytics/analytics-most-reviewed.png)
+
+**Most-reviewed products** lists your 10 products with the most reviews in the period: **Product**, **Marketplace**, **Rating**, **Negative** and **Reviews**, with the change since the period before.
+
+- **Click Rating, Negative or Reviews** to sort by it.
+- **Click a product** to read its reviews in Monitor.
+
+Each row is one product on one marketplace. Variants of a product can share reviews, so these counts can add up to more than the total.

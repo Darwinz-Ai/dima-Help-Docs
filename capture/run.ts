@@ -22,14 +22,13 @@ import type { GuideSpec, Locale, Shot, ShotContext } from "./types.js";
  *   - same (within a few pixels): nothing to upload, the doc keeps its link
  *   - changed: saved to _gcs-upload/ as <name>-v<next>.png, because the bucket never replaces a file
  *   - new: saved to _gcs-upload/ as <name>.png
- * _captures/report.md lists every shot, its status and the link the doc should use.
+ * _captures/report.md (report-<only>.md with --only) lists every shot, its status and the link the doc should use.
  * A shot that can't be taken (a button or card isn't there any more) is a failure: that guide is out of date.
  */
 
 const ROOT = process.cwd();
 const CAPTURES_DIR = path.join(ROOT, "_captures");
 const STAGING_DIR = path.join(ROOT, MEDIA_STAGING_DIR);
-const AUTH_FILE = path.join(ROOT, ".auth", "state.json");
 const VIEWPORT = { width: 1440, height: 900 };
 const CHANGED_PIXEL_RATIO = 0.002; // above 0.2% of pixels different counts as a real change
 
@@ -89,13 +88,31 @@ function translator(locale: Locale) {
     };
 }
 
+////////////////////////// Accounts //////////////////////////
+
+// The demo account is GUIDES_EMAIL / GUIDES_PASSWORD / GUIDES_COMPANY_ID. A spec with `account: "geo"`
+// signs in with GUIDES_EMAIL_GEO / GUIDES_PASSWORD_GEO / GUIDES_COMPANY_ID_GEO instead, for a module the
+// demo account has no data in. Each account keeps its own saved session in .auth/.
+type Account = { name: string; authFile: string; emailVar: string; passwordVar: string; companyId: string | undefined };
+
+function accountFor(name?: string): Account {
+    const suffix = name ? `_${name.toUpperCase().replace(/[^A-Z0-9]/g, "_")}` : "";
+    return {
+        name: name ?? "demo",
+        authFile: path.join(ROOT, ".auth", name ? `state-${name}.json` : "state.json"),
+        emailVar: `GUIDES_EMAIL${suffix}`,
+        passwordVar: `GUIDES_PASSWORD${suffix}`,
+        companyId: name ? process.env[`GUIDES_COMPANY_ID${suffix}`] || undefined : COMPANY_ID,
+    };
+}
+
 ////////////////////////// Browser //////////////////////////
 
 // The app reads its query string base64-encoded as ?h_<base64> (utils/search-params.ts); a plain one is ignored
-function appUrl(locale: Locale, pathWithQuery: string) {
+function appUrl(locale: Locale, pathWithQuery: string, account: Account) {
     const [pathname = "/", query = ""] = pathWithQuery.split("?");
     const params = new URLSearchParams(query);
-    if (COMPANY_ID && !params.has("id")) params.set("id", COMPANY_ID);
+    if (account.companyId && !params.has("id")) params.set("id", account.companyId);
     const search = params.toString();
     const encoded = search ? `?h_${encodeURIComponent(Buffer.from(search).toString("base64"))}` : "";
     return `${BASE_URL}/${locale}${pathname}${encoded}`;
@@ -117,30 +134,30 @@ function seenStorage(): Record<string, string> {
     };
 }
 
-async function signIn(browser: Browser) {
+async function signIn(browser: Browser, account: Account) {
     const context = await browser.newContext({ viewport: VIEWPORT });
     const page = await context.newPage();
     await page.goto(`${BASE_URL}/en/login`);
-    await page.locator("#username").fill(env("GUIDES_EMAIL"));
-    await page.locator("#password").fill(env("GUIDES_PASSWORD"));
+    await page.locator("#username").fill(env(account.emailVar));
+    await page.locator("#password").fill(env(account.passwordVar));
     await page.locator("button[type=submit]").click();
     await page.waitForURL((url) => !url.pathname.includes("/login"), { timeout: 30_000 }).catch(() => {
-        console.error("Sign-in didn't go through. Check GUIDES_EMAIL and GUIDES_PASSWORD in .env.");
+        console.error(`Sign-in didn't go through. Check ${account.emailVar} and ${account.passwordVar} in .env.`);
         process.exit(1);
     });
-    fs.mkdirSync(path.dirname(AUTH_FILE), { recursive: true });
-    await context.storageState({ path: AUTH_FILE });
+    fs.mkdirSync(path.dirname(account.authFile), { recursive: true });
+    await context.storageState({ path: account.authFile });
     await context.close();
 }
 
-async function newContext(browser: Browser, locale: Locale): Promise<BrowserContext> {
+async function newContext(browser: Browser, locale: Locale, account: Account): Promise<BrowserContext> {
     const context = await browser.newContext({
         viewport: VIEWPORT,
         deviceScaleFactor: 2,
         locale,
         timezoneId: "Asia/Riyadh",
         colorScheme: "light",
-        storageState: AUTH_FILE,
+        storageState: account.authFile,
     });
     await context.addInitScript((entries) => {
         for (const [key, value] of Object.entries(entries)) window.localStorage.setItem(key, value);
@@ -159,12 +176,12 @@ async function newContext(browser: Browser, locale: Locale): Promise<BrowserCont
     return context;
 }
 
-async function sessionExpired(browser: Browser) {
-    if (!fs.existsSync(AUTH_FILE)) return true;
-    const context = await newContext(browser, "en");
+async function sessionExpired(browser: Browser, account: Account) {
+    if (!fs.existsSync(account.authFile)) return true;
+    const context = await newContext(browser, "en", account);
     const page = await context.newPage();
     // Only the redirect matters, so don't wait for the whole page
-    await page.goto(appUrl("en", "/"), { waitUntil: "commit", timeout: 60_000 });
+    await page.goto(appUrl("en", "/", account), { waitUntil: "commit", timeout: 60_000 });
     await page.waitForURL(/./, { waitUntil: "domcontentloaded", timeout: 60_000 }).catch(() => {});
     const expired = page.url().includes("/login");
     await context.close();
@@ -280,9 +297,9 @@ async function store(locale: Locale, doc: string, name: string, buffer: Buffer):
 
 ////////////////////////// Report //////////////////////////
 
-function writeReport(results: Result[]) {
+function writeReport(results: Result[], name: string) {
     fs.mkdirSync(CAPTURES_DIR, { recursive: true });
-    fs.writeFileSync(path.join(CAPTURES_DIR, "report.json"), JSON.stringify(results, null, 2));
+    fs.writeFileSync(path.join(CAPTURES_DIR, `${name}.json`), JSON.stringify(results, null, 2));
 
     const lines = ["# Capture report", "", `${new Date().toISOString()} against ${BASE_URL}`, ""];
     const docs = [...new Set(results.map((r) => `${r.locale}/${r.doc}`))];
@@ -293,7 +310,7 @@ function writeReport(results: Result[]) {
         }
         lines.push("");
     }
-    fs.writeFileSync(path.join(CAPTURES_DIR, "report.md"), lines.join("\n"));
+    fs.writeFileSync(path.join(CAPTURES_DIR, `${name}.md`), lines.join("\n"));
 }
 
 ////////////////////////// Run //////////////////////////
@@ -318,9 +335,12 @@ async function run() {
     }
 
     const browser = await chromium.launch({ headless: !options.headed });
-    if (await sessionExpired(browser)) {
-        console.log("Signing in...");
-        await signIn(browser);
+    for (const name of new Set(specs.map((spec) => spec.account))) {
+        const account = accountFor(name);
+        if (await sessionExpired(browser, account)) {
+            console.log(`Signing in (${account.name} account)...`);
+            await signIn(browser, account);
+        }
     }
 
     const locales = (options.locale ? [options.locale] : SUPPORTED_LOCALES) as Locale[];
@@ -334,7 +354,8 @@ async function run() {
             }
             console.log(`\n${locale}/${spec.doc}`);
 
-            const context = await newContext(browser, locale);
+            const account = accountFor(spec.account);
+            const context = await newContext(browser, locale, account);
             const page = await context.newPage();
             const ctx: ShotContext = {
                 page,
@@ -346,7 +367,16 @@ async function run() {
                         .first()
                         .locator("xpath=ancestor::*[contains(@class,'rounded-dima') and contains(@class,'border')][1]"),
                 go: async (pathWithQuery) => {
-                    await page.goto(appUrl(locale, pathWithQuery));
+                    await page.goto(appUrl(locale, pathWithQuery, account));
+                    // The saved session can drop mid-run (another sign-in on the same account): sign in again and retry
+                    if (new URL(page.url()).pathname.includes("/login")) {
+                        console.warn(`    signed out, signing in again (${account.name} account)`);
+                        await signIn(browser, account);
+                        const { cookies } = JSON.parse(fs.readFileSync(account.authFile, "utf-8"));
+                        await context.clearCookies();
+                        await context.addCookies(cookies);
+                        await page.goto(appUrl(locale, pathWithQuery, account));
+                    }
                     await settle(page);
                     // Anything else that pops up on its own (announcements, tours) gets closed
                     for (let i = 0; i < 5 && (await page.getByRole("dialog").count()); i++) {
@@ -377,11 +407,13 @@ async function run() {
     }
 
     await browser.close();
-    writeReport(results);
+    // One report per --only, so runs for different modules can go side by side
+    const reportName = options.only.length ? `report-${options.only.join("-").replace(/[^a-z0-9-]+/gi, "-")}` : "report";
+    writeReport(results, reportName);
 
     const count = (status: Status) => results.filter((r) => r.status === status).length;
     console.log(`\n${results.length} shot(s): ${count("same")} same, ${count("changed")} changed, ${count("new")} new, ${count("failed")} failed.`);
-    console.log("See _captures/report.md. Upload new and changed ones with: npm run upload:images");
+    console.log(`See _captures/${reportName}.md. Upload new and changed ones with: npm run upload:images`);
     if (count("failed")) process.exit(1);
 }
 
