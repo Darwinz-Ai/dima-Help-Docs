@@ -2,7 +2,7 @@
 label: Tasks
 description: 'Give work to a teammate, follow it, and finish it'
 order: 2
-readingTime: 2
+readingTime: 3
 ---
 
 # Tasks
@@ -45,7 +45,7 @@ Tasks are in order: **Late**, **Next 7 days**, **Later**, then **No due date**.
 ## 3. Finishing, Changing or Taking Over a Task
 
 - **Finish it:** press the circle beside it. **Undo** shows for a few seconds.
-- **Open it** to see its posts, the note and the comments, or to write a comment.
+- **Open it** to do the work: who gave it, the note and the due date are there, with one button for what comes next. A report asked of you has **Build a report**. Posts open on their own in Listen, with everything you can do there. Customers' messages open so you can reply. A draft is there to copy. You can also write to your teammate there.
 - **The three dots** have **Assign to someone else**, **Take it over**, **Edit** and **Delete**.
 - **Finished by mistake?** In **Completed**, press **Open again**.
 
