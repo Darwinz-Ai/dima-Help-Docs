@@ -96,7 +96,7 @@ description: "تعرف على كيفية إضافة شركة جديدة إلى �
 For consistency across the platform, all documentation should follow a standardized format.
 
 **The Gold Standard:**
-Please reference `docs/en/audience-intelligence/web/brands/add-company.md` as the primary example of how a document should be structured.
+Please reference `docs/en/audience-intelligence/web/home/add-tracker.md` as the primary example of how a document should be structured.
 
 **General Rules:**
 

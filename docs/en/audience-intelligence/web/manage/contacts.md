@@ -1,76 +1,35 @@
 ---
-label: Contacts
-description: >-
-  Learn how to add, edit, and delete contacts to receive important reports and
-  notifications.
-order: 3
-readingTime: 2
+label: Contacts for alerts
+description: Choose who gets dima's alerts by email and phone
+order: 8
+readingTime: 1
 ---
 
-# Managing Contacts
+# Contacts for alerts
 
-<video controls=""><source src="https://dubble.so/media/video/0744d950-0c29-47e9-90f4-b03f08a7bf40" type="video/mp4"></video>
-
-A **Contact** is a designated email address and mobile phone number where you want to receive reports and alerts from dima. You can assign multiple contacts to different companies to ensure the right team members always receive scheduled reports and updates.
-
-You can manage your notification roster directly from the Manage page.
+Contacts are the people dima sends a brand's alerts to. They don't need an account in dima.
 
 ---
 
-## Accessing the Contacts Menu
+## 1. Adding a Contact
 
-![Screenshot of the Manage module showing the company selection list and the Contacts tab](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/manage/contacts/access-contacts.png)
+![Contacts in Manage, with the Add contact button](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/manage/contacts/contacts.png)
 
-All contact management for a specific brand happens in one central location:
-
-1. Navigate to the main sidebar and click the **Manage** icon.
-
-2. Select the specific **Company** you want to manage from your connected brands list.
-
-3. Click the **Contacts** tab located in the secondary menu.
+1. Open **Manage** > **Contacts** and pick the brand.
+2. Press **Add contact**.
+3. Type their name, email and phone number.
+4. Press **Add contact**.
 
 ---
 
-## Adding a Contact
+## 2. Changing or Removing One
 
-1. From the Contacts tab, click the **Add Contact** button in the top right corner of the page.
-
-2. A form will appear. Fill in the required fields:
-
-   - **Name:** The full name of the team member or stakeholder.
-   - **Email:** The address where reports and updates should be sent.
-   - **Phone Number:** The mobile number for the contact.
-
-3. Click the **Add Contact** button at the bottom right corner of the form to save the new team member to your list.
+Open the menu on the contact's card to edit or delete it. A deleted contact stops getting this brand's alerts.
 
 ---
 
-## Editing a Contact
+## Contacts, Users or a Scheduled Report?
 
-![Screenshot showing the three-dot menu on a Contact card with the Edit and Delete options](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/manage/contacts/edit-delete-menu.png)
-
-If a team member's email or phone number changes:
-
-1. Locate the specific contact card you want to update.
-
-2. Click the **three-dot menu ( ⋮ )** in the top right corner of that specific card.
-
-3. Select **Edit Contact** from the dropdown menu.
-
-4. Update the Name, Email, or Phone Number fields as needed.
-
-5. Click **Update Contact** in the bottom right corner to save your changes. A success message will appear at the bottom right of the screen confirming the update.
-
----
-
-## Deleting a Contact
-
-If someone leaves the team or no longer needs to receive scheduled reports, you can safely remove them:
-
-1. Locate the specific contact card you want to remove.
-
-2. Click the **three-dot menu ( ⋮ )** in the top right corner of the card.
-
-3. Select **Delete Contact** (written in red) from the dropdown menu.
-
-4. A confirmation pop-up will appear to ensure you want to proceed. Click the **Delete** button at the bottom right of the pop-up to permanently remove the contact.
+- **A contact** gets alerts, and doesn't sign in.
+- **A user** signs in to dima. See [Adding teammates](/en/guides/manage/user).
+- **To email someone a report** every day, week or month, see [Emailing a report on a schedule](/en/guides/ask-dima/scheduling-reports).

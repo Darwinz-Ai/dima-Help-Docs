@@ -1,23 +1,35 @@
 ---
-label: Switching Brands
-description: >-
-  Learn how to quickly switch your active workspace to view data and reports for
-  a different company.
+label: Switching brands
+description: Move between the brands you follow without leaving the screen
+order: 3
 readingTime: 1
 ---
 
-# Switching Between Brands
+# Switching brands
 
-<video controls=""><source src="https://dubble.so/media/video/45b34218-3012-42fa-a7f7-eb4fd6bf75a4" type="video/mp4"></video>
+If you follow more than one brand, you can switch between them from any screen. You stay on the same screen, with the new brand's data.
 
-If you are monitoring multiple companies, dima allows you to easily jump between them without leaving your current page. Changing your active brand updates your dashboard, reports, and settings to reflect the selected company's data.
+---
 
-## How to Switch Your Active Brand
+## 1. Picking Another Brand
 
-![Screenshot of the dima sidebar showing the brand switcher menu open at the bottom left, featuring a search bar and a list of available companies](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/brands/switching-brands/brand-switcher-menu.png)
+![The brand picker open at the bottom of the side menu, with a search box and the list of brands](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/home/switching-brands/brand-picker.png)
 
-You can switch brands from anywhere in the app using the main navigation sidebar.
+1. Press the brand's icon at the bottom of the side menu.
+2. Choose a brand, or type its name to find it.
 
-1. **Open the Switcher:** Locate and click your current company's icon at the very bottom-left corner of the sidebar.
-2. **Select a Brand:** A menu will appear showing all the companies you have access to. Click the desired brand from the list to switch immediately.
-3. **Search (Optional):** If you manage a large number of brands, type the company's name into the search bar at the top of the menu to find it quickly.
+---
+
+## 2. What Happens Next
+
+- You stay on the same screen and tab.
+- If the new brand isn't set up in that module yet, its Get started opens instead.
+- A brand marked **Inactive** stays in the list. Choosing it shows how to contact us to bring it back.
+
+---
+
+## 3. Seeing Several Brands Together
+
+- In **Social Listening**, use the brand filter in Listen and Understand to add your competitors beside your brand. **Back to your brand only** removes them.
+- In the **Workspace**, **All brands** shows tasks and saved work from every brand, or the ones you pick.
+- To put brands side by side in charts, open the **Competitors** dashboard in Understand, or build a dashboard. See [Creating dashboards](/en/guides/made-for-you/creating-dashboards).

@@ -138,8 +138,8 @@ async function signIn(browser: Browser, account: Account) {
     const context = await browser.newContext({ viewport: VIEWPORT });
     const page = await context.newPage();
     await page.goto(`${BASE_URL}/en/login`);
-    await page.locator("#username").fill(env(account.emailVar));
-    await page.locator("#password").fill(env(account.passwordVar));
+    await page.locator(`input[name="username"]`).fill(env(account.emailVar));
+    await page.locator(`input[name="password"]`).fill(env(account.passwordVar));
     await page.locator("button[type=submit]").click();
     await page.waitForURL((url) => !url.pathname.includes("/login"), { timeout: 30_000 }).catch(() => {
         console.error(`Sign-in didn't go through. Check ${account.emailVar} and ${account.passwordVar} in .env.`);

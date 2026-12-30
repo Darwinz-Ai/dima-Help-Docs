@@ -1,56 +1,43 @@
 ---
-label: Using The Date Filter
-description: >-
-  Learn how to filter your analytics and dashboard data by specific date ranges
-  across various modules.
-readingTime: 2
+label: Picking the dates
+description: 'Change the period a screen shows, as far back as your data goes'
+order: 1
+readingTime: 1
 ---
 
-# Using The Date Filter
+# Picking the dates
 
-Every page with posts, reviews or charts opens on a default period, usually the last month. The date filter changes that period, and everything on the page follows it. It works the same way across dima, including **Audience Intelligence**, **Groups**, **Own Pages**, **Influencers**, **Locations** and **Products**. The pictures come from Audience Intelligence.
-
----
-
-## 1. Opening the Date Picker
-
-![The Audience Intelligence Monitor page with the date button at the top highlighted, showing Nov 1, 2026 - Nov 30, 2026](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-button.png)
-
-The date button at the top of the page always shows the period you're looking at, for example "Nov 1, 2026 - Nov 30, 2026". Click it to open the date picker.
+Every screen with data has a date button at the top. You can go as far back as your brand has data.
 
 ---
 
-## 2. The Date Picker
+## 1. Changing the Dates
 
-![The date picker: a quick range menu at the top, a calendar with the chosen period highlighted, the start and end dates as boxes, and Cancel and Set Date buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-menu.png)
+![The date picker open, with ready ranges, the month and year, and the calendar](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-picker.png)
 
-There are three ways to choose a period, and you can mix them:
+1. Press the dates at the top of the screen.
+2. Choose a ready range, such as **Last 7 days**, **This month** or **Last month**, or pick the first and last day in the calendar.
+3. Press **Set Date**.
 
-- **A quick range** from the menu at the top.
-- **The calendar:** click the first day, then the last day. Use the arrows to move between months.
-- **The date boxes** at the bottom: type the month, day and year of the start and the end.
+Everything on the screen follows the new dates.
 
-> **Note:** On a wide screen the quick ranges are listed on the left and the calendar shows two months side by side. It works the same way.
+---
 
-### Quick Ranges
+## 2. Which Screens Share Them
 
-![The quick range menu open, highlighted: Today, Yesterday, Last 7 days, Last 14 days, This month, Last month and Week of year](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-quick-ranges.png)
+- **Listen** and **Understand** share their dates in each module. Change them in one, and the other follows.
+- Each **Overview** has its own, the last 30 days until you pick others.
+- Influencer Marketing's Overview shows 90 days at a time at most. If you pick more, it shows the newest 90 and says so.
+- **AI Visibility** goes by month: choose the month at the top.
 
-- **Today** and **Yesterday:** a single day.
-- **Last 7 days** and **Last 14 days:** up to today.
-- **This month:** from the 1st up to today.
-- **Last month:** the whole previous calendar month.
+---
 
-### Week of Year
+## 3. Comparing with the Period Before
 
-![The date picker with Week of year chosen, showing a year menu and a week menu above the calendar](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/date-filter/date-filter-week-of-year.png)
+Changes on a screen, such as "43% more than before", compare the dates you picked with the same number of days just before them.
 
-Pick **Week of year** to look at one numbered week. Two menus appear: choose the year, then the week. The date boxes show the days that week covers.
+---
 
-### Applying the Dates
+## Good to Know
 
-Click **Set Date** to apply the period. The page reloads with the new dates.
-
-Click **Cancel**, or anywhere outside the picker, to close it without changing anything.
-
-> **Note:** In Audience Intelligence, Groups and Own Pages, the dates you set on **Monitor** also apply to **Analytics**, and the other way round.
+A long period can take up to a minute the first time.

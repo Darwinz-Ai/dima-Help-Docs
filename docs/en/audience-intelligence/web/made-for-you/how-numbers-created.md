@@ -1,16 +1,13 @@
 ---
-label: How The Numbers Are Counted
-description: >-
-  Understand exactly how Made For You charts calculate their numbers: what each
-  total includes, what it leaves out, and why two charts can show different
-  results.
-order: 1
+label: How the numbers are counted
+description: 'What each total includes, and why two charts can differ'
+order: 4
 readingTime: 16
 ---
 
-# Understanding Your Chart Metrics
+# How the numbers are counted
 
-To get the most out of your Made For You charts, it helps to know exactly how your data is calculated.
+To get the most out of your Made for You charts, it helps to know exactly how your data is calculated.
 
 This guide outlines the rules used to calculate the metrics in your charts. We cover what goes into each total, what is left out, and why overlapping charts sometimes give different results.
 
@@ -22,11 +19,11 @@ Knowing these rules helps you use your reporting features more effectively, unde
 
 To give you the most accurate insights, every chart refines your data through four sequential steps before producing a final number:
 
-![Diagram showing chart data narrowing through four steps: all monitored data, then the dashboard's companies, then the date range, then relevant and non-deleted content, then the chart and dashboard filters, which produce the final number](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-filtering-funnel.png)
+![Diagram showing chart data narrowing through four steps: all monitored data, then the dashboard's brands, then the date range, then relevant and non-deleted content, then the chart and dashboard filters, which produce the final number](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-filtering-funnel.png)
 
-### The Dashboard's Companies
+### The Dashboard's Brands
 
-The chart only pulls data for the companies assigned to its dashboard.
+The chart only pulls data for the brands assigned to its dashboard.
 
 ### The Date Range
 
@@ -34,10 +31,10 @@ The chart follows the dashboard's date range, unless you have set a custom date 
 
 ### Active & Relevant Content
 
-Charts only count data that is relevant to your monitoring.
+Charts only count data that is relevant to your brand.
 
-- **For social posts and conversations:** this means content dima identified as relevant that you haven't deleted.
-- **For Google reviews:** this covers your currently tracked locations (see how to track locations).
+- **For social posts and comments:** this means content dima identified as relevant that you haven't deleted.
+- **For Google reviews:** this covers your currently tracked locations (see [Locations](/en/guides/manage/locations)).
 
 Because this standard applies everywhere, it keeps your entire dashboard consistent.
 
@@ -51,25 +48,25 @@ Each chart applies both its own filters and your dashboard-wide filters. Data mu
 
 ## 2. How Social Posts Are Counted
 
-The golden rule for social data in your charts is simple: **a post is counted per company, while a person is counted once.**
+The golden rule for social data in your charts is simple: **a post is counted per brand, while a person is counted once.**
 
-![Diagram comparing how posts and people are counted: one post tracked by Company A and Company B counts as 2 posts, while one author with 100K followers tracked by both companies still counts as 100K followers](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-posts-vs-people.png)
+![Diagram comparing how posts and people are counted: one post tracked by Brand A and Brand B counts as 2 posts, while one author with 100K followers tracked by both brands still counts as 100K followers](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-posts-vs-people.png)
 
-### Posts Monitored by More Than One Company
+### Posts Tracked by More Than One Brand
 
-Let's say Company A and Company B both track the same account. A single post from that account is captured once for Company A and once for Company B. If you view a chart covering both companies, that post is counted twice. This happens by design.
+Let's say Brand A and Brand B both track the same account. A single post from that account is captured once for Brand A and once for Brand B. If you view a chart covering both brands, that post is counted twice. This happens by design.
 
-Why? Because it lets each company customize its own data. Each company might apply its own labels or topics to that exact same post. Keeping those records separate means your custom labels stay intact, and your individual company metrics always add up to your grand totals.
+Why? Because it lets each brand customize its own data. Each brand might apply its own labels or topics to that exact same post. Keeping those records separate means your custom labels stay intact, and your individual brand metrics always add up to your grand totals.
 
-Keep this rule in mind when analyzing overall volume across a dashboard with overlapping companies.
+Keep this rule in mind when analyzing overall volume across a dashboard with overlapping brands.
 
-### Authors, Own Pages and Follower Counts
+### Authors, Your Pages and Follower Counts
 
-While posts are counted per company, authors, own pages and groups are counted only once across your entire dashboard.
+While posts are counted per brand, authors, your pages and groups are counted only once across your entire dashboard.
 
-For example, if an account has 100,000 followers and is tracked by both Company A and Company B, a chart covering both companies will report exactly 100,000 followers, not 200,000. Because this is a single audience, counting it once prevents your chart from reporting inflated reach.
+For example, if an account has 100,000 followers and is tracked by both Brand A and Brand B, a chart covering both brands will report exactly 100,000 followers, not 200,000. Because this is a single audience, counting it once prevents your chart from reporting inflated reach.
 
-As you analyze multi-company dashboards, keep this distinction in mind: your post volumes grow with overlapping coverage, while your author and audience totals always reflect the true number of unique people reached.
+As you analyze multi-brand dashboards, keep this distinction in mind: your post volumes grow with overlapping coverage, while your author and audience totals always reflect the true number of unique people reached.
 
 ### Calculating Engagement
 
@@ -81,49 +78,49 @@ Your engagement metric is a simple sum of four interactions: likes, comments, sh
 
 ### Page and Group Metrics
 
-Your charts automatically sort posts into separate "buckets". Own Page metrics only track posts from own pages, and Group metrics only track posts within groups. These categories never overlap.
+Your charts automatically sort posts into separate "buckets". Page metrics only track posts from your pages, and Group metrics only track posts within groups. These categories never overlap.
 
 Everything else is a standard post. So, if a chart displays 40 total posts, made up of 12 page posts and 5 group posts, the remaining 23 are standard posts.
 
-![Split bar showing 40 total posts divided into 12 own page posts, 5 group posts and 23 standard posts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-post-buckets.png)
+![Split bar showing 40 total posts divided into 12 posts on your pages, 5 group posts and 23 standard posts](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-post-buckets.png)
 
 **Note:** For groups, the "follower" metric represents the group's total member count.
 
-### Managing Company-Specific Labels
+### Managing Brand-Specific Labels
 
-To keep your reporting customizable, labels belong only to the company that applies them. If multiple companies monitor the same post, tagging it in one company's dashboard won't overwrite or affect the others.
+To keep your reporting customizable, labels belong only to the brand that applies them. If several brands track the same post, tagging it in one brand's dashboard won't overwrite or affect the others.
 
-![Diagram showing the same post labeled Complaint in Company A's view and showing No label in Company B's view](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-labels-per-company.png)
+![Diagram showing the same post labeled Complaint in Brand A's view and showing No label in Brand B's view](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-labels-per-company.png)
 
-Because labels are kept separate this way, you can trust your "No Label" category. A post lands there only if your company hasn't labeled it, so you never have to wonder whether another company's actions are affecting your charts.
+Because labels are kept separate this way, you can trust your "No Label" category. A post lands there only if your brand hasn't labeled it, so you never have to wonder whether another brand's actions are affecting your charts.
 
-### Why Chart Totals and Monitoring Screens Differ
+### Why Chart Totals and Listen Differ
 
-You may notice that the post count on your Made For You charts is slightly higher than the count on your Monitoring screens for the same date range. This happens because the two features filter data differently:
+You may notice that the post count on your Made for You charts is slightly higher than the count on your Listen screens for the same date range. This happens because the two features filter data differently:
 
-- **Monitoring screens** only display a post if the author's full account profile has been captured and recorded in the system.
+- **Listen** only shows a post if the author's full account profile has been captured and recorded in the system.
 
-- **Made For You charts** prioritize total volume, counting every relevant post whether or not the author's full profile is on record.
+- **Made for You charts** prioritize total volume, counting every relevant post whether or not the author's full profile is on record.
 
-Both numbers are accurate based on their own criteria. To keep your external reporting consistent, we recommend choosing one tool (either your charts or your monitoring feed) as your single source of truth for post volume.
+Both numbers are accurate based on their own criteria. To keep your external reporting consistent, we recommend choosing one tool (either your charts or the Listen feed) as your single source of truth for post volume.
 
 ---
 
 ## 3. How Google Reviews Are Counted
 
-Google reviews follow the same per-company counting rules as social posts, with one additional rule for how star ratings are converted into sentiment.
+Google reviews follow the same per-brand counting rules as social posts, with one additional rule for how star ratings are converted into sentiment.
 
-### Locations Shared by More Than One Company
+### Locations Shared by More Than One Brand
 
-A physical location can be linked to more than one of your companies. When this happens, a review of that location is counted once for every company it belongs to.
+A physical location can be linked to more than one of your brands. When this happens, a review of that location is counted once for every brand it belongs to.
 
-If a shared branch has 100 reviews and is tracked by both Company A and Company B, a dashboard covering both companies will report 200 reviews. When broken down by company, each one shows 100. Just as with posts, this keeps your company-level numbers consistent with your overall chart totals.
+If a shared branch has 100 reviews and is tracked by both Brand A and Brand B, a dashboard covering both brands will report 200 reviews. When broken down by brand, each one shows 100. Just as with posts, this keeps your brand-level numbers consistent with your overall chart totals.
 
-![Diagram showing one shared branch with 100 reviews linked to Company A and Company B, each showing 100 reviews, for a dashboard total of 200](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-shared-locations.png)
+![Diagram showing one shared branch with 100 reviews linked to Brand A and Brand B, each showing 100 reviews, for a dashboard total of 200](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-shared-locations.png)
 
 ### Selecting Your Locations
 
-Your charts automatically focus on the locations you currently monitor. The location picker follows the same rule, so it never offers a location that your charts would exclude.
+Your charts automatically focus on the locations you follow. The location picker follows the same rule, so it never offers a location that your charts would exclude.
 
 ### How Star Ratings Map to Sentiment
 
@@ -157,7 +154,7 @@ To keep your data exploration efficient, your topic filters have two built-in sa
 
 ## 4. How Product Reviews Are Counted
 
-Product reviews are your most straightforward data source. Because each review belongs to one product, and each product belongs to one company, nothing is ever counted twice. The total on your chart is the exact number of unique reviews you have received.
+Product reviews are your most straightforward data source. Because each review belongs to one product, and each product belongs to one brand, nothing is ever counted twice. The total on your chart is the exact number of unique reviews you have received.
 
 When analyzing product reviews, keep these three rules in mind:
 
@@ -171,13 +168,13 @@ When analyzing product reviews, keep these three rules in mind:
 
 ---
 
-## 5. How Conversations Are Counted
+## 5. How Comments Are Counted
 
-Conversation charts are designed to measure replies. The most powerful tool for controlling these charts is your date range setting, which changes the scope of your data depending on how you anchor it.
+Comments charts are designed to measure replies. The most powerful tool for controlling these charts is your date range setting, which changes the scope of your data depending on how you anchor it.
 
 ### Anchoring Your Date Range: Replies vs. Posts
 
-You can anchor your conversation data to either the date of the reply or the date of the original post:
+You can anchor your comments to either the date of the reply or the date of the original post:
 
 - **Reply-Anchored (Audience Activity):** The date range selects replies that arrived within your chosen timeframe. The original posts are pulled in only to give those replies context. **Use this to answer:** _"What was my audience saying during May?"_
 
@@ -193,9 +190,9 @@ Imagine you publish a post on May 20th, and it keeps getting replies through Jun
 
 - If your chart is **Reply-Anchored** for May, it only counts the replies written in May and leaves the June replies out. When you group this chart by date, the data is organized by the month each reply was written.
 
-### Post Metrics in Conversation Charts
+### Post Metrics in Comments Charts
 
-In conversation charts, parent post data never skews your results. Even if a post has 40 replies, the post's likes, views and total engagement are counted exactly once.
+In Comments charts, parent post data never skews your results. Even if a post has 40 replies, the post's likes, views and total engagement are counted exactly once.
 
 ![Diagram showing one post with 500 likes and 40 replies, where the post's likes are counted once as 500 rather than multiplied by the replies](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-post-metrics-once.png)
 
@@ -318,7 +315,7 @@ The "Other" bar doesn't just hide data; it keeps your analytics accurate.
 
 ## 9. Drilling Down into Your Chart Data
 
-For social post charts, you can click any bar to open a detailed list of the posts behind it. (This will expand to Google reviews, product reviews and conversations in the future.)
+For social post charts, you can click any bar to open a detailed list of the posts behind it. (This will expand to Google reviews, product reviews and comments in the future.)
 
 ### What You See Is Exactly What Was Counted
 
@@ -354,11 +351,11 @@ Your word clouds automatically filter out the noise so you can quickly spot the 
 
 - **Language Focus:** Clouds support English and Arabic text. Other scripts (such as Cyrillic, Chinese or accented French) are excluded, which keeps your bilingual data clean.
 
-- **Contextual Noise Reduction:** For social posts and conversations, your monitored account names and topics are excluded so they don't crowd out your audience's own keywords.
+- **Contextual Noise Reduction:** For social posts and comments, the names of the accounts you follow and topics are excluded so they don't crowd out your audience's own keywords.
 
   **Note:** For reviews, topic words are intentionally kept, as they represent the core findings of the feedback.
 
-- **Audience Voice:** Conversation clouds are built only from replies, so you see what your audience is saying rather than what your account published.
+- **Audience Voice:** Comments clouds are built only from replies, so you see what your audience is saying rather than what your account published.
 
 ---
 
@@ -394,9 +391,9 @@ Before building a chart with filters, keep these key behaviors in mind:
 
 ## 13. Duplicating a Dashboard
 
-When you duplicate a dashboard, the system saves you time while preventing broken charts. It copies your layout, date settings and all universal filters, and clears any filters that are tied to a specific company.
+When you duplicate a dashboard, the system saves you time while preventing broken charts. It copies your layout, date settings and all universal filters, and clears any filters that are tied to a specific brand.
 
-![Two-column checklist: charts and layout, dates, platform, language and sentiment filters, demographics and reply sentiment copy over automatically, while company, label, topic, reply topic and product filters need to be re-selected](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-duplicate-dashboard.png)
+![Two-column checklist: charts and layout, dates, platform, language and sentiment filters, demographics and reply sentiment copy over automatically, while brand, label, topic, reply topic and product filters need to be re-selected](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/made-for-you/how-numbers-created/how-numbers-created-duplicate-dashboard.png)
 
 ### What Copies Over Automatically
 
@@ -404,6 +401,6 @@ Your charts, layout, dates and all standard filters (like platform, language, se
 
 ### What Needs to Be Re-Selected
 
-Filters that rely on company-specific data are automatically dropped. This includes company, label, topic, reply topic and product.
+Filters that rely on brand-specific data are automatically dropped. This includes brand, label, topic, reply topic and product.
 
-If the system carried a custom topic over to a new company, your chart would break and show zero data. Dropping these filters during duplication protects your data and lets you pick the right labels and topics for your new dashboard.
+If the system carried a custom topic over to a new brand, your chart would break and show zero data. Dropping these filters during duplication protects your data and lets you pick the right labels and topics for your new dashboard.

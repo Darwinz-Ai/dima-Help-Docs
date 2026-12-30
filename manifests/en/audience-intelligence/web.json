@@ -7,11 +7,18 @@
       "label": "Getting Started",
       "items": [
         {
-          "label": "How To Use The Guides Library",
+          "label": "Finding your way around dima",
           "slug": "",
           "path": "en/audience-intelligence/web/index.md",
-          "description": "Get the most out of dima's Guides Library with tips on searching, navigating, and quickly finding exactly what you need.",
+          "description": "What each part of dima does and where to find it",
           "order": 1
+        },
+        {
+          "label": "Where things moved in the new dima",
+          "slug": "whats-changed",
+          "path": "en/audience-intelligence/web/whats-changed.md",
+          "description": "Old names and screens, and where each one is now",
+          "order": 2
         }
       ]
     },
@@ -19,139 +26,318 @@
       "label": "Home",
       "items": [
         {
-          "label": "Adding a Tracker",
+          "label": "The Home screen",
+          "slug": "home/home-page",
+          "path": "en/audience-intelligence/web/home/home-page.md",
+          "description": "What's new today, what to do next, and your Workspace, all on one page",
+          "order": 1
+        },
+        {
+          "label": "Adding a tracker",
           "slug": "home/add-tracker",
           "path": "en/audience-intelligence/web/home/add-tracker.md",
-          "description": "Learn how to set up a tracker in dima to start following a brand, topic or industry on social media.",
-          "order": 1
+          "description": "Start following a new brand, competitor, topic or market",
+          "order": 2
         },
         {
-          "label": "Switching Brands",
+          "label": "Switching brands",
           "slug": "home/switching-brands",
           "path": "en/audience-intelligence/web/home/switching-brands.md",
-          "description": "Learn how to quickly switch your active workspace to view data and reports for a different company.",
-          "order": 999
+          "description": "Move between the brands you follow without leaving the screen",
+          "order": 3
+        },
+        {
+          "label": "Notifications",
+          "slug": "home/notifications",
+          "path": "en/audience-intelligence/web/home/notifications.md",
+          "description": "What the bell tells you about, and how to choose",
+          "order": 4
+        },
+        {
+          "label": "Your first day in dima",
+          "slug": "home/new-accounts",
+          "path": "en/audience-intelligence/web/home/new-accounts.md",
+          "description": "Why some modules open later, and what to do meanwhile",
+          "order": 5
         }
       ]
     },
     {
-      "label": "Common",
+      "label": "Workspace",
       "items": [
         {
-          "label": "Analytics Dashboards",
-          "slug": "common/analytics",
-          "path": "en/audience-intelligence/web/common/analytics.md",
-          "description": "Understand the charts and metrics available in the Analytics tab across different modules to track performance, sentiment, and distribution.",
-          "order": 999
+          "label": "The Workspace",
+          "slug": "workspace/overview",
+          "path": "en/audience-intelligence/web/workspace/overview.md",
+          "description": "Your team's tasks, reports, dashboards and saved work in one place",
+          "order": 1
         },
         {
-          "label": "Using The Date Filter",
+          "label": "Tasks",
+          "slug": "workspace/tasks",
+          "path": "en/audience-intelligence/web/workspace/tasks.md",
+          "description": "Give work to a teammate, follow it, and finish it",
+          "order": 2
+        },
+        {
+          "label": "Saved work and history",
+          "slug": "workspace/saved-and-history",
+          "path": "en/audience-intelligence/web/workspace/saved-and-history.md",
+          "description": "Keep something for later, and bring back what was deleted",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "label": "Ask dima",
+      "items": [
+        {
+          "label": "Asking dima",
+          "slug": "ask-dima/asking-questions",
+          "path": "en/audience-intelligence/web/ask-dima/asking-questions.md",
+          "description": "Ask about your data, or how to do something, in your own words",
+          "order": 1
+        },
+        {
+          "label": "Building and exporting a report",
+          "slug": "ask-dima/building-reports",
+          "path": "en/audience-intelligence/web/ask-dima/building-reports.md",
+          "description": "Get a presentation, PDF, Word or Excel file from your data",
+          "order": 2
+        },
+        {
+          "label": "Emailing a report on a schedule",
+          "slug": "ask-dima/scheduling-reports",
+          "path": "en/audience-intelligence/web/ask-dima/scheduling-reports.md",
+          "description": "Send a report every day, week or month, and pause or change it",
+          "order": 3
+        },
+        {
+          "label": "Using dima in Claude, ChatGPT or Gemini",
+          "slug": "ask-dima/connect-your-ai",
+          "path": "en/audience-intelligence/web/ask-dima/connect-your-ai.md",
+          "description": "Ask about your dima data from the AI assistant you already use",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "label": "In every module",
+      "items": [
+        {
+          "label": "Picking the dates",
           "slug": "common/date-filter",
           "path": "en/audience-intelligence/web/common/date-filter.md",
-          "description": "Learn how to filter your analytics and dashboard data by specific date ranges across various modules.",
-          "order": 999
+          "description": "Change the period a screen shows, as far back as your data goes",
+          "order": 1
         },
         {
-          "label": "Using Filters",
+          "label": "Filtering and searching",
           "slug": "common/filters",
           "path": "en/audience-intelligence/web/common/filters.md",
-          "description": "Learn how to filter your social and media data by sentiment, demographics, topics, and platforms.",
-          "order": 999
+          "description": "Narrow a screen down by sentiment, platform, topic, label or words",
+          "order": 2
         },
         {
-          "label": "Monitor",
-          "slug": "common/monitor",
-          "path": "en/audience-intelligence/web/common/monitor.md",
-          "description": "Learn how to read the Monitor page of Audience Intelligence, Groups and Own Pages: the bar at the top, the totals, key themes and the post feed.",
-          "order": 999,
-          "children": [
-            {
-              "label": "Pinning Posts",
-              "slug": "common/monitor/pinning-posts",
-              "path": "en/audience-intelligence/web/common/monitor/pinning-posts.md",
-              "description": "Learn how to pin specific posts in your monitoring feed for easy tracking and crisis management.",
-              "order": 10
-            },
-            {
-              "label": "Bulk Actions",
-              "slug": "common/monitor/bulk-actions",
-              "path": "en/audience-intelligence/web/common/monitor/bulk-actions.md",
-              "description": "Learn how to perform collective actions on multiple posts, such as updating sentiment, changing topics, or assigning labels simultaneously.",
-              "order": 999
-            },
-            {
-              "label": "Deleting Posts & Recalibrating Relevancy",
-              "slug": "common/monitor/deleting-posts-and-recalibrate-relevancy",
-              "path": "en/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy.md",
-              "description": "Learn how to remove irrelevant posts from your feed and train dima to improve future monitoring accuracy.",
-              "order": 999
-            },
-            {
-              "label": "Generating & Downloading Reports",
-              "slug": "common/monitor/download-report",
-              "path": "en/audience-intelligence/web/common/monitor/download-report.md",
-              "description": "Learn how to collect specific posts from your monitoring feed and export them into professional reports in various formats.",
-              "order": 999
-            },
-            {
-              "label": "Sorting Posts",
-              "slug": "common/monitor/sorting-posts",
-              "path": "en/audience-intelligence/web/common/monitor/sorting-posts.md",
-              "description": "Learn how to sort your monitoring feed by date or engagement, and combine several sorts in order of priority.",
-              "order": 999
-            }
-          ]
+          "label": "Changing, starring or removing posts",
+          "slug": "common/changing-posts",
+          "path": "en/audience-intelligence/web/common/changing-posts.md",
+          "description": "Correct a post's sentiment, star it, or remove many at once",
+          "order": 3
+        },
+        {
+          "label": "Acting on what you find",
+          "slug": "common/act-on-this",
+          "path": "en/audience-intelligence/web/common/act-on-this.md",
+          "description": "Turn posts into a report, a task or something saved for later",
+          "order": 4
+        },
+        {
+          "label": "Adding a page, group, location or influencer",
+          "slug": "common/data-sources",
+          "path": "en/audience-intelligence/web/common/data-sources.md",
+          "description": "Choose what dima reads for a brand, from one place",
+          "order": 5
+        },
+        {
+          "label": "Campaign Booster and Market Research",
+          "slug": "common/coming-soon",
+          "path": "en/audience-intelligence/web/common/coming-soon.md",
+          "description": "Two modules on their way, and what to use until then",
+          "order": 6
         }
       ]
     },
     {
-      "label": "Made For You",
+      "label": "Social Listening",
       "items": [
         {
-          "label": "Creating Dashboards",
-          "slug": "made-for-you/creating-dashboards",
-          "path": "en/audience-intelligence/web/made-for-you/creating-dashboards.md",
-          "description": "Learn how to build, edit, customize, filter, share, and manage custom dashboards in the Made For You module.",
+          "label": "Social Listening: Overview",
+          "slug": "social-listening/overview",
+          "path": "en/audience-intelligence/web/social-listening/overview.md",
+          "description": "What people said about you lately, on one screen",
           "order": 1
         },
         {
-          "label": "How The Numbers Are Counted",
-          "slug": "made-for-you/how-numbers-created",
-          "path": "en/audience-intelligence/web/made-for-you/how-numbers-created.md",
-          "description": "Understand exactly how Made For You charts calculate their numbers: what each total includes, what it leaves out, and why two charts can show different results.",
-          "order": 1
-        },
-        {
-          "label": "Creating Charts",
-          "slug": "made-for-you/creating-charts",
-          "path": "en/audience-intelligence/web/made-for-you/creating-charts.md",
-          "description": "Learn how to build and customize charts to visualize data within your dashboards.",
+          "label": "Social Listening: Listen",
+          "slug": "social-listening/listen",
+          "path": "en/audience-intelligence/web/social-listening/listen.md",
+          "description": "Read every post about you, from social media, groups and your pages",
           "order": 2
+        },
+        {
+          "label": "Instructions for dima",
+          "slug": "social-listening/instructions-for-dima",
+          "path": "en/audience-intelligence/web/social-listening/instructions-for-dima.md",
+          "description": "Tell dima what counts, what to ignore and what's missing",
+          "order": 3
+        },
+        {
+          "label": "Social Listening: Understand",
+          "slug": "social-listening/understand",
+          "path": "en/audience-intelligence/web/social-listening/understand.md",
+          "description": "Ready-made dashboards on how people feel, and why",
+          "order": 4
+        },
+        {
+          "label": "Social Listening: Act",
+          "slug": "social-listening/act",
+          "path": "en/audience-intelligence/web/social-listening/act.md",
+          "description": "Start a report, a task or a workflow, and follow what's on the go",
+          "order": 5
+        },
+        {
+          "label": "Head to head with a competitor",
+          "slug": "social-listening/head-to-head",
+          "path": "en/audience-intelligence/web/social-listening/head-to-head.md",
+          "description": "See what people compare you on, and who comes out ahead",
+          "order": 6
+        },
+        {
+          "label": "People ready to buy",
+          "slug": "social-listening/people-ready-to-buy",
+          "path": "en/audience-intelligence/web/social-listening/people-ready-to-buy.md",
+          "description": "Find who asked about buying this week and hand them to sales",
+          "order": 7
         }
       ]
     },
     {
-      "label": "Trend Analysis",
+      "label": "Customer Excellence",
       "items": [
         {
-          "label": "Trend Stories",
-          "slug": "trend-analysis/story",
-          "path": "en/audience-intelligence/web/trend-analysis/story.md",
-          "description": "Learn what Trend Analysis is and how to catch up on today's most interesting trends with the Story tab.",
+          "label": "Customer Excellence: Overview",
+          "slug": "customer-excellence/overview",
+          "path": "en/audience-intelligence/web/customer-excellence/overview.md",
+          "description": "How customers feel, and who's still waiting for an answer",
           "order": 1
         },
         {
-          "label": "Exploring Trends",
-          "slug": "trend-analysis/explore",
-          "path": "en/audience-intelligence/web/trend-analysis/explore.md",
-          "description": "Learn how to browse every trend from the last 24 hours, read what each trend card means, and dig into a trend's details.",
+          "label": "Customer Excellence: Listen",
+          "slug": "customer-excellence/listen",
+          "path": "en/audience-intelligence/web/customer-excellence/listen.md",
+          "description": "Every review, comment and message from customers in one list",
           "order": 2
         },
         {
-          "label": "Filtering and Sorting Trends",
-          "slug": "trend-analysis/filters",
-          "path": "en/audience-intelligence/web/trend-analysis/filters.md",
-          "description": "Learn how to search, filter and sort the trends on the Explore tab, and how to switch between countries.",
+          "label": "Choosing who handles a customer",
+          "slug": "customer-excellence/handling-customers",
+          "path": "en/audience-intelligence/web/customer-excellence/handling-customers.md",
+          "description": "One person per customer, from the first message to resolved",
+          "order": 3
+        },
+        {
+          "label": "Replying to customers",
+          "slug": "customer-excellence/replying",
+          "path": "en/audience-intelligence/web/customer-excellence/replying.md",
+          "description": "Start from dima's draft, make it yours, post it, then resolve it",
+          "order": 4
+        },
+        {
+          "label": "Customer Excellence: Understand",
+          "slug": "customer-excellence/understand",
+          "path": "en/audience-intelligence/web/customer-excellence/understand.md",
+          "description": "What customers complain about most, where, and who's on it",
+          "order": 5
+        },
+        {
+          "label": "Customer Excellence: Act",
+          "slug": "customer-excellence/act",
+          "path": "en/audience-intelligence/web/customer-excellence/act.md",
+          "description": "Start with what dima suggests, and follow what's on the go",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "label": "Influencer Marketing",
+      "items": [
+        {
+          "label": "Influencer Marketing: Overview",
+          "slug": "influencer-marketing/overview",
+          "path": "en/audience-intelligence/web/influencer-marketing/overview.md",
+          "description": "What the creators you follow brought you lately",
+          "order": 1
+        },
+        {
+          "label": "Finding and matching influencers",
+          "slug": "influencer-marketing/discover",
+          "path": "en/audience-intelligence/web/influencer-marketing/discover.md",
+          "description": "See who fits your brand, check the details, and match them",
+          "order": 2
+        },
+        {
+          "label": "Adding influencers",
+          "slug": "influencer-marketing/adding-influencers",
+          "path": "en/audience-intelligence/web/influencer-marketing/adding-influencers.md",
+          "description": "Add one person by profile link, or up to 100 from a list",
+          "order": 3
+        },
+        {
+          "label": "Influencer Marketing: Listen",
+          "slug": "influencer-marketing/listen",
+          "path": "en/audience-intelligence/web/influencer-marketing/listen.md",
+          "description": "Every post and story your influencers share about you",
+          "order": 4
+        },
+        {
+          "label": "Influencer Marketing: Understand",
+          "slug": "influencer-marketing/understand",
+          "path": "en/audience-intelligence/web/influencer-marketing/understand.md",
+          "description": "What each creator brought you, side by side",
+          "order": 5
+        },
+        {
+          "label": "Renew or drop",
+          "slug": "influencer-marketing/renew-or-drop",
+          "path": "en/audience-intelligence/web/influencer-marketing/renew-or-drop.md",
+          "description": "See whether each influencer is worth another campaign, and why",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "label": "Trend Discovery",
+      "items": [
+        {
+          "label": "Trend Discovery: Overview",
+          "slug": "trend-discovery/overview",
+          "path": "en/audience-intelligence/web/trend-discovery/overview.md",
+          "description": "What your market and your country are talking about today",
+          "order": 1
+        },
+        {
+          "label": "Exploring market and country trends",
+          "slug": "trend-discovery/explore",
+          "path": "en/audience-intelligence/web/trend-discovery/explore.md",
+          "description": "See every trend, what it's about and where it's going",
+          "order": 2
+        },
+        {
+          "label": "Turning a trend into a post, an ad or a brief",
+          "slug": "trend-discovery/acting-on-a-trend",
+          "path": "en/audience-intelligence/web/trend-discovery/acting-on-a-trend.md",
+          "description": "Get a first draft from dima, make it yours, then share it",
           "order": 3
         }
       ]
@@ -160,159 +346,84 @@
       "label": "AI Visibility",
       "items": [
         {
-          "label": "AI Visibility Overview",
+          "label": "Setting up AI Visibility",
+          "slug": "ai-visibility/setting-up",
+          "path": "en/audience-intelligence/web/ai-visibility/setting-up.md",
+          "description": "Three short steps to start asking ChatGPT and Gemini about you",
+          "order": 1
+        },
+        {
+          "label": "AI Visibility: Overview",
           "slug": "ai-visibility/overview",
           "path": "en/audience-intelligence/web/ai-visibility/overview.md",
-          "description": "Learn how often AI engines like ChatGPT and Gemini mention your brand, how you compare with your competitors, and what to do to show up more often.",
-          "order": 1
-        },
-        {
-          "label": "AI Perception",
-          "slug": "ai-visibility/ai-perception",
-          "path": "en/audience-intelligence/web/ai-visibility/ai-perception.md",
-          "description": "Learn how AI engines describe your brand: the sentiment of their answers, the part you play in them, what they associate you with, and the sources they cite.",
+          "description": "How often AI names you, and where a competitor beats you",
           "order": 2
         },
         {
-          "label": "AI Visibility Trends",
-          "slug": "ai-visibility/trends",
-          "path": "en/audience-intelligence/web/ai-visibility/trends.md",
-          "description": "Learn how to follow your AI visibility month by month, compare it with your competitors, and spot the months that need a closer look.",
+          "label": "AI Visibility: Listen",
+          "slug": "ai-visibility/listen",
+          "path": "en/audience-intelligence/web/ai-visibility/listen.md",
+          "description": "Read what AI answers about you, word for word",
           "order": 3
         },
         {
-          "label": "Filtering AI Visibility",
-          "slug": "ai-visibility/filters",
-          "path": "en/audience-intelligence/web/ai-visibility/filters.md",
-          "description": "Learn how to narrow down which AI answers are counted, by prompt language, prompt type, prompt topic and persona.",
-          "order": 4
-        }
-      ]
-    },
-    {
-      "label": "Influencers",
-      "items": [
-        {
-          "label": "Influencers Overview",
-          "slug": "influencers/overview",
-          "path": "en/audience-intelligence/web/influencers/overview.md",
-          "description": "See your influencers' week at a glance: their stories, what audiences are saying, the top posts, your brand champions and who's gaining momentum.",
-          "order": 0.5
-        },
-        {
-          "label": "Discovering Influencers",
-          "slug": "influencers/influencers-pool",
-          "path": "en/audience-intelligence/web/influencers/influencers-pool.md",
-          "description": "Learn how to find influencers in your pool, check their performance, brand fit and risk, and match them to your brand from the Discover tab.",
-          "order": 1
-        },
-        {
-          "label": "Matched Influencers",
-          "slug": "influencers/matched-influencers",
-          "path": "en/audience-intelligence/web/influencers/matched-influencers.md",
-          "description": "Learn how to review the influencers matched to your brand, add an influencer by their profile link, and follow their posts and stories about your brand.",
-          "order": 2
-        },
-        {
-          "label": "Filtering Influencers",
-          "slug": "influencers/filters",
-          "path": "en/audience-intelligence/web/influencers/filters.md",
-          "description": "Learn how to filter influencers in Discover by size, category, region and platform, and narrow their content in Monitor and Analytics.",
-          "order": 3
-        },
-        {
-          "label": "Monitoring Influencer Content",
-          "slug": "influencers/monitor",
-          "path": "en/audience-intelligence/web/influencers/monitor.md",
-          "description": "Learn how to read your matched influencers' posts and stories about your brand in Monitor, with the AI's summary and the details of each post.",
-          "order": 3.5
-        },
-        {
-          "label": "Reply Analytics",
-          "slug": "influencers/comment-analytics",
-          "path": "en/audience-intelligence/web/influencers/comment-analytics.md",
-          "description": "Learn how to see how people react to your matched influencers' posts about your brand, from the sentiment and emotions in their replies to the ones worth answering.",
+          "label": "AI Visibility: Understand",
+          "slug": "ai-visibility/understand",
+          "path": "en/audience-intelligence/web/ai-visibility/understand.md",
+          "description": "Which topics you win or lose in AI answers, and why",
           "order": 4
         },
         {
-          "label": "Influencer Stories",
-          "slug": "influencers/story-monitor",
-          "path": "en/audience-intelligence/web/influencers/story-monitor.md",
-          "description": "Learn how to find and watch your matched influencers' stories about your brand in Monitor, read their details, and see how many people they reached.",
+          "label": "AI Visibility: Act",
+          "slug": "ai-visibility/act",
+          "path": "en/audience-intelligence/web/ai-visibility/act.md",
+          "description": "What to publish so AI mentions you more",
           "order": 5
-        },
-        {
-          "label": "Influencer Impact Analytics",
-          "slug": "influencers/impact-analysis",
-          "path": "en/audience-intelligence/web/influencers/impact-analysis.md",
-          "description": "Learn how to measure your matched influencers' posts and stories, compare them side by side, and see which platforms and influencer sizes bring the most content.",
-          "order": 19
         }
       ]
     },
     {
-      "label": "Locations",
+      "label": "Made for You",
       "items": [
         {
-          "label": "Locations Overview",
-          "slug": "locations/overview",
-          "path": "en/audience-intelligence/web/locations/overview.md",
-          "description": "See how your branches are doing at a glance: the lowest and top rated, the latest reviews, what people talk about and where every branch is.",
-          "order": 13
-        },
-        {
-          "label": "Monitoring Locations",
-          "slug": "locations/monitoring",
-          "path": "en/audience-intelligence/web/locations/monitoring.md",
-          "description": "Learn how to read, search and filter the Google Reviews of every branch in Monitor.",
-          "order": 14
-        },
-        {
-          "label": "Locations Analytics",
-          "slug": "locations/analytics",
-          "path": "en/audience-intelligence/web/locations/analytics.md",
-          "description": "Learn how to compare your branches' Google Reviews: ratings, negative reviews, top complaints and how each branch changed.",
-          "order": 15
-        }
-      ]
-    },
-    {
-      "label": "E Commerce Reviews",
-      "items": [
-        {
-          "label": "Products Overview",
-          "slug": "e-commerce-reviews/overview",
-          "path": "en/audience-intelligence/web/e-commerce-reviews/overview.md",
-          "description": "See how your products are doing at a glance: the lowest and top rated, every listing, the latest reviews and what buyers talk about.",
-          "order": 0.5
-        },
-        {
-          "label": "Monitoring Product Reviews",
-          "slug": "e-commerce-reviews/reviews",
-          "path": "en/audience-intelligence/web/e-commerce-reviews/reviews.md",
-          "description": "Learn how to read the reviews of your products from every marketplace in Monitor, one product or all of them together.",
+          "label": "Creating dashboards",
+          "slug": "made-for-you/creating-dashboards",
+          "path": "en/audience-intelligence/web/made-for-you/creating-dashboards.md",
+          "description": "Start from a template or from scratch, and keep it up to date",
           "order": 1
         },
         {
-          "label": "Products Analytics",
-          "slug": "e-commerce-reviews/analytics",
-          "path": "en/audience-intelligence/web/e-commerce-reviews/analytics.md",
-          "description": "Learn how to read your products' reviews as numbers and charts: ratings, negative reviews, top complaints, marketplaces and your most-reviewed products.",
+          "label": "Creating charts",
+          "slug": "made-for-you/creating-charts",
+          "path": "en/audience-intelligence/web/made-for-you/creating-charts.md",
+          "description": "Choose what to show and how, and add it to your dashboard",
           "order": 2
         },
         {
-          "label": "Product Reviews AI Insights",
-          "slug": "e-commerce-reviews/insights",
-          "path": "en/audience-intelligence/web/e-commerce-reviews/insights.md",
-          "description": "Learn how dima's AI reads your product reviews for you: which products to look at first, what changed in the period and what buyers complain about.",
+          "label": "Sharing a dashboard",
+          "slug": "made-for-you/sharing-dashboards",
+          "path": "en/audience-intelligence/web/made-for-you/sharing-dashboards.md",
+          "description": "Send it as a link or a picture, or give someone their own access",
           "order": 3
         },
         {
-          "label": "Using Filters",
-          "slug": "e-commerce-reviews/filters",
-          "path": "en/audience-intelligence/web/e-commerce-reviews/filters.md",
-          "description": "Learn how to narrow your product reviews by text, dates, stars, content, marketplace and product.",
+          "label": "How the numbers are counted",
+          "slug": "made-for-you/how-numbers-created",
+          "path": "en/audience-intelligence/web/made-for-you/how-numbers-created.md",
+          "description": "What each total includes, and why two charts can differ",
           "order": 4
+        }
+      ]
+    },
+    {
+      "label": "Academy",
+      "items": [
+        {
+          "label": "Academy: missions and certificates",
+          "slug": "academy/missions-and-certificates",
+          "path": "en/audience-intelligence/web/academy/missions-and-certificates.md",
+          "description": "Learn dima by doing, and earn badges and certificates",
+          "order": 1
         }
       ]
     },
@@ -320,60 +431,74 @@
       "label": "Manage",
       "items": [
         {
-          "label": "Own Pages",
+          "label": "Adding your pages",
           "slug": "manage/own-pages",
           "path": "en/audience-intelligence/web/manage/own-pages.md",
-          "description": "Learn how to add, edit, and delete your company's official social media pages for dedicated tracking and analysis.",
+          "description": "Follow your official pages and website, and what people reply",
           "order": 1
         },
         {
-          "label": "Locations",
-          "slug": "manage/locations",
-          "path": "en/audience-intelligence/web/manage/locations.md",
-          "description": "Learn how to add, edit, and delete physical company locations to track Google Reviews.",
+          "label": "Adding Facebook groups",
+          "slug": "manage/groups",
+          "path": "en/audience-intelligence/web/manage/groups.md",
+          "description": "Read what people say about you inside groups",
           "order": 2
         },
         {
-          "label": "Contacts",
-          "slug": "manage/contacts",
-          "path": "en/audience-intelligence/web/manage/contacts.md",
-          "description": "Learn how to add, edit, and delete contacts to receive important reports and notifications.",
+          "label": "Adding locations",
+          "slug": "manage/locations",
+          "path": "en/audience-intelligence/web/manage/locations.md",
+          "description": "Follow the Google reviews of each of your branches",
           "order": 3
         },
         {
-          "label": "Groups",
-          "slug": "manage/groups",
-          "path": "en/audience-intelligence/web/manage/groups.md",
-          "description": "Learn how to add, edit, and delete Facebook Groups to monitor community discussions and trends.",
+          "label": "Adding many at once",
+          "slug": "manage/add-many",
+          "path": "en/audience-intelligence/web/manage/add-many.md",
+          "description": "Paste a list or use Excel to add up to 100 at a time",
           "order": 4
         },
         {
-          "label": "Labels",
-          "slug": "manage/labels",
-          "path": "en/audience-intelligence/web/manage/labels.md",
-          "description": "Learn how to create, edit, and delete labels to tag and organize your data,  making it easier to filter mentions and track specific campaigns.",
-          "order": 4
+          "label": "Adding competitors",
+          "slug": "manage/competitors",
+          "path": "en/audience-intelligence/web/manage/competitors.md",
+          "description": "Choose who dima compares your brand with",
+          "order": 5
         },
         {
           "label": "Topics",
           "slug": "manage/topics",
           "path": "en/audience-intelligence/web/manage/topics.md",
-          "description": "Learn how to add, edit, and delete custom topics to categorize incoming posts for your brand.",
-          "order": 5
+          "description": "Group posts by subject, such as delivery or prices",
+          "order": 6
         },
         {
-          "label": "Restoring Posts",
-          "slug": "manage/restoring-deleted-posts",
-          "path": "en/audience-intelligence/web/manage/restoring-deleted-posts.md",
-          "description": "Learn how to recover previously deleted posts and bring them back into your monitoring feeds.",
+          "label": "Labels",
+          "slug": "manage/labels",
+          "path": "en/audience-intelligence/web/manage/labels.md",
+          "description": "Tag posts your own way, by hand or automatically",
           "order": 7
         },
         {
-          "label": "Users",
+          "label": "Contacts for alerts",
+          "slug": "manage/contacts",
+          "path": "en/audience-intelligence/web/manage/contacts.md",
+          "description": "Choose who gets dima's alerts by email and phone",
+          "order": 8
+        },
+        {
+          "label": "Adding teammates",
           "slug": "manage/user",
           "path": "en/audience-intelligence/web/manage/user.md",
-          "description": "Learn how to add, edit, and delete users to manage workspace access and permissions.",
-          "order": 7
+          "description": "Give someone their own sign-in, and choose what they can see",
+          "order": 9
+        },
+        {
+          "label": "Restoring deleted posts",
+          "slug": "manage/restoring-deleted-posts",
+          "path": "en/audience-intelligence/web/manage/restoring-deleted-posts.md",
+          "description": "Bring back posts you deleted",
+          "order": 10
         }
       ]
     }

@@ -1,112 +1,71 @@
 ---
-label: Using Filters
-description: >-
-  Learn how to filter your social and media data by sentiment, demographics,
-  topics, and platforms.
-readingTime: 3
+label: Filtering and searching
+description: 'Narrow a screen down by sentiment, platform, topic, label or words'
+order: 2
+readingTime: 2
 ---
 
-# Filtering Data
+# Filtering and searching
 
-In **Audience Intelligence**, **Groups** and **Own Pages**, you can narrow the posts down by sentiment, emotion, topic, platform, language and more, and search them for words, users or labels. Filters work the same way in all three modules, except for the **Platform & Post Type** tab, which section 4 covers. The pictures come from Audience Intelligence.
-
-Your filters apply to both **Monitor** and **Analytics**.
+Filters show you only what you want to see. They work in **Listen** and **Understand**, and what you act on follows them too.
 
 ---
 
-## 1. The Filter Buttons
+## 1. Filters in Social Listening
 
-![The bar at the top of Monitor with the Filter button and the button beside it highlighted](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-buttons.png)
+![The filters in Social Listening, with tabs for sentiment and emotion, topics, platform and post type, and demographic](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-social-listening.png)
 
-At the top right of the page:
+Press **Filters**, choose what you want in each tab, then press **Apply**:
 
-- **Filter** opens the filters in a window. Once filters are applied, it shows how many.
-- **The button beside it** shows all the filters on the page instead (see section 6).
+- **Sentiment & Emotion:** positive, neutral or negative, and the feeling behind it.
+- **Topics:** your topics and labels. Labels can be "any of these" or "all of these".
+- **Platform & Post Type:** the social platform, and organic posts, groups or your pages.
+- **Demographic:** region, language and gender.
 
----
-
-## 2. Sentiment & Emotion
-
-![The Filters window on the Sentiment & Emotion tab, with the Positive, Neutral and Negative sentiments and eight emotions, and Reset and Apply buttons](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-sentiment-emotion.png)
-
-Click **Filter**. The window has four tabs on the side. On **Sentiment & Emotion**, click one or more cards to keep only those posts:
-
-- **Sentiment:** **Positive**, **Neutral** or **Negative**.
-- **Emotion:** **Joy**, **Trust**, **Fear**, **Surprise**, **Sadness**, **Disgust**, **Anger** or **Anticipation**.
-
-Click a card again to unselect it.
+For a quick look, press **Organic**, **Groups** or **Your pages** above the list. The button beside Filters keeps them open on the page.
 
 ---
 
-## 3. Topics
+## 2. Filters in Customer Excellence
 
-![The Topics tab with a Select topics menu](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-topics.png)
+![The filters in Customer Excellence, with a tab for all sources and one for each source](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-customer-excellence.png)
 
-On **Topics**, pick one or more of your company's topics from the menu.
+**All sources** has sentiment, every platform (Google, Amazon, Noon, Nahdi, Jarir and eXtra included), days of the week and **Stars**. Only reviews have stars, so picking any leaves out posts and comments.
 
-> **Note:** Labels have moved to **Advanced Search** (see section 7).
-
----
-
-## 4. Platform & Post Type
-
-![The Platform & Post Type tab in Audience Intelligence: eight platforms, then Type with Organic Mentions, Public Groups, Private Groups and Own Page, then Groups](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-platform-type.png)
-
-On **Platform & Post Type**, click the platforms to keep, such as **X**, **Facebook**, **Instagram** or **TikTok**.
-
-In **Audience Intelligence**, **Type** sets which kind of posts you see: **Organic Mentions**, **Public Groups**, **Private Groups** and **Own Page**. When a group type is on, a **Groups** menu lets you pick groups; when **Own Page** is on, an **Own Pages** menu lets you pick your pages.
-
-### In Groups
-
-![The Platform & Post Type tab in Groups: the platforms, then Type with only Public Groups and Private Groups, then a Groups menu](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-groups-platform.png)
-
-In **Groups**, **Type** only has **Public Groups** and **Private Groups**, and the **Groups** menu lets you pick the groups to show.
-
-### In Own Pages
-
-![The Platform & Post Type tab in Own Pages: the platforms, then an Own Pages menu instead of Type](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-own-pages-platform.png)
-
-In **Own Pages**, there's no **Type**. Instead, the **Own Pages** menu lets you pick the pages to show.
+Each source has its own tab too: **Locations**, **Products**, **Organic**, **Groups** and **Your pages**. Filtering one leaves the others as they are.
 
 ---
 
-## 5. Demographic
+## 3. Searching for Words
 
-![The Demographic tab with Language and Region menus and Male and Female cards](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-demographic.png)
+![Advanced Search, with boxes for words to include, words that must be there and words to leave out](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/advanced-search.png)
 
-On **Demographic**, pick one or more **Language** and **Region** values, and the **Gender**: **Male** or **Female**.
-
-### Applying Filters
-
-When you're done, click **Apply** at the bottom of the window. You can set filters on several tabs before applying. Click **Reset** to clear them all.
-
----
-
-## 6. Filters on the Page
-
-![All the filters shown on the page above the totals, highlighted: sentiment and emotion, topic, platform and type, language, region and gender, with Reset and Apply](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-inline.png)
-
-Click the button next to **Filter** to see every filter at once, laid out on the page instead of in a window. Pick what you want and click **Apply**. Click the same button again to go back to the **Filter** window.
+1. Press the search box, or **Advanced Search**.
+2. Type a word and press Enter to add it:
+   - **Search Terms:** posts with any of these.
+   - **AND Terms:** posts that must have these too.
+   - **NOT Terms:** posts to leave out.
+3. You can also search by username, or by label.
+4. Press **Search**.
 
 ---
 
-## 7. Advanced Search
+## 4. Sorting
 
-![The Advanced Search window on the Keywords tab: Search Terms, AND Terms and NOT Terms for posts, and Username for users, with Clear all and Search](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-advanced-search.png)
+Press **Sort** above the list to order it by date, likes, comments, shares or views. You can add more than one, in order. Press **Apply Sort** when you're done.
 
-Click **Advanced Search** at the top left of the page to search the posts. On **Keywords**:
+---
 
-- **Search Terms:** posts with any of these words or phrases.
-- **AND Terms:** posts must also contain these.
-- **NOT Terms:** leave out posts with these.
-- **Username** (Audience Intelligence and Groups): only posts by these accounts.
+## 5. Clearing Filters
 
-Type a term and press Enter, or click **+**, to add it. You can add several.
+Open the filters and press **Reset**.
 
-### Labels
+---
 
-![The Labels tab of Advanced Search, with Search Terms, AND Terms and NOT Terms menus to pick labels from](https://storage.googleapis.com/mediamonitor/dimabothelp/images/en/audience-intelligence/web/common/filters/filters-advanced-search-labels.png)
+## Frequently Asked Questions
 
-**Labels** works the same way, with your company's labels instead of words: posts with any of the labels in **Search Terms**, that also have the ones in **AND Terms**, and none of the ones in **NOT Terms**. Choose **(Unlabelled)** to find posts with no label yet.
+**The topic I want isn't in the list. What do I do?**
+Type its name: the last row offers to add it. It's then picked for you.
 
-Click **Search** to apply, or **Clear all** to remove every term.
+**Where are Google and store reviews?**
+In **Customer Excellence**, not in Social Listening.

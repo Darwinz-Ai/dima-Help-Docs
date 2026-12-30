@@ -7,11 +7,18 @@
       "label": "البدء",
       "items": [
         {
-          "label": "كيفية استخدام مكتبة الإرشادات",
+          "label": "التعرّف على ديما من الداخل",
           "slug": "",
           "path": "ar/audience-intelligence/web/index.md",
-          "description": "احصل على أقصى استفادة من مكتبة الإرشادات في ديما مع نصائح حول البحث، التصفح، والوصول السريع لما تحتاجه بالضبط.",
+          "description": "ما الذي يفعله كل قسم في ديما وأين تجده",
           "order": 1
+        },
+        {
+          "label": "أين انتقل كل شيء في ديما الجديدة",
+          "slug": "whats-changed",
+          "path": "ar/audience-intelligence/web/whats-changed.md",
+          "description": "الأسماء والشاشات القديمة، وأين أصبح كل منها",
+          "order": 2
         }
       ]
     },
@@ -19,139 +26,318 @@
       "label": "الرئيسية",
       "items": [
         {
-          "label": "إضافة متتبِّع",
+          "label": "شاشة الرئيسية",
+          "slug": "home/home-page",
+          "path": "ar/audience-intelligence/web/home/home-page.md",
+          "description": "جديد اليوم، وما تفعله الآن، ومساحة العمل، في صفحة واحدة",
+          "order": 1
+        },
+        {
+          "label": "إضافة متتبّع",
           "slug": "home/add-tracker",
           "path": "ar/audience-intelligence/web/home/add-tracker.md",
-          "description": "تعرف على كيفية إعداد متتبِّع في ديما لبدء متابعة شركة أو موضوع أو قطاع على وسائل التواصل الاجتماعي.",
-          "order": 1
+          "description": "ابدأ متابعة علامة أو منافس أو موضوع أو سوق جديد",
+          "order": 2
         },
         {
-          "label": "تبديل العلامات التجارية",
+          "label": "التبديل بين العلامات",
           "slug": "home/switching-brands",
           "path": "ar/audience-intelligence/web/home/switching-brands.md",
-          "description": "تعرف على كيفية التبديل السريع لمساحة العمل النشطة الخاصة بك لعرض البيانات والتقارير لشركة مختلفة.",
-          "order": 999
+          "description": "انتقل بين علاماتك دون مغادرة الشاشة",
+          "order": 3
+        },
+        {
+          "label": "الإشعارات",
+          "slug": "home/notifications",
+          "path": "ar/audience-intelligence/web/home/notifications.md",
+          "description": "ما الذي يخبرك به الجرس، وكيف تختار منه",
+          "order": 4
+        },
+        {
+          "label": "يومك الأول في ديما",
+          "slug": "home/new-accounts",
+          "path": "ar/audience-intelligence/web/home/new-accounts.md",
+          "description": "لماذا تُفتح بعض الأقسام لاحقًا، وما تفعله حتى ذلك الحين",
+          "order": 5
         }
       ]
     },
     {
-      "label": "شائع",
+      "label": "مساحة العمل",
       "items": [
         {
-          "label": "لوحات معلومات التحليلات",
-          "slug": "common/analytics",
-          "path": "ar/audience-intelligence/web/common/analytics.md",
-          "description": "افهم المخططات والمقاييس المتوفرة في علامة التبويب 'التحليلات' عبر الوحدات المختلفة لتتبع الأداء والمشاعر والتوزيع.",
-          "order": 999
+          "label": "مساحة العمل",
+          "slug": "workspace/overview",
+          "path": "ar/audience-intelligence/web/workspace/overview.md",
+          "description": "مهام فريقك وتقاريره ولوحاته ومحفوظاتك في مكان واحد",
+          "order": 1
         },
         {
-          "label": "استخدام فلتر التاريخ",
+          "label": "المهام",
+          "slug": "workspace/tasks",
+          "path": "ar/audience-intelligence/web/workspace/tasks.md",
+          "description": "أسند العمل إلى زميل وتابعه وأكمله",
+          "order": 2
+        },
+        {
+          "label": "المحفوظات والسجل",
+          "slug": "workspace/saved-and-history",
+          "path": "ar/audience-intelligence/web/workspace/saved-and-history.md",
+          "description": "احتفظ بما تريد لوقت لاحق، واستعد ما حُذف",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "label": "اسأل ديما",
+      "items": [
+        {
+          "label": "سؤال ديما",
+          "slug": "ask-dima/asking-questions",
+          "path": "ar/audience-intelligence/web/ask-dima/asking-questions.md",
+          "description": "اسأل عن بياناتك أو عن طريقة فعل شيء، بكلماتك",
+          "order": 1
+        },
+        {
+          "label": "إنشاء تقرير وتصديره",
+          "slug": "ask-dima/building-reports",
+          "path": "ar/audience-intelligence/web/ask-dima/building-reports.md",
+          "description": "احصل على عرض أو ملف PDF أو Word أو Excel من بياناتك",
+          "order": 2
+        },
+        {
+          "label": "إرسال تقرير بالبريد في مواعيد محددة",
+          "slug": "ask-dima/scheduling-reports",
+          "path": "ar/audience-intelligence/web/ask-dima/scheduling-reports.md",
+          "description": "أرسل تقريرًا كل يوم أو أسبوع أو شهر، وأوقفه أو غيّره",
+          "order": 3
+        },
+        {
+          "label": "استخدام ديما في Claude أو ChatGPT أو Gemini",
+          "slug": "ask-dima/connect-your-ai",
+          "path": "ar/audience-intelligence/web/ask-dima/connect-your-ai.md",
+          "description": "اسأل عن بياناتك في ديما من مساعدك الذكي المعتاد",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "label": "في كل الأقسام",
+      "items": [
+        {
+          "label": "اختيار التواريخ",
           "slug": "common/date-filter",
           "path": "ar/audience-intelligence/web/common/date-filter.md",
-          "description": "تعرف على كيفية تصفية بيانات التحليلات ولوحات المعلومات الخاصة بك حسب نطاقات زمنية محددة عبر الوحدات المختلفة.",
-          "order": 999
+          "description": "غيّر الفترة التي تعرضها الشاشة، حتى أقدم بياناتك",
+          "order": 1
         },
         {
-          "label": "استخدام الفلاتر",
+          "label": "الفلاتر والبحث",
           "slug": "common/filters",
           "path": "ar/audience-intelligence/web/common/filters.md",
-          "description": "تعرف على كيفية تصفية بياناتك على وسائل التواصل الاجتماعي ووسائل الإعلام حسب الانطباع والتركيبة السكانية والمواضيع والمنصات.",
-          "order": 999
+          "description": "ضيّق ما تعرضه الشاشة حسب الانطباع أو المنصة أو الموضوع أو الكلمات",
+          "order": 2
         },
         {
-          "label": "الرصد",
-          "slug": "common/monitor",
-          "path": "ar/audience-intelligence/web/common/monitor.md",
-          "description": "تعرّف على صفحة الرصد في رؤى الجمهور والمجموعات والصفحة الشخصية: الشريط العلوي، والأرقام الإجمالية، والموضوعات الرئيسية، وقائمة المنشورات.",
-          "order": 999,
-          "children": [
-            {
-              "label": "تثبيت المنشورات",
-              "slug": "common/monitor/pinning-posts",
-              "path": "ar/audience-intelligence/web/common/monitor/pinning-posts.md",
-              "description": "تعرف على كيفية تثبيت منشورات معينة في موجز المراقبة الخاص بك لسهولة التتبع وإدارة الأزمات.",
-              "order": 10
-            },
-            {
-              "label": "الإجراءات المجمعة",
-              "slug": "common/monitor/bulk-actions",
-              "path": "ar/audience-intelligence/web/common/monitor/bulk-actions.md",
-              "description": "تعرف على كيفية تنفيذ إجراءات جماعية على منشورات متعددة، مثل تحديث الانطباع أو تغيير المواضيع أو تعيين تصنيفات في وقت واحد.",
-              "order": 999
-            },
-            {
-              "label": "حذف المنشورات وإعادة معايرة مدى الصلة",
-              "slug": "common/monitor/deleting-posts-and-recalibrate-relevancy",
-              "path": "ar/audience-intelligence/web/common/monitor/deleting-posts-and-recalibrate-relevancy.md",
-              "description": "تعرف على كيفية إزالة المنشورات غير ذات الصلة من الموجز الخاص بك وتدريب ديما لتحسين دقة المراقبة في المستقبل.",
-              "order": 999
-            },
-            {
-              "label": "إنشاء وتنزيل التقارير",
-              "slug": "common/monitor/download-report",
-              "path": "ar/audience-intelligence/web/common/monitor/download-report.md",
-              "description": "تعرف على كيفية تحديد المنشورات، وإضافتها إلى مجموعة، وتصديرها كعروض تقديمية أو جداول أو رسائل بريد إلكتروني.",
-              "order": 999
-            },
-            {
-              "label": "فرز المنشورات",
-              "slug": "common/monitor/sorting-posts",
-              "path": "ar/audience-intelligence/web/common/monitor/sorting-posts.md",
-              "description": "تعرف على كيفية فرز المنشورات في موجز المراقبة حسب التاريخ أو التفاعل، والجمع بين أكثر من ترتيب حسب الأولوية.",
-              "order": 999
-            }
-          ]
+          "label": "تعديل المنشورات أو تمييزها أو إزالتها",
+          "slug": "common/changing-posts",
+          "path": "ar/audience-intelligence/web/common/changing-posts.md",
+          "description": "صحّح انطباع منشور أو ميّزه بنجمة أو أزل عدة منشورات معًا",
+          "order": 3
+        },
+        {
+          "label": "التصرّف بشأن ما تجده",
+          "slug": "common/act-on-this",
+          "path": "ar/audience-intelligence/web/common/act-on-this.md",
+          "description": "حوّل المنشورات إلى تقرير أو مهمة أو احفظها لوقت لاحق",
+          "order": 4
+        },
+        {
+          "label": "إضافة صفحة أو مجموعة أو فرع أو مؤثر",
+          "slug": "common/data-sources",
+          "path": "ar/audience-intelligence/web/common/data-sources.md",
+          "description": "اختر ما تقرؤه ديما لعلامتك من مكان واحد",
+          "order": 5
+        },
+        {
+          "label": "معزّز الحملات وأبحاث السوق",
+          "slug": "common/coming-soon",
+          "path": "ar/audience-intelligence/web/common/coming-soon.md",
+          "description": "قسمان قادمان، وما يمكنك استخدامه حتى ذلك الحين",
+          "order": 6
         }
       ]
     },
     {
-      "label": "مصنوع لك",
+      "label": "الاستماع الاجتماعي",
       "items": [
         {
-          "label": "إنشاء لوحات التحكم",
-          "slug": "made-for-you/creating-dashboards",
-          "path": "ar/audience-intelligence/web/made-for-you/creating-dashboards.md",
-          "description": "تعرّف على كيفية بناء، وتعديل، وتخصيص، وتصفية، ومشاركة، وإدارة لوحات التحكم المخصصة في وحدة \"مُصمم لك\" (Made For You).",
+          "label": "الاستماع الاجتماعي: نظرة عامة",
+          "slug": "social-listening/overview",
+          "path": "ar/audience-intelligence/web/social-listening/overview.md",
+          "description": "ما قاله الناس عنك مؤخرًا في شاشة واحدة",
           "order": 1
         },
         {
-          "label": "كيف تُحتسب الأرقام",
-          "slug": "made-for-you/how-numbers-created",
-          "path": "ar/audience-intelligence/web/made-for-you/how-numbers-created.md",
-          "description": "افهم بدقة كيف تحسب مخططات مصنوع لك أرقامها: ما الذي يدخل في كل إجمالي، وما الذي يُستبعد منه، ولماذا قد يعرض مخططان نتائج مختلفة.",
-          "order": 1
-        },
-        {
-          "label": "إنشاء المخططات",
-          "slug": "made-for-you/creating-charts",
-          "path": "ar/audience-intelligence/web/made-for-you/creating-charts.md",
-          "description": "تعرف على كيفية بناء وتخصيص المخططات لتصور البيانات داخل لوحات المعلومات الخاصة بك.",
+          "label": "الاستماع الاجتماعي: استمع",
+          "slug": "social-listening/listen",
+          "path": "ar/audience-intelligence/web/social-listening/listen.md",
+          "description": "اقرأ كل ما يُكتب عنك في مواقع التواصل والمجموعات وصفحاتك",
           "order": 2
+        },
+        {
+          "label": "تعليمات لديما",
+          "slug": "social-listening/instructions-for-dima",
+          "path": "ar/audience-intelligence/web/social-listening/instructions-for-dima.md",
+          "description": "أخبر ديما بما يهمك وما تتجاهله وما ينقصك",
+          "order": 3
+        },
+        {
+          "label": "الاستماع الاجتماعي: افهم",
+          "slug": "social-listening/understand",
+          "path": "ar/audience-intelligence/web/social-listening/understand.md",
+          "description": "لوحات جاهزة عن انطباع الناس وأسبابه",
+          "order": 4
+        },
+        {
+          "label": "الاستماع الاجتماعي: تصرّف",
+          "slug": "social-listening/act",
+          "path": "ar/audience-intelligence/web/social-listening/act.md",
+          "description": "ابدأ تقريرًا أو مهمة أو مسار عمل، وتابع ما بدأته",
+          "order": 5
+        },
+        {
+          "label": "وجهًا لوجه مع منافس",
+          "slug": "social-listening/head-to-head",
+          "path": "ar/audience-intelligence/web/social-listening/head-to-head.md",
+          "description": "اعرف ما يقارنك الناس فيه ومن يتفوق",
+          "order": 6
+        },
+        {
+          "label": "أشخاص مستعدون للشراء",
+          "slug": "social-listening/people-ready-to-buy",
+          "path": "ar/audience-intelligence/web/social-listening/people-ready-to-buy.md",
+          "description": "اعثر على من سأل عن الشراء هذا الأسبوع وسلّمه للمبيعات",
+          "order": 7
         }
       ]
     },
     {
-      "label": "تحليل الاتجاهات",
+      "label": "تميّز العملاء",
       "items": [
         {
-          "label": "قصص الترند",
-          "slug": "trend-analysis/story",
-          "path": "ar/audience-intelligence/web/trend-analysis/story.md",
-          "description": "تعرف على تحليل الاتجاهات وكيفية متابعة أبرز ترندات اليوم من خلال علامة تبويب القصة.",
+          "label": "تميّز العملاء: نظرة عامة",
+          "slug": "customer-excellence/overview",
+          "path": "ar/audience-intelligence/web/customer-excellence/overview.md",
+          "description": "كيف يشعر العملاء، ومن ما زال ينتظر ردًا",
           "order": 1
         },
         {
-          "label": "استكشاف الترندات",
-          "slug": "trend-analysis/explore",
-          "path": "ar/audience-intelligence/web/trend-analysis/explore.md",
-          "description": "تعرف على كيفية تصفح جميع ترندات آخر 24 ساعة، وفهم ما تعنيه كل بطاقة ترند، والتعمق في تفاصيل أي ترند.",
+          "label": "تميّز العملاء: استمع",
+          "slug": "customer-excellence/listen",
+          "path": "ar/audience-intelligence/web/customer-excellence/listen.md",
+          "description": "كل تقييم وتعليق ورسالة من العملاء في قائمة واحدة",
           "order": 2
         },
         {
-          "label": "فلترة الترندات وترتيبها",
-          "slug": "trend-analysis/filters",
-          "path": "ar/audience-intelligence/web/trend-analysis/filters.md",
-          "description": "تعرف على كيفية البحث في الترندات على علامة تبويب الاستكشاف وفلترتها وترتيبها، وكيفية التبديل بين الدول.",
+          "label": "اختيار من يعالج العميل",
+          "slug": "customer-excellence/handling-customers",
+          "path": "ar/audience-intelligence/web/customer-excellence/handling-customers.md",
+          "description": "شخص واحد لكل عميل، من أول رسالة حتى الحل",
+          "order": 3
+        },
+        {
+          "label": "الرد على العملاء",
+          "slug": "customer-excellence/replying",
+          "path": "ar/audience-intelligence/web/customer-excellence/replying.md",
+          "description": "ابدأ من مسودة ديما، واجعلها بأسلوبك، وانشرها ثم أغلقها",
+          "order": 4
+        },
+        {
+          "label": "تميّز العملاء: افهم",
+          "slug": "customer-excellence/understand",
+          "path": "ar/audience-intelligence/web/customer-excellence/understand.md",
+          "description": "أكثر ما يشتكي منه العملاء وأين ومن يتولاه",
+          "order": 5
+        },
+        {
+          "label": "تميّز العملاء: تصرّف",
+          "slug": "customer-excellence/act",
+          "path": "ar/audience-intelligence/web/customer-excellence/act.md",
+          "description": "ابدأ بما تقترحه ديما، وتابع ما بدأته",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "label": "التسويق عبر المؤثرين",
+      "items": [
+        {
+          "label": "التسويق عبر المؤثرين: نظرة عامة",
+          "slug": "influencer-marketing/overview",
+          "path": "ar/audience-intelligence/web/influencer-marketing/overview.md",
+          "description": "ما الذي حققه لك صنّاع المحتوى الذين تتابعهم مؤخرًا",
+          "order": 1
+        },
+        {
+          "label": "العثور على المؤثرين ومطابقتهم",
+          "slug": "influencer-marketing/discover",
+          "path": "ar/audience-intelligence/web/influencer-marketing/discover.md",
+          "description": "اعرف من يناسب علامتك وراجع تفاصيله ثم طابقه",
+          "order": 2
+        },
+        {
+          "label": "إضافة مؤثرين",
+          "slug": "influencer-marketing/adding-influencers",
+          "path": "ar/audience-intelligence/web/influencer-marketing/adding-influencers.md",
+          "description": "أضف شخصًا برابط حسابه، أو حتى 100 من قائمة",
+          "order": 3
+        },
+        {
+          "label": "التسويق عبر المؤثرين: استمع",
+          "slug": "influencer-marketing/listen",
+          "path": "ar/audience-intelligence/web/influencer-marketing/listen.md",
+          "description": "كل منشور وقصة ينشرها مؤثروك عنك",
+          "order": 4
+        },
+        {
+          "label": "التسويق عبر المؤثرين: افهم",
+          "slug": "influencer-marketing/understand",
+          "path": "ar/audience-intelligence/web/influencer-marketing/understand.md",
+          "description": "ما حققه لك كل صانع محتوى، جنبًا إلى جنب",
+          "order": 5
+        },
+        {
+          "label": "التجديد أو الإيقاف",
+          "slug": "influencer-marketing/renew-or-drop",
+          "path": "ar/audience-intelligence/web/influencer-marketing/renew-or-drop.md",
+          "description": "اعرف هل يستحق كل مؤثر حملة أخرى ولماذا",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "label": "اكتشاف الترندات",
+      "items": [
+        {
+          "label": "اكتشاف الترندات: نظرة عامة",
+          "slug": "trend-discovery/overview",
+          "path": "ar/audience-intelligence/web/trend-discovery/overview.md",
+          "description": "ما يتحدث عنه سوقك ودولتك اليوم",
+          "order": 1
+        },
+        {
+          "label": "استكشاف ترندات السوق والدولة",
+          "slug": "trend-discovery/explore",
+          "path": "ar/audience-intelligence/web/trend-discovery/explore.md",
+          "description": "شاهد كل ترند وموضوعه واتجاهه",
+          "order": 2
+        },
+        {
+          "label": "تحويل ترند إلى منشور أو إعلان أو موجز",
+          "slug": "trend-discovery/acting-on-a-trend",
+          "path": "ar/audience-intelligence/web/trend-discovery/acting-on-a-trend.md",
+          "description": "احصل على مسودة أولى من ديما، واجعلها بأسلوبك، ثم شاركها",
           "order": 3
         }
       ]
@@ -160,159 +346,84 @@
       "label": "الظهور في الذكاء الاصطناعي",
       "items": [
         {
-          "label": "نظرة عامة على الظهور في الذكاء الاصطناعي",
+          "label": "إعداد الظهور في الذكاء الاصطناعي",
+          "slug": "ai-visibility/setting-up",
+          "path": "ar/audience-intelligence/web/ai-visibility/setting-up.md",
+          "description": "ثلاث خطوات قصيرة لبدء سؤال ChatGPT وGemini عنك",
+          "order": 1
+        },
+        {
+          "label": "الظهور في الذكاء الاصطناعي: نظرة عامة",
           "slug": "ai-visibility/overview",
           "path": "ar/audience-intelligence/web/ai-visibility/overview.md",
-          "description": "تعرف على عدد المرات التي تذكر فيها محركات الذكاء الاصطناعي مثل ChatGPT وGemini شركتك، وكيف تقارن بمنافسيك، وما يجب فعله لتظهر أكثر.",
-          "order": 1
-        },
-        {
-          "label": "انطباع الذكاء الاصطناعي",
-          "slug": "ai-visibility/ai-perception",
-          "path": "ar/audience-intelligence/web/ai-visibility/ai-perception.md",
-          "description": "تعرف على كيفية وصف محركات الذكاء الاصطناعي لشركتك: انطباع إجاباتها، والدور الذي تؤديه فيها، وما تربطه بك، والمصادر التي تستشهد بها.",
+          "description": "كم مرة يذكرك الذكاء الاصطناعي وأين يسبقك منافس",
           "order": 2
         },
         {
-          "label": "اتجاهات الظهور في الذكاء الاصطناعي",
-          "slug": "ai-visibility/trends",
-          "path": "ar/audience-intelligence/web/ai-visibility/trends.md",
-          "description": "تعرف على كيفية متابعة ظهورك في الذكاء الاصطناعي شهرًا بعد شهر، ومقارنته بمنافسيك، ومعرفة الأشهر التي تحتاج إلى نظرة أدق.",
+          "label": "الظهور في الذكاء الاصطناعي: استمع",
+          "slug": "ai-visibility/listen",
+          "path": "ar/audience-intelligence/web/ai-visibility/listen.md",
+          "description": "اقرأ ما يجيب به الذكاء الاصطناعي عنك كما هو",
           "order": 3
         },
         {
-          "label": "فلترة الظهور في الذكاء الاصطناعي",
-          "slug": "ai-visibility/filters",
-          "path": "ar/audience-intelligence/web/ai-visibility/filters.md",
-          "description": "تعرف على كيفية تحديد إجابات الذكاء الاصطناعي التي يتم احتسابها، حسب لغة السؤال ونوعه وموضوعه والشخصية.",
-          "order": 4
-        }
-      ]
-    },
-    {
-      "label": "المؤثرين",
-      "items": [
-        {
-          "label": "نظرة عامة على المؤثرين",
-          "slug": "influencers/overview",
-          "path": "ar/audience-intelligence/web/influencers/overview.md",
-          "description": "اعرف أسبوع مؤثريك بنظرة واحدة: قصصهم، وماذا يقول الجمهور، وأبرز المنشورات، وأبطال علامتك، ومن يكتسب الزخم.",
-          "order": 0.5
-        },
-        {
-          "label": "اكتشاف المؤثرين",
-          "slug": "influencers/influencers-pool",
-          "path": "ar/audience-intelligence/web/influencers/influencers-pool.md",
-          "description": "تعرّف على كيفية العثور على المؤثرين في مجموعتك، والاطلاع على أدائهم وملاءمتهم لعلامتك ومخاطرهم، ومطابقتهم مع علامتك من تبويب اكتشف.",
-          "order": 1
-        },
-        {
-          "label": "المؤثّرون المتوافقون",
-          "slug": "influencers/matched-influencers",
-          "path": "ar/audience-intelligence/web/influencers/matched-influencers.md",
-          "description": "تعرّف على كيفية مراجعة المؤثرين المتوافقين مع علامتك، وإضافة مؤثر عبر رابط حسابه، ومتابعة منشوراتهم وقصصهم عن علامتك.",
-          "order": 2
-        },
-        {
-          "label": "تصفية المؤثرين",
-          "slug": "influencers/filters",
-          "path": "ar/audience-intelligence/web/influencers/filters.md",
-          "description": "تعرّف على كيفية تصفية المؤثرين في اكتشف حسب الحجم والفئة والمنطقة والمنصة، وتضييق محتواهم في الرصد والتحليلات.",
-          "order": 3
-        },
-        {
-          "label": "رصد محتوى المؤثرين",
-          "slug": "influencers/monitor",
-          "path": "ar/audience-intelligence/web/influencers/monitor.md",
-          "description": "تعرّف على كيفية قراءة منشورات وقصص مؤثريك المتوافقين عن علامتك في الرصد، مع ملخص الذكاء الاصطناعي وتفاصيل كل منشور.",
-          "order": 3.5
-        },
-        {
-          "label": "تحليلات ردود المؤثرين",
-          "slug": "influencers/comment-analytics",
-          "path": "ar/audience-intelligence/web/influencers/comment-analytics.md",
-          "description": "تعرّف على كيفية معرفة تفاعل الناس مع منشورات مؤثريك المتوافقين عن علامتك، من الانطباع والمشاعر في ردودهم إلى الردود التي تستحق المتابعة.",
+          "label": "الظهور في الذكاء الاصطناعي: افهم",
+          "slug": "ai-visibility/understand",
+          "path": "ar/audience-intelligence/web/ai-visibility/understand.md",
+          "description": "أي المواضيع تكسب أو تخسر في إجابات الذكاء الاصطناعي ولماذا",
           "order": 4
         },
         {
-          "label": "قصص المؤثرين",
-          "slug": "influencers/story-monitor",
-          "path": "ar/audience-intelligence/web/influencers/story-monitor.md",
-          "description": "تعرّف على كيفية العثور على قصص مؤثريك المتوافقين عن علامتك ومشاهدتها في الرصد، وقراءة تفاصيلها، ومعرفة عدد من وصلت إليهم.",
+          "label": "الظهور في الذكاء الاصطناعي: تصرّف",
+          "slug": "ai-visibility/act",
+          "path": "ar/audience-intelligence/web/ai-visibility/act.md",
+          "description": "ما تنشره ليذكرك الذكاء الاصطناعي أكثر",
           "order": 5
-        },
-        {
-          "label": "تحليلات تأثير المؤثرين",
-          "slug": "influencers/impact-analysis",
-          "path": "ar/audience-intelligence/web/influencers/impact-analysis.md",
-          "description": "تعرّف على كيفية قياس منشورات وقصص مؤثريك المتوافقين، ومقارنتهم جنبًا إلى جنب، ومعرفة المنصات وأحجام المؤثرين التي تجلب أكبر قدر من المحتوى.",
-          "order": 19
         }
       ]
     },
     {
-      "label": "المواقع",
+      "label": "مصنوع لك",
       "items": [
         {
-          "label": "نظرة عامة على المواقع",
-          "slug": "locations/overview",
-          "path": "ar/audience-intelligence/web/locations/overview.md",
-          "description": "تعرّف على أداء فروعك بنظرة واحدة: الأدنى والأعلى تقييمًا، وأحدث التقييمات، وما يتحدث عنه العملاء، وموقع كل فرع على الخريطة.",
-          "order": 13
-        },
-        {
-          "label": "مراقبة المواقع",
-          "slug": "locations/monitoring",
-          "path": "ar/audience-intelligence/web/locations/monitoring.md",
-          "description": "تعرّف على كيفية قراءة تقييمات Google لكل فروعك والبحث فيها وتصفيتها في الرصد.",
-          "order": 14
-        },
-        {
-          "label": "تحليلات المواقع",
-          "slug": "locations/analytics",
-          "path": "ar/audience-intelligence/web/locations/analytics.md",
-          "description": "تعرّف على كيفية مقارنة تقييمات Google لفروعك: التقييم، والتقييمات السلبية، وأبرز الشكاوى، وتغيّر كل فرع.",
-          "order": 15
-        }
-      ]
-    },
-    {
-      "label": "تقييمات التجارة الإلكترونية",
-      "items": [
-        {
-          "label": "نظرة عامة على المنتجات",
-          "slug": "e-commerce-reviews/overview",
-          "path": "ar/audience-intelligence/web/e-commerce-reviews/overview.md",
-          "description": "اعرف حال منتجاتك بنظرة واحدة: الأقل والأعلى تقييمًا، وكل منتجاتك، وأحدث التقييمات، وما يتحدث عنه المشترون.",
-          "order": 0.5
-        },
-        {
-          "label": "رصد تقييمات المنتجات",
-          "slug": "e-commerce-reviews/reviews",
-          "path": "ar/audience-intelligence/web/e-commerce-reviews/reviews.md",
-          "description": "تعرّف على كيفية قراءة تقييمات منتجاتك من كل المتاجر الإلكترونية في الرصد، لمنتج واحد أو لكل المنتجات معًا.",
+          "label": "إنشاء لوحات المعلومات",
+          "slug": "made-for-you/creating-dashboards",
+          "path": "ar/audience-intelligence/web/made-for-you/creating-dashboards.md",
+          "description": "ابدأ من قالب أو من الصفر، وحافظ على لوحتك محدّثة",
           "order": 1
         },
         {
-          "label": "تحليلات المنتجات",
-          "slug": "e-commerce-reviews/analytics",
-          "path": "ar/audience-intelligence/web/e-commerce-reviews/analytics.md",
-          "description": "تعرّف على كيفية قراءة تقييمات منتجاتك أرقامًا ورسومًا بيانية: التقييم، والتقييمات السلبية، وأبرز الشكاوى، والمتاجر، ومنتجاتك الأكثر تقييمًا.",
+          "label": "إنشاء الرسوم البيانية",
+          "slug": "made-for-you/creating-charts",
+          "path": "ar/audience-intelligence/web/made-for-you/creating-charts.md",
+          "description": "اختر ما تعرضه وكيف تعرضه، وأضفه إلى لوحتك",
           "order": 2
         },
         {
-          "label": "رؤى الذكاء الاصطناعي للتقييمات",
-          "slug": "e-commerce-reviews/insights",
-          "path": "ar/audience-intelligence/web/e-commerce-reviews/insights.md",
-          "description": "تعرّف على كيفية قراءة ذكاء ديما الاصطناعي لتقييمات منتجاتك نيابةً عنك: أي المنتجات تستحق نظرك أولًا، وما الذي تغيّر في الفترة، ومما يشتكي المشترون.",
+          "label": "مشاركة لوحة معلومات",
+          "slug": "made-for-you/sharing-dashboards",
+          "path": "ar/audience-intelligence/web/made-for-you/sharing-dashboards.md",
+          "description": "أرسلها كرابط أو صورة، أو امنح شخصًا صلاحية خاصة به",
           "order": 3
         },
         {
-          "label": "استخدام الفلاتر",
-          "slug": "e-commerce-reviews/filters",
-          "path": "ar/audience-intelligence/web/e-commerce-reviews/filters.md",
-          "description": "تعرّف على كيفية تضييق تقييمات منتجاتك حسب النص والتواريخ والنجوم والمحتوى والمتجر والمنتج.",
+          "label": "كيف تُحتسب الأرقام",
+          "slug": "made-for-you/how-numbers-created",
+          "path": "ar/audience-intelligence/web/made-for-you/how-numbers-created.md",
+          "description": "ما الذي يدخل في كل إجمالي ولماذا قد يختلف رسمان",
           "order": 4
+        }
+      ]
+    },
+    {
+      "label": "الأكاديمية",
+      "items": [
+        {
+          "label": "الأكاديمية: المهمات والشهادات",
+          "slug": "academy/missions-and-certificates",
+          "path": "ar/audience-intelligence/web/academy/missions-and-certificates.md",
+          "description": "تعلّم ديما بالممارسة، واحصل على شارات وشهادات",
+          "order": 1
         }
       ]
     },
@@ -320,60 +431,74 @@
       "label": "الإدارة",
       "items": [
         {
-          "label": "الصفحات الشخصية",
+          "label": "إضافة صفحاتك",
           "slug": "manage/own-pages",
           "path": "ar/audience-intelligence/web/manage/own-pages.md",
-          "description": "تعرف على كيفية إضافة وتعديل وحذف صفحات وسائل التواصل الاجتماعي الرسمية لشركتك لتتبعها وتحليلها بشكل مخصص.",
+          "description": "تابع صفحاتك الرسمية وموقعك وما يرد به الناس",
           "order": 1
         },
         {
-          "label": "المواقع",
-          "slug": "manage/locations",
-          "path": "ar/audience-intelligence/web/manage/locations.md",
-          "description": "تعرف على كيفية إضافة وتعديل وحذف المواقع الفعلية للشركة لتتبع مراجعات جوجل.",
+          "label": "إضافة مجموعات فيسبوك",
+          "slug": "manage/groups",
+          "path": "ar/audience-intelligence/web/manage/groups.md",
+          "description": "اقرأ ما يقوله الناس عنك داخل المجموعات",
           "order": 2
         },
         {
-          "label": "إعدادات وسائل الاتصال",
-          "slug": "manage/contacts",
-          "path": "ar/audience-intelligence/web/manage/contacts.md",
-          "description": "تعرف على كيفية إضافة إعدادات وسائل الاتصال وتعديلها وحذفها لتلقي التقارير والإشعارات الهامة.",
+          "label": "إضافة الفروع",
+          "slug": "manage/locations",
+          "path": "ar/audience-intelligence/web/manage/locations.md",
+          "description": "تابع تقييمات Google لكل فرع من فروعك",
           "order": 3
         },
         {
-          "label": "المجموعات",
-          "slug": "manage/groups",
-          "path": "ar/audience-intelligence/web/manage/groups.md",
-          "description": "تعرف على كيفية إضافة وتعديل وحذف مجموعات فيسبوك لمراقبة نقاشات واتجاهات المجتمع.",
+          "label": "إضافة قائمة دفعة واحدة",
+          "slug": "manage/add-many",
+          "path": "ar/audience-intelligence/web/manage/add-many.md",
+          "description": "الصق قائمة أو استخدم Excel لإضافة حتى 100 في المرة",
           "order": 4
         },
         {
-          "label": "التسميات",
-          "slug": "manage/labels",
-          "path": "ar/audience-intelligence/web/manage/labels.md",
-          "description": "تعرّف على كيفية إنشاء التسميات وتعديلها وحذفها لوسم بياناتك وتنظيمها،  مما يسهّل تصفية الإشارات ومتابعة حملات معينة.",
-          "order": 4
+          "label": "إضافة المنافسين",
+          "slug": "manage/competitors",
+          "path": "ar/audience-intelligence/web/manage/competitors.md",
+          "description": "اختر من تقارن ديما علامتك به",
+          "order": 5
         },
         {
           "label": "المواضيع",
           "slug": "manage/topics",
           "path": "ar/audience-intelligence/web/manage/topics.md",
-          "description": "تعرف على كيفية إضافة وتعديل وحذف المواضيع المخصصة لتصنيف المنشورات الواردة لعلامتك التجارية.",
-          "order": 5
-        },
-        {
-          "label": "المستخدمون",
-          "slug": "manage/user",
-          "path": "ar/audience-intelligence/web/manage/user.md",
-          "description": "تعرف على كيفية إضافة المستخدمين وتحريرهم وحذفهم لإدارة الوصول إلى مساحة العمل والأذونات.",
+          "description": "اجمع المنشورات حسب موضوعها، مثل التوصيل أو الأسعار",
           "order": 6
         },
         {
-          "label": "استعادة المنشورات",
+          "label": "التسميات",
+          "slug": "manage/labels",
+          "path": "ar/audience-intelligence/web/manage/labels.md",
+          "description": "ضع علاماتك على المنشورات يدويًا أو تلقائيًا",
+          "order": 7
+        },
+        {
+          "label": "جهات الاتصال للتنبيهات",
+          "slug": "manage/contacts",
+          "path": "ar/audience-intelligence/web/manage/contacts.md",
+          "description": "اختر من تصله تنبيهات ديما على البريد والهاتف",
+          "order": 8
+        },
+        {
+          "label": "إضافة زملاء",
+          "slug": "manage/user",
+          "path": "ar/audience-intelligence/web/manage/user.md",
+          "description": "امنح شخصًا دخولًا خاصًا به واختر ما يمكنه رؤيته",
+          "order": 9
+        },
+        {
+          "label": "استعادة المنشورات المحذوفة",
           "slug": "manage/restoring-deleted-posts",
           "path": "ar/audience-intelligence/web/manage/restoring-deleted-posts.md",
-          "description": "تعرف على كيفية استرداد المنشورات المحذوفة مسبقًا وإعادتها إلى موجزات الرصد الخاصة بك.",
-          "order": 7
+          "description": "أعد المنشورات التي حذفتها",
+          "order": 10
         }
       ]
     }
